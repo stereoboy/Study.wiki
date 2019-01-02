@@ -1,6 +1,8 @@
 ### Deepmind implementation
 * https://github.com/deepmind/trfl
 
+### VizDoom + DQN
+* https://flyyufelix.github.io/2017/10/12/dqn-vs-pg.html
 
 ### RL Prioritized Replay Buffer
 * https://medium.freecodecamp.org/improvements-in-deep-q-learning-dueling-double-dqn-prioritized-experience-replay-and-fixed-58b130cc5682
