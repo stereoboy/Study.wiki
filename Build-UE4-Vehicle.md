@@ -1,6 +1,8 @@
 # References
 - Blender Basics
   - https://www.youtube.com/watch?v=qqeNA_4O0Qg
+- Blender + UE4
+  - https://www.youtube.com/watch?v=KDP7GHFtAtE
 - BLender + UE4 + Wheeled Vehicle
   - https://www.youtube.com/watch?v=zxmpqShj-dM
 
