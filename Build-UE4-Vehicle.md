@@ -14,3 +14,6 @@
 
 - Custom Vehicle using Physics Constraints
   - https://www.youtube.com/watch?v=qOe3lYCA1YA
+
+- How to Rig and Setup a Custom Vehicle in Unreal Engine 4
+  - https://www.youtube.com/watch?v=KF57D6sNpEA
