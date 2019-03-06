@@ -3,3 +3,8 @@
 * https://answers.ros.org/question/10768/multirobot-tf-tree/
 
 * https://people.eecs.berkeley.edu/~pabbeel/publications-sim2real.html
+
+```
+$ cd <workspace>/src
+$ rosdep check package --from-paths ./ --ignore-src
+```
