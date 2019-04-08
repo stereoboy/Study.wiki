@@ -7,3 +7,7 @@
 
 * Dynamic Object Avoidance
   * https://wiki.unrealengine.com/Unreal_Engine_AI_Tutorial_-_2_-_Avoidance
+
+* Animation Blueprint Setup for Advanced Locomotion
+
+  [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Osapl2IYoxA/0.jpg)](https://www.youtube.com/watch?v=Osapl2IYoxA)
