@@ -11,3 +11,6 @@
 * Animation Blueprint Setup for Advanced Locomotion
 
   [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Osapl2IYoxA/0.jpg)](https://www.youtube.com/watch?v=Osapl2IYoxA)
+
+* Actors and their Owning Connections
+  * https://docs.unrealengine.com/en-us/Gameplay/Networking/Actors/OwningConnections
