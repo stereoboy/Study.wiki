@@ -13,3 +13,10 @@
 
 ### Keras Multi GPU
 * https://medium.com/tensorflow/multi-gpu-training-with-estimators-tf-keras-and-tf-data-ba584c3134db
+
+
+### RL Articles
+* RL Korea
+  * https://reinforcement-learning-kr.github.io/2018/06/29/0_pg-travel-guide/
+* OpenAI spinningup
+  * https://spinningup.openai.com/en/latest/algorithms/vpg.html#background
