@@ -14,3 +14,13 @@
 
 * Actors and their Owning Connections
   * https://docs.unrealengine.com/en-us/Gameplay/Networking/Actors/OwningConnections
+
+
+# Old UE4 Tutorials
+* Unreal Engine 4 3rd person tutorial
+
+  [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/hRO82u1phyw/0.jpg)](https://youtu.be/hRO82u1phyw?list=PLfQ3pODBwOcaV1TdnqNWLTJ4wiUzEvXis)
+
+* Skeletal Assets
+
+  [![](https://img.youtube.com/vi/FDbpHamn2eY/0.jpg)](https://youtu.be/FDbpHamn2eY?list=PLZlv_N0_O1gbwdyIm78w42fZ1t8dDClsI)
