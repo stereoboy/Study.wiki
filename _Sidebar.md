@@ -1,5 +1,5 @@
 
 
 - Conference Reviews
-  - [[ICML2018]]
-  - [[GTC2019]]
+  - [[ICML 2018]]
+  - [[GTC 2019]]
