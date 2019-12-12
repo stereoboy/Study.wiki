@@ -15,6 +15,9 @@
 * Actors and their Owning Connections
   * https://docs.unrealengine.com/en-us/Gameplay/Networking/Actors/OwningConnections
 
+* Pawn Movement Techniques | Live Training | Unreal Engine
+
+  [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lFpXqggbUP4/0.jpg)](https://www.youtube.com/watch?v=lFpXqggbUP4)
 
 # Old UE4 Tutorials
 * Unreal Engine 4 3rd person tutorial
@@ -24,6 +27,3 @@
 * Skeletal Assets
 
   [![](https://img.youtube.com/vi/FDbpHamn2eY/0.jpg)](https://youtu.be/FDbpHamn2eY?list=PLZlv_N0_O1gbwdyIm78w42fZ1t8dDClsI)
-
-* Pawn Movement Techniques | Live Training | Unreal Engine
- [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lFpXqggbUP4/0.jpg)](https://www.youtube.com/watch?v=lFpXqggbUP4)
