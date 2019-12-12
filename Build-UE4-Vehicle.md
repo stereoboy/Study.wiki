@@ -1,8 +1,4 @@
 # References
-- Blender Basics
-
-  [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qqeNA_4O0Qg/0.jpg)](https://www.youtube.com/watch?v=qqeNA_4O0Qg)
-  - https://www.youtube.com/watch?v=qqeNA_4O0Qg
 
 - Blender to UE4 | Live Training | Unreal Engine
 
