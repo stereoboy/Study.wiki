@@ -1,3 +1,6 @@
+# Blender Beginner Tutorial 
+  [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JYj6e-72RDs/0.jpg)](https://www.youtube.com/watch?v=JYj6e-72RDs)
+
 # How to export Blender Rigged Model to UE4
 
 * Use Metric as Centimeter!!! for auto-generating Physics assets
