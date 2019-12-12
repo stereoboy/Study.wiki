@@ -5,7 +5,9 @@
 
   ![](https://www.allaboutcircuits.com/uploads/articles/PDMTechnologies_TOF_Camera_03.gif)
 
-### 1.1 [Amplitude modulation](https://en.wikipedia.org/wiki/Amplitude_modulation)
-  
-  ![](https://en.wikipedia.org/wiki/File:Amfm3-en-de.gif)
+### 1.1 Amplitude modulation
+  * [Wiki](https://en.wikipedia.org/wiki/Amplitude_modulation)
+  * [Amplitude modulation](https://www.physics-and-radio-electronics.com/blog/amplitude-modulation/)
+
+  ![](https://www.physics-and-radio-electronics.com/blog/wp-content/uploads/2018/05/amplitudemodulation.png)
 
