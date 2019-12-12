@@ -1,5 +1,7 @@
 # Blender Beginner Tutorial 
-  [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JYj6e-72RDs/0.jpg)](https://www.youtube.com/watch?v=JYj6e-72RDs)
+  [Outdated] [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JYj6e-72RDs/0.jpg)](https://www.youtube.com/watch?v=JYj6e-72RDs)
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/TPrnSACiTJ4/0.jpg)](https://www.youtube.com/watch?v=TPrnSACiTJ4)
 
 # How to export Blender Rigged Model to UE4
 
