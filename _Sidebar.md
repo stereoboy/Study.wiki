@@ -1,7 +1,7 @@
 
 - 3Ds
   - [[Blender]]
-  - [[Build UE4 Vehicle]]]
+  - [[Build UE4 Vehicle]]
 - Conference Reviews
   - [[Wu Tsai Neurosciences Institute 2018 Symposium]]
   - [[CVPR 2018]]
