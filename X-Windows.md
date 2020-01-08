@@ -2,7 +2,7 @@
 * [X Windows](#x-windows)
 * [3D graphics](#3d-graphics]
 ## X Windows 
-### X Windows examples
+### X Window examples
 ```sh
 $ sudo apt-get install x11-apps
 ```
@@ -35,7 +35,7 @@ x11-apps-7.7+6ubuntu1/
 ├── xwd
 └── xwud
 ```
-### X Windows examples using xcb
+### X Window examples using xcb
 * Tutorials
   * https://www.x.org/releases/X11R7.7/doc/libxcb/tutorial/index.html
 
