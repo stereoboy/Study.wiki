@@ -2,6 +2,7 @@
   - [[Electrical Engineering]]
   - [[Physics]]
 - Tips
+  - [[Ubuntu Package Utils]]
   - [[Docker Tips]]
   - [[X Windows]]
 - 3Ds
