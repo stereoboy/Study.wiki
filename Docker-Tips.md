@@ -51,3 +51,5 @@ docker run  --gpus=all -it \
    nvidia/cudagl:10.1-devel-ubuntu18.04  \
     /bin/bash
 ```
+* Capabilities Setup
+  * https://github.com/NVIDIA/nvidia-container-runtime#nvidia_driver_capabilities
