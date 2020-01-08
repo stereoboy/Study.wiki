@@ -1,0 +1,17 @@
+
+## Install `add-apt-repository`
+* https://itsfoss.com/add-apt-repository-command-not-found/
+```sh
+sudo apt-get install software-properties-common
+```
+## Install Graphics Drivers
+```sh
+sudo add-apt-repository ppa:graphics-drivers
+sudo apt-get update
+sudo apt-get install nvidia-driver-xxx
+```
+
+### Downgrade pkg version
+```sh
+apt-cache showpkg
+```
