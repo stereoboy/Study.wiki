@@ -1,10 +1,12 @@
 - Fundamentals
   - [[Electrical Engineering]]
   - [[Physics]]
+- Tips
+  - [[Docker Tips]]
+  - [[X Windows]]
 - 3Ds
   - [[UE4 Tips]]
   - [[Blender]]
-  - [[Docker Tips]]
   - [[Build UE4 Vehicle]]
 - Conference Reviews
   - [[Wu Tsai Neurosciences Institute 2018 Symposium]]
