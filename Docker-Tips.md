@@ -1,5 +1,5 @@
 
-# Use non-root id
+## Use non-root id
 * get `<user_name>`, `<uid>` from `id -u`, `<gid>` from `id -g`
 * access as root: `docker exec -it <container> /bin/bash`
 ```
@@ -11,4 +11,43 @@ usermod -aG sudo,adm <user_name>
 * access as user_name: `docker exec -it --user $(id -u):$(id -g)`
 ```
 
+```
+
+## Use GUI
+
+### X11 Rendering
+
+```
+XSOCK=/tmp/.X11-unix
+XAUTH=/tmp/.docker.xauth
+touch $XAUTH
+xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
+
+docker run  --rm -it \
+        --volume=$XSOCK:$XSOCK:rw \
+        --volume=$XAUTH:$XAUTH:rw \
+        --env="XAUTHORITY=${XAUTH}" \
+        --env="DISPLAY"=${DISPLAY} \
+    nvidia/cudagl:10.1-devel-ubuntu18.04 \
+    /bin/bash
+```
+### 3D Rendering with NVIDIA Drivers
+* References
+  * http://wiki.ros.org/docker/Tutorials/GUI
+  * http://wiki.ros.org/docker/Tutorials/Hardware%20Acceleration
+
+```
+XSOCK=/tmp/.X11-unix
+XAUTH=/tmp/.docker.xauth
+touch $XAUTH
+xauth nlist $DISPLAY | sed -e 's/^..../ffff/' | xauth -f $XAUTH nmerge -
+
+docker run  --gpus=all --rm -it \
+        --volume=$XSOCK:$XSOCK:rw \
+        --volume=$XAUTH:$XAUTH:rw \
+        --env="XAUTHORITY=${XAUTH}" \
+        --env="DISPLAY=${DISPLAY}" \
+        --env="NVIDIA_DRIVER_CAPABILITIES=all" \
+   nvidia/cudagl:10.1-devel-ubuntu18.04  \
+    /bin/bash
 ```
