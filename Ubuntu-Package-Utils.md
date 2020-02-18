@@ -1,9 +1,11 @@
 
-## Install `add-apt-repository`
+## Use `add-apt-repository`
 * https://itsfoss.com/add-apt-repository-command-not-found/
 ```sh
 sudo apt-get install software-properties-common
 ```
+* How to use
+  * https://linuxize.com/post/how-to-add-apt-repository-in-ubuntu/
 ## Install Graphics Drivers
 ```sh
 sudo add-apt-repository ppa:graphics-drivers
