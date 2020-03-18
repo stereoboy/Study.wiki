@@ -15,5 +15,6 @@ sudo apt-get install nvidia-driver-xxx
 
 ### Downgrade pkg version
 ```sh
-apt-cache showpkg
+apt-cache showpkg <package_name>
+apt-cache show <package_name>
 ```
