@@ -16,3 +16,6 @@
   - [[ICML 2018]]
   - [[GTC 2019]]
   - [[ICCV 2019]]
+- Udacity
+  - [[RL]] Reinforcement Learning
+  - [[NLP]]
