@@ -9,7 +9,7 @@
     * Named Entity Recognition
   * Stemming & Lemmatization
 
-# NLP-Exercises: https://github.com/stereoboy/NLP-Exercises.git
+### NLP-Exercises: https://github.com/stereoboy/NLP-Exercises.git
 
-# Viterbi Algorithm
+### Viterbi Algorithm
   * 
