@@ -3,7 +3,7 @@
   - [[Physics]]
 - Tips
   - [[Python]]
-  - [[Ubuntu Package Utils]]
+  - [[Ubuntu Utils]]
   - [[Docker Tips]]
   - [[X Windows]]
   - [[Qt]]
