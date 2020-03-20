@@ -1,4 +1,11 @@
 
+# Basic Utils
+## `ldconfig` & `/etc/ld.so.conf`
+* https://unix.stackexchange.com/questions/425251/using-ldconfig-and-ld-so-conf-versus-ld-library-path
+* Tools for dynamic library loading
+
+# Package Utils
+
 ## Use `add-apt-repository`
 * https://itsfoss.com/add-apt-repository-command-not-found/
 ```sh
@@ -18,3 +25,4 @@ sudo apt-get install nvidia-driver-xxx
 apt-cache showpkg <package_name>
 apt-cache show <package_name>
 ```
+
