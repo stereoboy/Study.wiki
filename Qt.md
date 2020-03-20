@@ -1,7 +1,9 @@
 
 
 ## Install
+* Reference: https://lucidar.me/en/dev-c-cpp/how-to-install-qt-creator-on-ubuntu-18-04/
 ```
+sudo apt install build-essential qtcreator qt5-default
 ```
 ## Tools
 * `qmake`
