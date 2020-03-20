@@ -6,6 +6,7 @@
   - [[Ubuntu Package Utils]]
   - [[Docker Tips]]
   - [[X Windows]]
+  - [[Qt]]
 - 3Ds
   - [[UE4 Tips]]
   - [[Blender]]
