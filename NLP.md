@@ -16,7 +16,7 @@
 ### NLP-Exercises: https://github.com/stereoboy/NLP-Exercises.git
 
 ### Viterbi Algorithm
-  * 
+  * Dynamic Programming to get an optimal path with the highest proboblity
 ### Further Reading: Language Processing by Daniel Jurafsky and James H. Martin.
 * Chapter9 Sequence Processing with Recurrent Networks
   * https://web.stanford.edu/~jurafsky/slp3/9.pdf
