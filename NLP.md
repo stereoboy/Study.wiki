@@ -13,3 +13,9 @@
 
 ### Viterbi Algorithm
   * 
+### Further Reading: Language Processing by Daniel Jurafsky and James H. Martin.
+* Chapter9 Sequence Processing with Recurrent Networks
+  * https://web.stanford.edu/~jurafsky/slp3/9.pdf
+* Chapter10 Encoder-Decoder Models, Attention, and Contextual Embeddings: 
+  * https://web.stanford.edu/~jurafsky/slp3/10.pdf
+### 
