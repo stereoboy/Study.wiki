@@ -1,3 +1,7 @@
+## Project 01
+### HMM Tagger (Hidden Markov Model Part of Speech tagger project)
+* https://github.com/stereoboy/hmm-tagger
+
 ### AIND-NLP: https://github.com/stereoboy/AIND-NLP.git
 * Text Processing
   * Cleaning
