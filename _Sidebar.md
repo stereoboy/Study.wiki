@@ -5,6 +5,7 @@
   - [[Python]]
   - [[Ubuntu Utils]]
   - [[Docker Tips]]
+  - [[Anoconda Tips]]
   - [[X Windows]]
   - [[Qt]]
 - 3Ds
