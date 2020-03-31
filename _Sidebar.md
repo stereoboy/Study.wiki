@@ -1,23 +1,23 @@
-- Fundamentals
-  - [[Electrical Engineering]]
-  - [[Physics]]
-- Tips
-  - [[Python]]
-  - [[Ubuntu Utils]]
-  - [[Docker Tips]]
-  - [[Anoconda Tips]]
-  - [[X Windows]]
-  - [[Qt]]
-- 3Ds
-  - [[UE4 Tips]]
-  - [[Blender]]
-  - [[Build UE4 Vehicle]]
-- Conference Reviews
-  - [[Wu Tsai Neurosciences Institute 2018 Symposium]]
-  - [[CVPR 2018]]
-  - [[ICML 2018]]
-  - [[GTC 2019]]
-  - [[ICCV 2019]]
-- Udacity
-  - [[RL]]
-  - [[NLP]]
+#### Fundamentals
+- [[Electrical Engineering]]
+- [[Physics]]
+#### Tips
+- [[Python]]
+- [[Ubuntu Utils]]
+- [[Docker Tips]]
+- [[Anoconda Tips]]
+- [[X Windows]]
+- [[Qt]]
+#### 3Ds
+- [[UE4 Tips]]
+- [[Blender]]
+- [[Build UE4 Vehicle]]
+#### Conference Reviews
+- [[Wu Tsai Neurosciences Institute 2018 Symposium]]
+- [[CVPR 2018]]
+- [[ICML 2018]]
+- [[GTC 2019]]
+- [[ICCV 2019]]
+#### Udacity
+- [[RL]]
+- [[NLP]]
