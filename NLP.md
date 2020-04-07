@@ -41,3 +41,5 @@
   * One-hot-encoding
   * Word Embeddings/Word2Vec/GloVe
   * t-SNE
+## Lessong 02: Topic Modeing
+* Latent Dirichlet Allocation (http://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf)
