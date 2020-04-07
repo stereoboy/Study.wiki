@@ -33,3 +33,11 @@
     * https://medium.com/greyatom/learning-pos-tagging-chunking-in-nlp-85f7f811a8cb
   * Part-Of-Speech Tagging for Social Media Texts
     * https://link.springer.com/chapter/10.1007/978-3-642-40722-2_15
+
+# Project 02
+## Lesson 01: Feature extraction and embedding
+* Keywords
+  * Bag of wors/TF-IDF
+  * One-hot-encoding
+  * Word Embeddings/Word2Vec/GloVe
+  * t-SNE
