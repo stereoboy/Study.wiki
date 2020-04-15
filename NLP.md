@@ -43,3 +43,5 @@
   * t-SNE
 ## Lessong 02: Topic Modeing
 * Latent Dirichlet Allocation (http://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf)
+* Jupyter Notebook Exercise
+  * https://github.com/stereoboy/NLP-Exercises/tree/master/2.2-topic-modeling
