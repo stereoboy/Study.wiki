@@ -11,6 +11,15 @@ https://github.com/stereoboy/deep-reinforcement-learning
 * D4PG: DISTRIBUTED DISTRIBUTIONAL DETERMINISTIC POLICY GRADIENTS
   * https://openreview.net/pdf?id=SyZipzbCb
 
+#### 06 Benchmark Implementation
+* Benchmarking Deep Reinforcement Learning for Continuous Control
+  * https://arxiv.org/abs/1604.06778
+* Blog Article: Proximal Policy Optimization
+  * https://arxiv.org/abs/1604.06778
+
+* Deep Reinforcement Learning Doesn't Work Yet
+  * https://www.alexirpan.com/2018/02/14/rl-hard.html
+
 ## 04 Multi-Agent Reinforcement Learning
 
 
