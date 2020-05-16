@@ -34,14 +34,37 @@
   * Part-Of-Speech Tagging for Social Media Texts
     * https://link.springer.com/chapter/10.1007/978-3-642-40722-2_15
 
-# Project 02
-## Lesson 01: Feature extraction and embedding
+## Project 02
+### Lesson 01: Feature extraction and embedding
 * Keywords
   * Bag of wors/TF-IDF
   * One-hot-encoding
   * Word Embeddings/Word2Vec/GloVe
   * t-SNE
-## Lessong 02: Topic Modeing
+### Lesson 02: Topic Modeing
 * Latent Dirichlet Allocation (http://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf)
 * Jupyter Notebook Exercise
   * https://github.com/stereoboy/NLP-Exercises/tree/master/2.2-topic-modeling
+
+### Lesson 05: Deep Learning Attention
+
+* Neural Machine Translation by Jointly Learning to Align and Translate
+  * https://arxiv.org/abs/1409.0473
+
+* Effective Approaches to Attention-based Neural Machine Translation
+  * https://arxiv.org/abs/1508.04025
+
+#### Super interesting computer vision applications using attention:
+
+* Show, Attend and Tell: Neural Image Caption Generation with Visual Attention [pdf]
+  * https://arxiv.org/pdf/1502.03044.pdf
+* Bottom-Up and Top-Down Attention for Image Captioning and Visual Question Answering [pdf]
+  * https://arxiv.org/pdf/1707.07998.pdf
+* Video Paragraph Captioning Using Hierarchical Recurrent Neural Networks [pdf]
+  * https://www.cv-foundation.org/openaccess/content_cvpr_2016/app/S19-04.pdf
+* Every Moment Counts: Dense Detailed Labeling of Actions in Complex Videos [pdf]
+  * https://arxiv.org/pdf/1507.05738.pdf
+* Tips and Tricks for Visual Question Answering: Learnings from the 2017 Challenge [pdf]
+  * https://arxiv.org/pdf/1708.02711.pdf
+Visual Question Answering: A Survey of Methods and Datasets [pdf]
+  * https://arxiv.org/pdf/1607.05910.pdf
