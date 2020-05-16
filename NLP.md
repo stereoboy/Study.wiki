@@ -47,12 +47,11 @@
   * https://github.com/stereoboy/NLP-Exercises/tree/master/2.2-topic-modeling
 
 ### Lesson 05: Deep Learning Attention
-
-* Neural Machine Translation by Jointly Learning to Align and Translate
-  * https://arxiv.org/abs/1409.0473
-
-* Effective Approaches to Attention-based Neural Machine Translation
-  * https://arxiv.org/abs/1508.04025
+* Additive or multiplicative attention
+  * Neural Machine Translation by Jointly Learning to Align and Translate
+    * https://arxiv.org/abs/1409.0473
+  * Effective Approaches to Attention-based Neural Machine Translation
+    * https://arxiv.org/abs/1508.04025
 
 #### Super interesting computer vision applications using attention:
 * Show, Attend and Tell: Neural Image Caption Generation with Visual Attention [pdf]
