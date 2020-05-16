@@ -96,3 +96,7 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
       * https://arxiv.org/abs/1706.03762
     * Talk: Attention is all you need attentional neural network models – Łukasz Kaiser 
       * https://www.youtube.com/watch?v=rBCqOTEfxvg
+
+### Lesson 6: RNN Keras Lab, Deciphering Code with Character-Level RNN
+* https://github.com/stereoboy/NLP-Exercises/tree/master/2.6-rnn-keras-lab
+* 
