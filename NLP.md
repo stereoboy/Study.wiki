@@ -55,7 +55,6 @@
   * https://arxiv.org/abs/1508.04025
 
 #### Super interesting computer vision applications using attention:
-
 * Show, Attend and Tell: Neural Image Caption Generation with Visual Attention [pdf]
   * https://arxiv.org/pdf/1502.03044.pdf
 * Bottom-Up and Top-Down Attention for Image Captioning and Visual Question Answering [pdf]
@@ -66,5 +65,26 @@
   * https://arxiv.org/pdf/1507.05738.pdf
 * Tips and Tricks for Visual Question Answering: Learnings from the 2017 Challenge [pdf]
   * https://arxiv.org/pdf/1708.02711.pdf
-Visual Question Answering: A Survey of Methods and Datasets [pdf]
+* Visual Question Answering: A Survey of Methods and Datasets [pdf]
   * https://arxiv.org/pdf/1607.05910.pdf
+
+####  NLP Application: Google Neural Machine Translation
+
+The best demonstration of an application is by looking at real-world systems that are in production right now. In late 2016, Google released the following paper describing Google’s Neural Machine Translation System:
+
+* Google’s Neural Machine Translation System: Bridging the Gap between Human and Machine Translation [pdf]
+  * https://arxiv.org/pdf/1609.08144.pdf
+
+This system later went into production powering up Google Translate.
+
+Take a stab at reading the paper and connecting it to what we've discussed in this lesson so far. Below are a few questions to guide this external reading:
+
+> * Is the Google’s Neural Machine Translation System a sequence-to-sequence model?
+> * Does the model utilize attention?
+> * If the model does use attention, does it use additive or multiplicative attention?
+> * What kind of RNN cell does the model use?
+> * Does the model use bidirectional RNNs at all?
+
+* Text Summarization:
+  * Abstractive Text Summarization using Sequence-to-sequence RNNs and Beyond
+    * https://arxiv.org/pdf/1602.06023.pdf
