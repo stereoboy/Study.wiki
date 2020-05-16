@@ -90,6 +90,8 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 
 * Other Attention Methods
   * Transformer
+    * https://youtu.be/VmsR9FVpQiM
+    * https://youtu.be/F-XN72bQiMQ
     * Paper: Attention Is All You Need 
       * https://arxiv.org/abs/1706.03762
     * Talk: Attention is all you need attentional neural network models – Łukasz Kaiser 
