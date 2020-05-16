@@ -99,4 +99,5 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 
 ### Lesson 6: RNN Keras Lab, Deciphering Code with Character-Level RNN
 * https://github.com/stereoboy/NLP-Exercises/tree/master/2.6-rnn-keras-lab
-* 
+### Main Project: Machine Translation
+* https://github.com/udacity/aind2-nlp-capstone
