@@ -87,3 +87,10 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 * Text Summarization:
   * Abstractive Text Summarization using Sequence-to-sequence RNNs and Beyond
     * https://arxiv.org/pdf/1602.06023.pdf
+
+* Other Attention Methods
+  * Transformer
+    * Paper: Attention Is All You Need 
+      * https://arxiv.org/abs/1706.03762
+    * Talk: Attention is all you need attentional neural network models – Łukasz Kaiser 
+      * https://www.youtube.com/watch?v=rBCqOTEfxvg
