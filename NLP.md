@@ -1,3 +1,8 @@
+## Contents
+* [HMM Tagger](#project01)
+* [Machine Translation](#project02)
+* [DNN Speech Recognizer](#project03)
+
 ## Project 01
 ### HMM Tagger (Hidden Markov Model Part of Speech tagger project)
 * https://github.com/stereoboy/hmm-tagger
@@ -101,3 +106,5 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 * https://github.com/stereoboy/NLP-Exercises/tree/master/2.6-rnn-keras-lab
 ### Main Project: Machine Translation
 * https://github.com/udacity/aind2-nlp-capstone
+
+## Project 03
