@@ -108,3 +108,5 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 * https://github.com/udacity/aind2-nlp-capstone
 
 ## Project 03
+### Main Project: DNN Speech Recognizer
+* [LibriSpeech dataset](http://www.openslr.org/12/)
