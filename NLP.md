@@ -109,6 +109,8 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 
 ## Project 03
 ### Lesson 3: Speech Recognition
+
+#### 04 References: Signal Analysis
 * Sound: https://en.wikipedia.org/wiki/Sound
 * Signal Analysis: Cassidy, Steve. "Speech recognition." Sydney Australia (2002): Chapter 3.
   * http://web.science.mq.edu.au/~cassidy/comp449/html/ch03.html
@@ -116,7 +118,31 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
   * https://ibmathsresources.com/2014/08/14/fourier-transforms-the-most-important-tool-in-mathematics/
 * Spectrograms: Marcus, Mitch. "CIS 391 Artificial Intelligence." Philadelphia (2015). Seas.upenn.edu.
   * http://www.seas.upenn.edu/~cis391/Lectures/speech-rec.pdf
+#### 07 Feature Extraction
+* Feature Extraction: A summary of methods used in ASR:
+  * Narang, Shreya, and Ms Divya Gupta. "Speech Feature Extraction Techniques: A Review." International Journal of Computer Science and Mobile Computing 4.3 (2015): 107-114.
+    * http://www.ijcsmc.com/docs/papers/March2015/V4I3201545.pdf
+* Mel Scale
+> The Mel Scale was developed in 1937 and is based on human studies of pitch perception. At lower pitches (frequencies), humans can distinguish pitches better. Read more about it in Wikipedia (https://en.wikipedia.org/wiki/Mel_scale)
 
-#### 04 References: Signal Analysis
+* The Source/Filter Model
+  * Cassidy, Steve. "Speech recognition." Sydney Australia (2002): Chapter 7.
+    * http://web.science.mq.edu.au/~cassidy/comp449/html/ch07.html#d0e1094
+  * Cepstral Analysis : Cepstral Analysis of Speech (Theory) : Speech Signal Processing Laboratory : Electronics & Communications : IIT GUWAHATI Virtual Lab
+    * http://iitg.vlab.co.in/?sub=59&brch=164&sim=615&cnt=1
+* MFCC
+  > Mel Frequency Cepstrum Coefficient Analysis is the reduction of an audio signal to essential speech component features using both mel frequency analysis and cepstral analysis. The range of frequencies are reduced and binned into groups of frequencies that humans can distinguish. The signal is further separated into source and filter so that variations between speakers unrelated to articulation can be filtered away. The following reference provides nice visualizations of the process of audio->spectrogram->MFCC:
+  * Prahallad, Kishore. "Speech Technology: A Practical Introduction, topic: Spectrogram, Cepstrum and Mel-Frequency Analysis." Carnegie Mellon University
+    * http://www.speech.cs.cmu.edu/15-492/slides/03_mfcc.pdf
+* MFCC Deltas and Delta-Deltas
+  > Intuitively, it makes sense that changes in frequencies, deltas, and changes in changes in frequencies, delta-deltas, might also be meaningful features in speech recognition. The following succinct tutorial for MFCC's includes a short discussion on deltas and delta-deltas:
+    
+  * Mel Frequency Cepstral Coefficient (MFCC) tutorial. Practical Cryptography
+    * http://practicalcryptography.com/miscellaneous/machine-learning/guide-mel-frequency-cepstral-coefficients-mfccs/
+#### 09 Phonetics
+* 
+#### 12 Voice Data Lab
+
+#### 
 ### Main Project: DNN Speech Recognizer
 * [LibriSpeech dataset](http://www.openslr.org/12/)
