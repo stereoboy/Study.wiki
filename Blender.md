@@ -1,5 +1,6 @@
 # Blender Beginner Tutorial 
-  [Outdated] [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JYj6e-72RDs/0.jpg)](https://www.youtube.com/watch?v=JYj6e-72RDs)
+  [Outdated] 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JYj6e-72RDs/0.jpg)](https://www.youtube.com/watch?v=JYj6e-72RDs)
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/TPrnSACiTJ4/0.jpg)](https://www.youtube.com/watch?v=TPrnSACiTJ4)
 
@@ -14,3 +15,6 @@
 * Export FBX >> Armature >> enable "Only Deform Bones & disable Add Leaf Bones
 * Export FBX >> Main >> Forward "X Forwad" & Up "Z Up"
 
+# Texturing
+* Sphere Texturing
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dBc3VS0RbB8/0.jpg)](https://youtu.be/dBc3VS0RbB8)
