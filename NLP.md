@@ -108,5 +108,15 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 * https://github.com/udacity/aind2-nlp-capstone
 
 ## Project 03
+### Lesson 3: Speech Recognition
+* Sound: https://en.wikipedia.org/wiki/Sound
+* Signal Analysis: Cassidy, Steve. "Speech recognition." Sydney Australia (2002): Chapter 3.
+  * http://web.science.mq.edu.au/~cassidy/comp449/html/ch03.html
+* Fourier Analysis: Fourier Transforms – the most important tool in mathematics?. (2014). IB Maths Resources from British International School Phuket.
+  * https://ibmathsresources.com/2014/08/14/fourier-transforms-the-most-important-tool-in-mathematics/
+* Spectrograms: Marcus, Mitch. "CIS 391 Artificial Intelligence." Philadelphia (2015). Seas.upenn.edu.
+  * http://www.seas.upenn.edu/~cis391/Lectures/speech-rec.pdf
+
+#### 04 References: Signal Analysis
 ### Main Project: DNN Speech Recognizer
 * [LibriSpeech dataset](http://www.openslr.org/12/)
