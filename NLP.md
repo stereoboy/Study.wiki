@@ -170,5 +170,23 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
       * https://lagunita.stanford.edu/c4x/Engineering/CS-224N/asset/slp4.pdf
     * Jurafsky, Daniel. "CS124 - From Languages to Information". Stanford University.Language Modeling. Slides
       * http://web.stanford.edu/class/cs124/lec/languagemodeling2016.pdf
+#### 22. Connectionist Temporal Classification
+* Graves, Alex, et al. "Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks." Proceedings of the 23rd international conference on Machine learning. ACM, 2006.
+  * http://machinelearning.wustl.edu/mlpapers/paper_files/icml2006_GravesFGS06.pdf
+#### 23. References: Deep Neural Network ASR
+* Deep Speech 2
+  > The following presentation, slides, and paper from Baidu on DeepSpeech 2 were important resources for the development of this course and its capstone project:
+  * Amodei, Dario, et al. "Deep speech 2: End-to-end speech recognition in english and mandarin." International Conference on Machine Learning. 2016.
+    * https://arxiv.org/pdf/1512.02595v1.pdf
+  * Presentation: https://www.youtube.com/watch?v=g-sndkf7mCs
+  * Slides: https://cs.stanford.edu/~acoates/ba_dls_speech2016.pdf
+* Language modeling with CTC
+  * Gram-CTC from Baidu on integrating a language model into CTC for better performance:
+    * Liu, Hairong, et al. "Gram-CTC: Automatic Unit Selection and Target Decomposition for Sequence Labelling." arXiv preprint arXiv:1703.00096 (2017).
+      * https://arxiv.org/pdf/1703.00096.pdf
+  * Language modeling with CTC based on weighted finite-state transducers (WFSTs):
+    * Miao, Yajie, Mohammad Gowayyed, and Florian Metze. "EESEN: End-to-end speech recognition using deep RNN models and WFST-based decoding." Automatic Speech Recognition and Understanding (ASRU), 2015 IEEE Workshop on. IEEE, 2015.
+      * https://arxiv.org/pdf/1507.08240.pdf
+    * Slides: http://people.csail.mit.edu/jrg/meetings/CTC-Dec07.pdf
 ### Main Project: DNN Speech Recognizer
 * [LibriSpeech dataset](http://www.openslr.org/12/)
