@@ -140,7 +140,9 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
   * Mel Frequency Cepstral Coefficient (MFCC) tutorial. Practical Cryptography
     * http://practicalcryptography.com/miscellaneous/machine-learning/guide-mel-frequency-cepstral-coefficients-mfccs/
 #### 09 Phonetics
-* 
+* Phoneme/Grapheme
+* Lexical Decoding
+* Lexicon
 #### 12 Voice Data Lab
 
 #### 
