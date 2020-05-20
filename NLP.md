@@ -144,7 +144,31 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 * Lexical Decoding
 * Lexicon
 #### 12 Voice Data Lab
+* https://github.com/udacity/AIND-VUI-Lab-Voice-Data
+* Sonic Visualizer
+  * https://www.sonicvisualiser.org/download.html
+#### 14. Acoustic Models and the Trouble with Time
+* DTW (Dynamic Time Warping)
+* CTC (Connectionist Temporal Classification)
+#### 19. References: Traditional ASR 
+> A bit of Computer History Museum nostalgia on Speech Recognition presents what we think of now as "Traditional" ASR:
+  * Kai-Fu Lee (Apple) in 1993. Computer History Museum video.
+    * https://youtu.be/PJ_KCTsOCrs
 
-#### 
+* Acoustic Models with HMMs
+  > HMMs are the primary probabalistic model in traditional ASR systems. The following slide decks from Carnegie Mellon include very helpful and detailed visualizations of HMM's, the Viterbi Trellis, State Tying, and more from the Carnegie Mellon:
+  * Raj, Bhiksha, and Rita Singh. "Design and implementation of speech recognition systems." Carnegie Mellon School of Computer Science (2011).
+    * slides - HMMs
+      * http://www.cs.cmu.edu/~bhiksha/courses/11-756.asr/spring2014/lectures/class7-8.hmm.pdf
+    * slides - Continuous Speech 
+      * http://www.cs.cmu.edu/~bhiksha/courses/11-756.asr/spring2014/lectures/class9.continuousspeech.pdf
+    * slides - HMM tying
+      * http://asr.cs.cmu.edu/spring2011/class21.6apr/class21.subwordunits.pdf
+* N-Grams
+  > N-Grams provide a way to constrain a series of words by chaining the probabilities of the words that came before. For more on creating and using N-Grams, see the references below:
+    * Martin, James H., and Daniel Jurafsky. "Speech and language processing." International Edition 710 (2014). Chapter 4 Draft.
+      * https://lagunita.stanford.edu/c4x/Engineering/CS-224N/asset/slp4.pdf
+    * Jurafsky, Daniel. "CS124 - From Languages to Information". Stanford University.Language Modeling. Slides
+      * http://web.stanford.edu/class/cs124/lec/languagemodeling2016.pdf
 ### Main Project: DNN Speech Recognizer
 * [LibriSpeech dataset](http://www.openslr.org/12/)
