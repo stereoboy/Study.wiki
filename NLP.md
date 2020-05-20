@@ -28,7 +28,8 @@
   * https://web.stanford.edu/~jurafsky/slp3/9.pdf
 * Chapter10 Encoder-Decoder Models, Attention, and Contextual Embeddings: 
   * https://web.stanford.edu/~jurafsky/slp3/10.pdf
-### HMM-Tagger: https://github.com/stereoboy/hmm-tagger/
+### Main Project: HMM-Tagger
+* https://github.com/stereoboy/hmm-tagger/
 * Speech and Language Processing (3rd ed. draft)
   * Dan Jurafsky and James H. Martin
   * https://web.stanford.edu/~jurafsky/slp3/
