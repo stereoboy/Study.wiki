@@ -2,6 +2,7 @@
 * [Project 01: HMM Tagger](#project-01)
 * [Project 02: Machine Translation](#project-02)
 * [Project 03: DNN Speech Recognizer](#project-03)
+  * [DNN Speech Recognizer](#main-project-dnn-speech-recognizer)
 
 ## Project 01
 ### HMM Tagger (Hidden Markov Model Part of Speech tagger project)
