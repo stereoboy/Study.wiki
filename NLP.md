@@ -2,6 +2,7 @@
 * [Project 01: HMM Tagger](#project-01)
   * [Part of Speech Tagging](#main-project-hmm-tagger)
 * [Project 02: Machine Translation](#project-02)
+  * [Machine Translation](#main-project-machine-translation)
 * [Project 03: DNN Speech Recognizer](#project-03)
   * [DNN Speech Recognizer](#main-project-dnn-speech-recognizer)
 
@@ -192,4 +193,5 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
       * https://arxiv.org/pdf/1507.08240.pdf
     * Slides: http://people.csail.mit.edu/jrg/meetings/CTC-Dec07.pdf
 ### Main Project: DNN Speech Recognizer
+* https://github.com/stereoboy/AIND-VUI-Capstone
 * [LibriSpeech dataset](http://www.openslr.org/12/)
