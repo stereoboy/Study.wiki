@@ -1,12 +1,11 @@
 ## Contents
 * [Project 01: HMM Tagger](#project-01)
+  * [Part of Speech Tagging](#main-project-hmm-tagger)
 * [Project 02: Machine Translation](#project-02)
 * [Project 03: DNN Speech Recognizer](#project-03)
   * [DNN Speech Recognizer](#main-project-dnn-speech-recognizer)
 
 ## Project 01
-### HMM Tagger (Hidden Markov Model Part of Speech tagger project)
-* https://github.com/stereoboy/hmm-tagger
 
 ### AIND-NLP: https://github.com/stereoboy/AIND-NLP.git
 * Text Processing
@@ -28,7 +27,9 @@
   * https://web.stanford.edu/~jurafsky/slp3/9.pdf
 * Chapter10 Encoder-Decoder Models, Attention, and Contextual Embeddings: 
   * https://web.stanford.edu/~jurafsky/slp3/10.pdf
+
 ### Main Project: HMM-Tagger
+#### Hidden Markov Model Part of Speech tagger project
 * https://github.com/stereoboy/hmm-tagger/
 * Speech and Language Processing (3rd ed. draft)
   * Dan Jurafsky and James H. Martin
@@ -107,7 +108,7 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 ### Lesson 6: RNN Keras Lab, Deciphering Code with Character-Level RNN
 * https://github.com/stereoboy/NLP-Exercises/tree/master/2.6-rnn-keras-lab
 ### Main Project: Machine Translation
-* https://github.com/udacity/aind2-nlp-capstone
+* https://github.com/stereoboy/aind2-nlp-capstone
 
 ## Project 03
 ### Lesson 3: Speech Recognition
