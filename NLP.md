@@ -196,6 +196,10 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 * https://github.com/stereoboy/AIND-VUI-Capstone
 * [LibriSpeech dataset](http://www.openslr.org/12/)
 * References
+  * Recurrent Neural Networks Tutorial, Part 3 – Backpropagation Through Time and Vanishing Gradients
+    * http://www.wildml.com/2015/10/recurrent-neural-networks-tutorial-part-3-backpropagation-through-time-and-vanishing-gradients/
+  * On the difficulty of training Recurrent Neural Networks
+    * https://arxiv.org/pdf/1211.5063.pdf
   * Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks
     * http://www.cs.toronto.edu/~graves/icml_2006.pdf
   * A Theoretically Grounded Application of Dropout in Recurrent Neural Networks
