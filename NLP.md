@@ -195,3 +195,16 @@ Take a stab at reading the paper and connecting it to what we've discussed in th
 ### Main Project: DNN Speech Recognizer
 * https://github.com/stereoboy/AIND-VUI-Capstone
 * [LibriSpeech dataset](http://www.openslr.org/12/)
+* References
+  * Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks
+    * http://www.cs.toronto.edu/~graves/icml_2006.pdf
+  * A Theoretically Grounded Application of Dropout in Recurrent Neural Networks
+    * https://arxiv.org/abs/1512.05287
+  * WaveNet: A Generative Model for Raw Audio
+    * https://arxiv.org/abs/1609.03499
+  * Towards End-to-End Speech Recognition with Deep Convolutional Neural Networks
+    * https://arxiv.org/abs/1701.02720
+  * HYBRID SPEECH RECOGNITION WITH DEEP BIDIRECTIONAL LSTM
+    * https://www.cs.toronto.edu/~graves/asru_2013.pdf
+  * Deep Speech 2: End-to-End Speech Recognition in English and Mandarin
+    * https://arxiv.org/abs/1512.02595
