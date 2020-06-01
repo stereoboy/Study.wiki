@@ -20,3 +20,6 @@
 * Sphere Texturing
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dBc3VS0RbB8/0.jpg)](https://youtu.be/dBc3VS0RbB8)
+
+# Exporting with Forward and Up
+* https://blender.stackexchange.com/questions/168260/fbx-export-what-does-forward-up-assignment-do
