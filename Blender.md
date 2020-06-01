@@ -23,3 +23,4 @@
 
 # Exporting with Forward and Up
 * https://blender.stackexchange.com/questions/168260/fbx-export-what-does-forward-up-assignment-do
+[![IMAGE ALT TEXT HERE](https://i.stack.imgur.com/tcTra.png)](https://blender.stackexchange.com/questions/168260/fbx-export-what-does-forward-up-assignment-do)
