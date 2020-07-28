@@ -1,4 +1,3 @@
-
 ### add_definitions
 * https://stackoverflow.com/questions/5403705/cmake-add-definitions-and-compile-definitions-how-to-see-them
 
@@ -29,3 +28,7 @@ foreach(_var IN LISTS _vars)
     message(STATUS "${_var} = ${${_var}}")
 endforeach()
 ```
+
+### Building Cross-Platform CUDA Applications with CMake
+* https://developer.nvidia.com/blog/building-cuda-applications-cmake/
+
