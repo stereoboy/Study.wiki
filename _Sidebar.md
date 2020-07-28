@@ -8,6 +8,7 @@
 - [[Anoconda Tips]]
 - [[X Windows]]
 - [[Qt]]
+- [[CMake]]
 #### 3Ds
 - [[UE4 Tips]]
 - [[Blender]]
