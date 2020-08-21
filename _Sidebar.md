@@ -1,6 +1,8 @@
 #### Fundamentals
 - [[Electrical Engineering]]
 - [[Physics]]
+#### HW
+- [[Arduino]]
 #### Tips
 - [[Python]]
 - [[Ubuntu Utils]]
