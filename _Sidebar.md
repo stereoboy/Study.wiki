@@ -3,6 +3,7 @@
 - [[Physics]]
 #### HW
 - [[Arduino]]
+- [[FPGA]]
 #### Tips
 - [[Python]]
 - [[Ubuntu Utils]]
