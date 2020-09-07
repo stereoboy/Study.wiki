@@ -1,0 +1,11 @@
+## Contents
+
+## HW
+### Xilinx
+
+### Digilent Nexys A7
+* https://reference.digilentinc.com/reference/programmable-logic/nexys-a7/start
+* 
+```
+The only difference between the Nexys A7 and Nexys 4 DDR is the addition of the Nexys A7-50T variant of the Nexys A7, which has a smaller gate array. The Nexys A7-100T variant is functionally identical to the Nexys 4 DDR.
+```
