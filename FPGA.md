@@ -1,5 +1,10 @@
 ## Contents
 
+## Lectures
+* "FPGA 강의"
+  * https://blog.naver.com/PostView.nhn?blogId=ansdbtls4067&logNo=221238865180&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView
+
+
 ## HW
 ### Xilinx
 
