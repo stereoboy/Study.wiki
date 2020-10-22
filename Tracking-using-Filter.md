@@ -8,9 +8,18 @@
 ## Kalman Filter for Acceration
 
 * http://campar.in.tum.de/Chair/KalmanFilter
+
 ![](http://campar.in.tum.de/twiki/pub/Chair/KalmanFilter/statevector_position.jpg)
+
 ![](http://campar.in.tum.de/twiki/pub/Chair/KalmanFilter/processmodel.jpg)
+
 ![](http://campar.in.tum.de/twiki/pub/Chair/KalmanFilter/processmodel_position.jpg)
+
+![](http://campar.in.tum.de/twiki/pub/Chair/KalmanFilter/measurementmodel.jpg)
+
+![](http://campar.in.tum.de/twiki/pub/Chair/KalmanFilter/measurementmodel_position.jpg)
+
+![](http://campar.in.tum.de/twiki/pub/Chair/KalmanFilter/updates_discrete2.jpg)
 
 ## Udacity
 ### Extended Kalman Filter Example
