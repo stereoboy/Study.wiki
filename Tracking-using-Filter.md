@@ -5,6 +5,11 @@
 
 * Udacity
   * https://www.youtube.com/watch?v=4S-sx5_cmLU&list=PL4C121408C7B39019&index=10
+## Kalman Filter for Acceration
+
+* http://campar.in.tum.de/Chair/KalmanFilter
+
+![](http://campar.in.tum.de/twiki/pub/Chair/KalmanFilter/processmodel_position.jpg)
 
 ## Udacity
 ### Extended Kalman Filter Example
