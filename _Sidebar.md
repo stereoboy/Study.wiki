@@ -1,6 +1,7 @@
 #### Fundamentals
 - [[Electrical Engineering]]
 - [[Physics]]
+- [[Kalman Filter]]
 #### HW
 - [[Arduino]]
 - [[FPGA]]
