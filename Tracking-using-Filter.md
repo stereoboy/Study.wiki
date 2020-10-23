@@ -1,7 +1,11 @@
 
+## Matlab Understanding Kalman Filters
+* https://www.youtube.com/playlist?list=PLn8PRpmsu08pzi6EMiYnR-076Mh-q3tWr
 
 * Understanding Kalman Filters, Part 5: Nonlinear State Estimators
-  * https://www.youtube.com/watch?v=Vefia3JMeHE
+  * https://youtu.be/Vefia3JMeHE
+* Understanding Kalman Filters, Part 6: How to Use a Kalman Filter in Simulink
+  * https://youtu.be/ouRM4sgoVs8
 
 * Udacity
   * https://www.youtube.com/watch?v=4S-sx5_cmLU&list=PL4C121408C7B39019&index=10
