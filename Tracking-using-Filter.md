@@ -1,3 +1,5 @@
+## Steven L. Brunton's Control Bootcamp
+* https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m
 
 ## Matlab Understanding Kalman Filters
 * https://www.youtube.com/playlist?list=PLn8PRpmsu08pzi6EMiYnR-076Mh-q3tWr
