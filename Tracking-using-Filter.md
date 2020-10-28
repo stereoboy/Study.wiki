@@ -11,6 +11,10 @@
 
 * Udacity
   * https://www.youtube.com/watch?v=4S-sx5_cmLU&list=PL4C121408C7B39019&index=10
+
+## Matlab Model Predictive Control
+* https://www.youtube.com/playlist?list=PLn8PRpmsu08ozoeoXgxPSBKLyd4YEHww8
+
 ## Kalman Filter for Acceration
 
 * http://campar.in.tum.de/Chair/KalmanFilter
