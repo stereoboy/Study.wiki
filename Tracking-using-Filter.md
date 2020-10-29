@@ -39,8 +39,10 @@
 * EKF for RADAR Measurement
   * https://winfriedauner.de/projects/extended_kalman/
 * `H` matrix of Radar Measurement to State is non-linear.
+* `F` matrix of Dynamic System model is linear.
 ### Unscented Kalman Filter Example
 * https://github.com/stereoboy/CarND-Unscented-Kalman-Filter-Project
 #### Descriptions
 * https://winfriedauner.de/projects/unscented
-
+* `H` matrix of Measurement to State is non-linear.
+* `F` matrix of Dynamic System model is also non-linear.
