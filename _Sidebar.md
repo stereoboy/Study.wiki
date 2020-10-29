@@ -2,6 +2,7 @@
 - [[Electrical Engineering]]
 - [[Physics]]
 - [[Tracking using Filter]]
+- [[Control and Planning]]
 #### HW
 - [[Arduino]]
 - [[FPGA]]
