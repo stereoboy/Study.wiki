@@ -9,6 +9,8 @@
   * https://ghebook.blogspot.com/2020/06/simple-pendulum.html
 * Simple Pendulum (Daniel A. Russell, Ph.D. Graduate Program in Acoustics The Pennsylvania State University)
   * https://www.acs.psu.edu/drussell/Demos/Pendulum/Pendula.html#:~:text=A%20simple%20pendulum%20consists%20of,and%20forth%20with%20periodic%20motion.
+* Kalman Filtering in a Mass-Spring System
+  * http://rtg.math.ncsu.edu/wp-content/uploads/sites/3/2016/07/Kalman-Filter-Practical.pdf
 
 ## Steven L. Brunton's Control Bootcamp
 * https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m
