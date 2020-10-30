@@ -1,3 +1,15 @@
+
+## Theory
+* Kalman Filter WIKI
+  * https://en.wikipedia.org/wiki/Kalman_filter
+### Simple pendulum
+* Simple Pendulum WIKI
+  * https://namu.wiki/w/%EB%8B%A8%EC%A7%84%EC%9E%90
+* Simple Pendulum Dynamics
+  * https://ghebook.blogspot.com/2020/06/simple-pendulum.html
+* Simple Pendulum (Daniel A. Russell, Ph.D. Graduate Program in Acoustics The Pennsylvania State University)
+  * https://www.acs.psu.edu/drussell/Demos/Pendulum/Pendula.html#:~:text=A%20simple%20pendulum%20consists%20of,and%20forth%20with%20periodic%20motion.
+
 ## Steven L. Brunton's Control Bootcamp
 * https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m
 
