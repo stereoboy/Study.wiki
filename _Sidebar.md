@@ -3,6 +3,7 @@
 - [[Physics]]
 - [[Tracking using Filter]]
 - [[Control and Planning]]
+- [[Math]]
 #### HW
 - [[Arduino]]
 - [[FPGA]]
