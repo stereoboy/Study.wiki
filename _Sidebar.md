@@ -28,3 +28,5 @@
 #### Udacity
 - [[RL]]
 - [[NLP]]
+#### Coursera
+- [Robotics](https://github.com/stereoboy/Coursera/wiki/Robotics-UPENN)
