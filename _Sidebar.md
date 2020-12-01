@@ -16,7 +16,7 @@
 - [[Qt]]
 - [[CMake]]
 #### Web
-- [[Web]]
+- [Web](https://github.com/stereoboy/webserver_samples/wiki)
 #### 3Ds
 - [[UE4 Tips]]
 - [[Blender]]
