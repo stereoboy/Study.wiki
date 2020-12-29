@@ -4,7 +4,10 @@
 * "FPGA 강의"
   * https://blog.naver.com/PostView.nhn?blogId=ansdbtls4067&logNo=221238865180&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView
 
+* https://blog.naver.com/chacagea/221745783425
 
+* Verilog and ModelSim
+  * https://youtube.com/playlist?list=PLieE0qnqO2kSZPQPMk8Vf1Rn_dAfRBs2-
 ## HW
 ### Xilinx
 
