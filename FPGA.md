@@ -17,3 +17,9 @@
 ```
 The only difference between the Nexys A7 and Nexys 4 DDR is the addition of the Nexys A7-50T variant of the Nexys A7, which has a smaller gate array. The Nexys A7-100T variant is functionally identical to the Nexys 4 DDR.
 ```
+
+### Digilent Zybo Z7-20: Zynq-7000 ARM/FPGA SoC Development Board
+* https://www.devicemart.co.kr/goods/view?no=1377333
+#### Blogs
+* https://blog.naver.com/no1_devicemart/221895210415
+* https://blog.naver.com/chacagea/221745783425
