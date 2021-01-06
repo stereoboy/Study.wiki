@@ -19,8 +19,10 @@ The only difference between the Nexys A7 and Nexys 4 DDR is the addition of the 
 ```
 
 ### Digilent Zybo Z7-20: Zynq-7000 ARM/FPGA SoC Development Board
-* https://www.devicemart.co.kr/goods/view?no=1377333
-* https://www.devicemart.co.kr/goods/view?no=1383612
+* https://reference.digilentinc.com/reference/programmable-logic/zybo-z7/start
+* Buy
+  * https://www.devicemart.co.kr/goods/view?no=1377333
+  * https://www.devicemart.co.kr/goods/view?no=1383612
 #### Blogs
 * https://blog.naver.com/no1_devicemart/221895210415
 * https://blog.naver.com/chacagea/221745783425
