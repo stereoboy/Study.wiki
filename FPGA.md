@@ -28,7 +28,22 @@
 
 ### Memos
 * Clock 관련
+  * Reference: (온라인 워크숍 25강) [Verilog 강의 25강] STEP Motor Controller 1
+
+    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/WzZxP3gL1Ds/0.jpg)](https://youtu.be/WzZxP3gL1Ds)
+
   * 보드의 CLK 주파수는 고정된 값이다. 각 보드 업체의 Reference Guide의 Spec을 확인하자.
-  * CLK 쪼개기 같은 함수를 Xilinx IP에서 제공한다. 이것은 C언어의 라이브러리 같은 기능인듯하다. <- 공부를 더 하자
+  * CLK 쪼개기 같은 함수를 Xilinx IP에서 제공한다. 이것은 C언어의 라이브러리 같은 기능인듯하다. 
     * Clocking Wizard v6.0 LogiCORE IP Product Guide
       * https://www.xilinx.com/support/documentation/ip_documentation/clk_wiz/v6_0/pg065-clk-wiz.pdf
+  * Timing Report
+    * Implementation(Left Menu Window) -> Floorplanning(Right Upper Corner)-> Timing Tab -> Design Timing Summary(Left Submenu Window) -> Setup/Hold Pulse Width
+    * Negative Slack이 Minus 값을 갖는다면 문제가 발생한다
+
+* Verilog Semantics
+  * Register Shift
+     ```verilog
+     reg [7:0] byte;
+     wire tx;
+     byte = {byte[6:0], tx};
+     ```
