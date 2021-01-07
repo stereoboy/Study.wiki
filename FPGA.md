@@ -26,3 +26,7 @@ The only difference between the Nexys A7 and Nexys 4 DDR is the addition of the 
 #### Blogs
 * https://blog.naver.com/no1_devicemart/221895210415
 * https://blog.naver.com/chacagea/221745783425
+
+### Memos
+* 보드의 CLK 주파수는 고정된 값이다. 각 보드 업체의 Reference Guide의 Spec을 확인하자.
+* CLK 쪼개기 같은 함수를 Xilinx IP에서 제공한다. 이것은 C언어의 라이브러리 같은 기능인듯하다. <- 공부를 더 하자
