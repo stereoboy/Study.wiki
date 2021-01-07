@@ -8,6 +8,10 @@
 
 * Verilog and ModelSim
   * https://youtube.com/playlist?list=PLieE0qnqO2kSZPQPMk8Vf1Rn_dAfRBs2-
+* Xilinx Vivado Tutorials
+  * Simulation Tutorial
+    * zipped files: https://www.xilinx.com/products/design-tools/vivado.html?resultsTablePreSelect=xlnxdocumenttypes:Tutorials#documentation
+    * doc: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2020_2/ug937-vivado-design-suite-simulation-tutorial.pdf
 ## HW
 ### Xilinx
 
