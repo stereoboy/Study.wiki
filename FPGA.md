@@ -12,7 +12,7 @@
   * Simulation Tutorial
     * https://www.xilinx.com/video/hardware/logic-simulation.html
     * zipped files:https://www.xilinx.com/support/documentation-navigation/see-all-versions.html?xlnxproducttypes=Design%20Tools&xlnxdocumentid=UG937
-    * doc: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2020_2/ug937-vivado-design-suite-simulation-tutorial.pdf
+    * doc: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2020_1/ug937-vivado-design-suite-simulation-tutorial.pdf
 ## HW
 ### Xilinx
 
