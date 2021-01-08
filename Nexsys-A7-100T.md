@@ -1,4 +1,4 @@
-#### USB(PC Host)<->UART-Bridge(Nexys)를 통한 통신
+### USB Port(Virtual COM on PC Host through USB)<->USB-UART Bridge(Nexys)를 통한 통신
 * Setup 1: /devy/ttyUSB# 선택  
   * ```$ tail -f -n 30 /var/log/syslog``` 를 보면 다음과 같이 ttyUSB1로 연결된 것을 확인 가능하다.
 ```sh
