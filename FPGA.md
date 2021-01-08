@@ -16,6 +16,9 @@
 ### VHDL Tutorial
 * https://course.ccs.neu.edu/cs3650/ssl/TEXT-CD/Content/Tutorials/VHDL/vhdl-tutorial.pdf
 * https://www.ics.uci.edu/~jmoorkan/vhdlref/Synario%20VHDL%20Manual.pdf
+
+### Verilog2VHDL
+* http://www.syncad.com/web_manual_bughunter_verilogger/bughunter_verilogger_main_index.html?v2vh_appendix.htm
 ## HW
 ### Xilinx
 
