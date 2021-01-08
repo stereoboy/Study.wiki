@@ -7,6 +7,7 @@
 #### HW
 - [[Arduino]]
 - [[FPGA]]
+  - [[Nexsys A7 100T]]
 #### Tips
 - [[Python]]
 - [[Ubuntu Utils]]
