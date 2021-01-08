@@ -20,10 +20,13 @@
 * https://reference.digilentinc.com/reference/programmable-logic/nexys-a7/start
 * Comments
   > The only difference between the Nexys A7 and Nexys 4 DDR is the addition of the Nexys A7-50T variant of the Nexys A7, which has a smaller gate array. The Nexys A7-100T variant is functionally identical to the Nexys 4 DDR.
-
+  * Nexys A7 Reference Manual (HW Spec Overview)
+    * https://reference.digilentinc.com/reference/programmable-logic/nexys-a7/reference-manual
 
 ### Digilent Zybo Z7-20: Zynq-7000 ARM/FPGA SoC Development Board
 * https://reference.digilentinc.com/reference/programmable-logic/zybo-z7/start
+  * Zybo Reference Manual
+    * https://reference.digilentinc.com/reference/programmable-logic/zybo/reference-manual
 * Buy
   * https://www.devicemart.co.kr/goods/view?no=1377333
   * https://www.devicemart.co.kr/goods/view?no=1383612
