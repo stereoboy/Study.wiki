@@ -13,6 +13,7 @@
     * https://www.xilinx.com/video/hardware/logic-simulation.html
     * zipped files:https://www.xilinx.com/support/documentation-navigation/see-all-versions.html?xlnxproducttypes=Design%20Tools&xlnxdocumentid=UG937
     * doc: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2020_1/ug937-vivado-design-suite-simulation-tutorial.pdf
+  * Clock Wizard: https://www.xilinx.com/support/documentation/ip_documentation/clk_wiz/v6_0/pg065-clk-wiz.pdf
 ### Verilog Tutorial
 * http://classweb.ece.umd.edu/enee359a/verilog_tutorial.pdf
 ### VHDL Tutorial
