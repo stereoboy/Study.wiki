@@ -8,6 +8,7 @@
 - [[Arduino]]
 - [[FPGA]]
   - [[Nexsys A7 100T]]
+- [[Serial Programming]]
 #### Tips
 - [[Python]]
 - [[Ubuntu Utils]]
