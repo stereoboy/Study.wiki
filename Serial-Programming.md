@@ -1,4 +1,5 @@
 
+## References
 ### Simple Example
 * https://stackoverflow.com/questions/6947413/how-to-open-read-and-write-from-serial-port-in-c
 
@@ -89,12 +90,12 @@ char buf [100];
 int n = read (fd, buf, sizeof buf);  // read up to 100 characters if ready to read
 ```
 
-
-## Serial Programming HOWTO
+### HOWTOs
+#### Serial Programming HOWTO
 * https://tldp.org/HOWTO/Serial-Programming-HOWTO/
 
-## Serial Programming Guide for POSIX Operating Systems
+#### Serial Programming Guide for POSIX Operating Systems
 * https://www.cmrr.umn.edu/~strupp/serial.html
 
-## Understanding UNIX termios VMIN and VTIME
+#### Understanding UNIX termios VMIN and VTIME
 * http://www.unixwiz.net/techtips/termios-vmin-vtime.html
