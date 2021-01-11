@@ -93,5 +93,8 @@ int n = read (fd, buf, sizeof buf);  // read up to 100 characters if ready to re
 ## Serial Programming HOWTO
 * https://tldp.org/HOWTO/Serial-Programming-HOWTO/
 
+## Serial Programming Guide for POSIX Operating Systems
+* https://www.cmrr.umn.edu/~strupp/serial.html
+
 ## Understanding UNIX termios VMIN and VTIME
 * http://www.unixwiz.net/techtips/termios-vmin-vtime.html
