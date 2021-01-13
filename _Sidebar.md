@@ -17,6 +17,7 @@
 - [[X Windows]]
 - [[Qt]]
 - [[CMake]]
+- [[Cuda]]
 #### Web
 - [Web](https://github.com/stereoboy/webserver_samples/wiki)
 #### 3Ds
