@@ -15,8 +15,11 @@
     * doc: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2020_1/ug937-vivado-design-suite-simulation-tutorial.pdf
   * Clock Wizard: https://www.xilinx.com/support/documentation/ip_documentation/clk_wiz/v6_0/pg065-clk-wiz.pdf
 
-  * IP Integrator 
-    * Block Ram Example: https://youtu.be/SGvYkA87W20
+  * IP Integrator, Block Ram Example
+
+    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/gfpE81yMBwQ/0.jpg)](https://youtu.be/gfpE81yMBwQ)
+    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SGvYkA87W20/0.jpg)](https://youtu.be/SGvYkA87W20) 
+
 ### Verilog Tutorial
 * http://classweb.ece.umd.edu/enee359a/verilog_tutorial.pdf
 ### VHDL Tutorial
