@@ -19,6 +19,7 @@
 
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/gfpE81yMBwQ/0.jpg)](https://youtu.be/gfpE81yMBwQ)
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SGvYkA87W20/0.jpg)](https://youtu.be/SGvYkA87W20) 
+    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/fqUuvwl4QJA/0.jpg)](https://youtu.be/fqUuvwl4QJA) 
 
 ### Verilog Tutorial
 * http://classweb.ece.umd.edu/enee359a/verilog_tutorial.pdf
