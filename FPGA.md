@@ -9,6 +9,8 @@
 * Verilog and ModelSim
   * https://youtube.com/playlist?list=PLieE0qnqO2kSZPQPMk8Vf1Rn_dAfRBs2-
 * Xilinx Vivado Tutorials
+  * IP Documents
+    * https://www.xilinx.com/products/intellectual-property.html
   * Simulation Tutorial
     * https://www.xilinx.com/video/hardware/logic-simulation.html
     * zipped files:https://www.xilinx.com/support/documentation-navigation/see-all-versions.html?xlnxproducttypes=Design%20Tools&xlnxdocumentid=UG937
