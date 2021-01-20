@@ -1,5 +1,5 @@
 ## Contents
-
+> Vitis는 Vivado WebPack(무료버전) 2020.2 에 포함되지 않는다. 2018.2 에는 예전 버전인 Xilinx SDK로 포함되어 있다.
 ## Lectures
 * "FPGA 강의"
   * https://blog.naver.com/PostView.nhn?blogId=ansdbtls4067&logNo=221238865180&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView
@@ -22,6 +22,7 @@
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/gfpE81yMBwQ/0.jpg)](https://youtu.be/gfpE81yMBwQ)
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SGvYkA87W20/0.jpg)](https://youtu.be/SGvYkA87W20) 
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/fqUuvwl4QJA/0.jpg)](https://youtu.be/fqUuvwl4QJA) 
+
   * VITIS IDE for C/C++ Programming
     
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/B_JA8MWJ41E/0.jpg)](https://youtu.be/B_JA8MWJ41E)
