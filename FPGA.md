@@ -57,6 +57,8 @@
 * https://blog.naver.com/chacagea/221745783425
 
 ### Memos
+* Vitis Launch Failed
+  > https://forums.xilinx.com/t5/Vitis-Acceleration-SDAccel-SDSoC/Vitis-doesn-t-start/td-p/1074165
 * Clock 관련
   * Reference: (온라인 워크숍 25강) [Verilog 강의 25강] STEP Motor Controller 1
 
