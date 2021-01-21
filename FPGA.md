@@ -55,6 +55,9 @@
 ## HW
 ### Xilinx
 
+### Zed Board
+* https://www.fpgadeveloper.com/2014/03/comparison-of-zynq-boards.html/
+
 ### Digilent Nexys A7
 * https://reference.digilentinc.com/reference/programmable-logic/nexys-a7/start
 * Comments
@@ -70,8 +73,13 @@
   * https://www.devicemart.co.kr/goods/view?no=1377333
   * https://www.devicemart.co.kr/goods/view?no=1383612
 #### Blogs
+
 * https://blog.naver.com/no1_devicemart/221895210415
 * https://blog.naver.com/chacagea/221745783425
+
+### Digilent ZedBoard
+* https://reference.digilentinc.com/reference/programmable-logic/zedboard/start
+
 
 ### Memos
 * Vitis Launch Failed
