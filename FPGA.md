@@ -23,10 +23,18 @@
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SGvYkA87W20/0.jpg)](https://youtu.be/SGvYkA87W20) 
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/fqUuvwl4QJA/0.jpg)](https://youtu.be/fqUuvwl4QJA) 
 
-  * VITIS IDE for C/C++ Programming
+  * Vitis IDE for C/C++ Programming
     
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/B_JA8MWJ41E/0.jpg)](https://youtu.be/B_JA8MWJ41E)
 
+
+  * Getting started with Xilinx Vitis SDK and Vivado 2019.2 using Digilent Arty Z7 Zynq FPGA Arm
+
+    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/voGu4EQKbOo/0.jpg)](https://youtu.be/voGu4EQKbOo)
+
+  * Vitis Unified Software Platform
+    * https://www.xilinx.com/products/design-tools/vitis/vitis-platform.html
+    ![](https://www.xilinx.com/products/design-tools/vitis/vitis-platform/_jcr_content/root/imageTabParsys/childParsys-overview/xilinxcolumns_850a/childParsys-0/xilinximage_e0f0.img.png/1601495806460.png)
 
 ### Verilog Tutorial
 * http://classweb.ece.umd.edu/enee359a/verilog_tutorial.pdf
