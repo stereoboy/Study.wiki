@@ -24,14 +24,19 @@
     [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/fqUuvwl4QJA/0.jpg)](https://youtu.be/fqUuvwl4QJA) 
 
   * Vitis IDE for C/C++ Programming
+    * How to Install Vitis: Step-by-Step
 
-    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9Jx-Guvl52U/0.jpg)](https://youtu.be/9Jx-Guvl52U)
-    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/B_JA8MWJ41E/0.jpg)](https://youtu.be/B_JA8MWJ41E)
+      [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9Jx-Guvl52U/0.jpg)](https://youtu.be/9Jx-Guvl52U)
+
+    * Xilinx Vivado Artix7 Fpga Microblaze Basic Design using Vivado 2019 CModA7 Vitis SDK
+
+      [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/B_JA8MWJ41E/0.jpg)](https://youtu.be/B_JA8MWJ41E)
 
 
   * Getting started with Xilinx Vitis SDK and Vivado 2019.2 using Digilent Arty Z7 Zynq FPGA Arm
     * Use Block Diagram
-    [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/voGu4EQKbOo/0.jpg)](https://youtu.be/voGu4EQKbOo)
+
+      [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/voGu4EQKbOo/0.jpg)](https://youtu.be/voGu4EQKbOo)
 
   * Vitis Unified Software Platform
     * https://www.xilinx.com/products/design-tools/vitis/vitis-platform.html
