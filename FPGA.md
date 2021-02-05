@@ -38,10 +38,9 @@
 
       [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/voGu4EQKbOo/0.jpg)](https://youtu.be/voGu4EQKbOo)
 
-  * Getting started with Xilinx Vitis SDK and Vivado 2019.2 using Digilent Arty Z7 Zynq FPGA Arm
-    * Use Block Diagram
+  * ZYNQ for beginners: programming and connecting the PS and PL | Part 1
 
-      [![IMAGE ALT TEXT HERE](https://youtu.be/_odNhKOZjEo/0.jpg)](https://youtu.be/_odNhKOZjEo)
+      [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/_odNhKOZjEo/0.jpg)](https://youtu.be/_odNhKOZjEo)
 
   * Vitis Unified Software Platform
     * https://www.xilinx.com/products/design-tools/vitis/vitis-platform.html
