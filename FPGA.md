@@ -8,6 +8,9 @@
 
 * Verilog and ModelSim
   * https://youtube.com/playlist?list=PLieE0qnqO2kSZPQPMk8Vf1Rn_dAfRBs2-
+* Xilnx SDK
+  * Generating Basic Software Platform Reference Guide UG1138
+    * https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_2/ug1138-generating-basic-software-platforms.pdf
 * Xilinx Vivado Tutorials
   * IP Documents
     * https://www.xilinx.com/products/intellectual-property.html
