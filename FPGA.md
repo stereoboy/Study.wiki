@@ -11,6 +11,8 @@
 * Xilnx SDK
   * Generating Basic Software Platform Reference Guide UG1138
     * https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_2/ug1138-generating-basic-software-platforms.pdf
+* Xilinx Vivado Blogs
+  * https://forums.xilinx.com/t5/Xcell-Daily-Blog-Archived/Introduction-to-the-Zynq-Triple-Timer-Counter-Part-One-Adam/ba-p/407537
 * Xilinx Vivado Tutorials
   * IP Documents
     * https://www.xilinx.com/products/intellectual-property.html
