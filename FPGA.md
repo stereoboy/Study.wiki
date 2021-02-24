@@ -1,6 +1,11 @@
 ## Contents
 > Vitis는 Vivado WebPack(무료버전) 2020.2 에 포함되지 않는다. 2018.2 에는 예전 버전인 Xilinx SDK로 포함되어 있다.
-## Lectures
+
+## Version Control
+* https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/
+## Lectures & Blogs
+* FPGA Developer
+  * https://www.fpgadeveloper.com/
 * "FPGA 강의"
   * https://blog.naver.com/PostView.nhn?blogId=ansdbtls4067&logNo=221238865180&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView
 
