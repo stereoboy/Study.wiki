@@ -8,6 +8,7 @@
 - [[Arduino]]
 - [[FPGA]]
   - [[Nexsys A7 100T]]
+  - [[Version Control for Vivado]]
 - [[Serial Programming]]
 #### Tips
 - [[Python]]
