@@ -8,4 +8,5 @@
 * [`Digilent/digilent-vivado-scripts`: README of `https://github.com/Digilent/digilent-vivado-scripts`](https://github.com/Digilent/digilent-vivado-scripts/tree/fd7ce6be4a1b3883c819d3c633d95b8ed5d0c210)
 * [`FPGA Developer`: Version control for Vivado projects](https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/)
 
-
+# TCL
+* Enter Tcl Console from terminal: `/home/jylee/work2/Xilinx/Vivado/2018.2/bin/vivado -mode tcl`
