@@ -4,6 +4,8 @@
 ## Version Control
 * https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/
 ## Lectures & Blogs
+* Xilinx Wiki
+  * https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/394854562/Zynq-7000+Example+Designs
 * FPGA Developer
   * https://www.fpgadeveloper.com/
 * "FPGA 강의"
