@@ -13,6 +13,8 @@
 * Vivado에서 현재 프로젝트의 상태를 TCL script로 생성해주는 메뉴가 있다.
   * `File -> Project -> Write Tcl`
   * `File -> Export -> Export Block Design`
+  * 하지만 이 마저도 제대로 동작하지 않거나 수정이 필요하다.
+* Digilent가 만든 Script Set이 존재한다.
 * Xilinx SDK와 HLS의 관리에 대해서는 적절한 레퍼런스가 없다. digilent사의 예제에서도 제대로된 것이 없다.
 # TCL
 * Enter Tcl Console from terminal: 
