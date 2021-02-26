@@ -26,3 +26,10 @@
   * https://www.xilinx.com/support/answers/62015.html
 * Vivado - How do you pass the argv/argc to TCL in the Vivado command line mode?
   * https://www.xilinx.com/support/answers/56501.html
+
+# Version Control using Digilent Scripts
+## Creating a New Project
+* https://github.com/Digilent/digilent-vivado-scripts/tree/master#2-creating-a-new-project
+## Creating a Repo from a Local Project
+* https://github.com/Digilent/digilent-vivado-scripts/tree/master#3-creating-a-repo-from-a-local-project
+
