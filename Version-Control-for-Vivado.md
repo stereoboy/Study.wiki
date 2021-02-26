@@ -7,6 +7,8 @@
 # References
 * [`Digilent/digilent-vivado-scripts`: README of `https://github.com/Digilent/digilent-vivado-scripts`](https://github.com/Digilent/digilent-vivado-scripts/tree/fd7ce6be4a1b3883c819d3c633d95b8ed5d0c210)
 * [`FPGA Developer`: Version control for Vivado projects](https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/)
+* [Xilinx SDK: Working with Git](https://www.xilinx.com/html_docs/xilinx2018_2/SDK_Doc/SDK_tasks/sdk_working_with_git.html?hl=git)
+
 # Overview
 * Vivado에서 너무나 여러가지 파일들을 사용하고 자동생성되는 Contents가 많기 때문에 어렵다.
 * 기본적으로 TCL을 사용하여 자동 생성할 수 있는 것들은 Version Control을 하지 않는다.
@@ -33,3 +35,4 @@
 ## Creating a Repo from a Local Project
 * https://github.com/Digilent/digilent-vivado-scripts/tree/master#3-creating-a-repo-from-a-local-project
 
+## Version Control for Xilinx SDK (2018.2)
