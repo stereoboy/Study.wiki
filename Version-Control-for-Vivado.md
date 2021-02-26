@@ -7,7 +7,13 @@
 # References
 * [`Digilent/digilent-vivado-scripts`: README of `https://github.com/Digilent/digilent-vivado-scripts`](https://github.com/Digilent/digilent-vivado-scripts/tree/fd7ce6be4a1b3883c819d3c633d95b8ed5d0c210)
 * [`FPGA Developer`: Version control for Vivado projects](https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/)
-
+# Overview
+* Vivado에서 너무나 여러가지 파일들을 사용하고 자동생성되는 Contents가 많기 때문에 어렵다.
+* 기본적으로 TCL을 사용하여 자동 생성할 수 있는 것들은 Version Control을 하지 않는다.
+* Vivado에서 현재 프로젝트의 상태를 TCL script로 생성해주는 메뉴가 있다.
+  * `File -> Project -> Write Tcl`
+  * `File -> Export -> Export Block Design`
+* Xilinx SDK와 HLS의 관리에 대해서는 적절한 레퍼런스가 없다. digilent사의 예제에서도 제대로된 것이 없다.
 # TCL
 * Enter Tcl Console from terminal: 
   * `/home/jylee/work2/Xilinx/Vivado/2018.2/bin/vivado -mode tcl`
