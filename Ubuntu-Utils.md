@@ -26,8 +26,6 @@ apt-cache showpkg <package_name>
 apt-cache show <package_name>
 ```
 
-### 
-```sh
-https://www.dell.com/community/Linux-General/Kernel-Panic-comfirmed/td-p/4687595
-```
+### Dell Aurora Kernel Panics
+* https://www.dell.com/community/Linux-General/Kernel-Panic-comfirmed/td-p/4687595
 
