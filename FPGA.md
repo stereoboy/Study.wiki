@@ -4,8 +4,13 @@
 ## Version Control
 * https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/
 ## Lectures & Blogs
-* Xilinx Wiki
+### XUP (Xilinx University Program)
+  * https://www.xilinx.com/support/university.html
+    * Advanced Embedded System Design on Zynq using Vivado:
+      * https://www.xilinx.com/support/university/vivado/vivado-workshops/Vivado-adv-embedded-design-zynq.html
+### Xilinx Wiki
   * https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/394854562/Zynq-7000+Example+Designs
+### Others
 * FPGA Developer
   * https://www.fpgadeveloper.com/
 * "FPGA 강의"
