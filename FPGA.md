@@ -3,6 +3,9 @@
 
 ## Version Control
 * https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/
+## My Projects
+* https://github.com/stereoboy/Xilinx_Tutorials
+* https://github.com/stereoboy/Advanced-Embedded-System-Design-Flow-on-Zynq
 ## Lectures & Blogs
 ### XUP (Xilinx University Program)
   * https://www.xilinx.com/support/university.html
