@@ -5,6 +5,8 @@
 
 
 # References
+* UG1198: Revision Control Systems v2016.3
+  * https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_3/ug1198-vivado-revision-control-tutorial.pdf
 * [`Digilent/digilent-vivado-scripts`: README of `https://github.com/Digilent/digilent-vivado-scripts`](https://github.com/Digilent/digilent-vivado-scripts/tree/fd7ce6be4a1b3883c819d3c633d95b8ed5d0c210)
 * [`FPGA Developer`: Version control for Vivado projects](https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/)
 * [Xilinx SDK: Working with Git](https://www.xilinx.com/html_docs/xilinx2018_2/SDK_Doc/SDK_tasks/sdk_working_with_git.html?hl=git)
