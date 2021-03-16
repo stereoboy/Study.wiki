@@ -6,6 +6,7 @@
 ## My Projects
 * https://github.com/stereoboy/Xilinx_Tutorials
 * https://github.com/stereoboy/Advanced-Embedded-System-Design-Flow-on-Zynq
+* https://github.com/stereoboy/High-Level-Synthesis-Flow-on-Zynq-using-Vivado-HLS
 ## Lectures & Blogs
 ### XUP (Xilinx University Program)
   * https://www.xilinx.com/support/university.html
