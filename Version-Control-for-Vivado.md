@@ -20,16 +20,7 @@
   * 하지만 이 마저도 제대로 동작하지 않거나 수정이 필요하다.
 * Digilent가 만든 Script Set이 존재한다.
 * Xilinx SDK와 HLS의 관리에 대해서는 적절한 레퍼런스가 없다. digilent사의 예제에서도 제대로된 것이 없다.
-# TCL
-* Enter Tcl Console from terminal: 
-  * `/home/jylee/work2/Xilinx/Vivado/2018.2/bin/vivado -mode tcl`
-* Cmdline Tcl Run
-  * `/home/jylee/work2/Xilinx/Vivado/2018.2/bin/vivado -mode batch  -source build.tcl`
-## TCL Q&A
-* Vivado - Can I source a Tcl script and also pass command line arguments to the script?
-  * https://www.xilinx.com/support/answers/62015.html
-* Vivado - How do you pass the argv/argc to TCL in the Vivado command line mode?
-  * https://www.xilinx.com/support/answers/56501.html
+
 
 # Version Control using Digilent Scripts
 ## Creating a New Project
