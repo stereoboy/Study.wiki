@@ -7,6 +7,7 @@
 #### HW
 - [[Arduino]]
 - [[FPGA]]
+  - [[TCL]]
   - [[Nexsys A7 100T]]
   - [[Version Control for Vivado]]
 - [[Serial Programming]]
