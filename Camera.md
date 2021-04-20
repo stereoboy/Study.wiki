@@ -1,6 +1,14 @@
 # Webcam
+```
+$ pactl list short sources
+0	alsa_output.pci-0000_01_00.1.hdmi-stereo-extra2.monitor	module-alsa-card.c	s16le 2ch 44100Hz	SUSPENDED
+2	alsa_output.pci-0000_00_1f.3.iec958-stereo.monitor	module-alsa-card.c	s16le 2ch 44100Hz	SUSPENDED
+3	alsa_input.pci-0000_00_1f.3.analog-stereo	module-alsa-card.c	s16le 2ch 44100Hz	RUNNING
+21	alsa_input.usb-MACROSILICON_USB_Video-02.analog-stereo	module-alsa-card.c	s16le 2ch 48000Hz	IDLE
 
 ```
+```
+$ sudo v4l2-ctl --all
 Driver Info (not using libv4l2):
 	Driver name   : uvcvideo
 	Card type     : USB Video: USB Video
@@ -46,6 +54,15 @@ Streaming Parameters Video Capture:
 ```
 
 ```
+$ pactl list short sources
+0	alsa_output.pci-0000_01_00.1.hdmi-stereo-extra2.monitor	module-alsa-card.c	s16le 2ch 44100Hz	SUSPENDED
+2	alsa_output.pci-0000_00_1f.3.iec958-stereo.monitor	module-alsa-card.c	s16le 2ch 44100Hz	SUSPENDED
+3	alsa_input.pci-0000_00_1f.3.analog-stereo	module-alsa-card.c	s16le 2ch 44100Hz	RUNNING
+20	alsa_input.usb-Microsoft_Microsoft___LifeCam_Studio_TM_-02.analog-mono	module-alsa-card.c	s16le 1ch 48000Hz	SUSPENDED
+```
+
+```
+$ sudo v4l2-ctl --all
 Driver Info (not using libv4l2):
 	Driver name   : uvcvideo
 	Card type     : Microsoft® LifeCam Studio(TM):
