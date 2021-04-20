@@ -11,6 +11,7 @@
   - [[Nexsys A7 100T]]
   - [[Version Control for Vivado]]
 - [[Serial Programming]]
+- [[Camera]]
 #### Tips
 - [[Python]]
 - [[Ubuntu Utils]]
