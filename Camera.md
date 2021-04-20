@@ -44,6 +44,8 @@ Streaming Parameters Video Capture:
                             hue 0x00980903 (int)    : min=-128 max=127 step=1 default=0 value=0
 
 ```
+
+```
 Driver Info (not using libv4l2):
 	Driver name   : uvcvideo
 	Card type     : Microsoft® LifeCam Studio(TM):
@@ -96,7 +98,4 @@ Streaming Parameters Video Capture:
                  focus_absolute 0x009a090a (int)    : min=0 max=40 step=1 default=0 value=0 flags=inactive
                      focus_auto 0x009a090c (bool)   : default=1 value=1
                   zoom_absolute 0x009a090d (int)    : min=0 max=317 step=1 default=0 value=0
-
-```
-
 ```
