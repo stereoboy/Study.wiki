@@ -16,3 +16,10 @@ $ ./gst-rtsp-server/examples/test_video
 ```
 $ ffplay rtsp://192.168.0.224:8554/test
 ```
+
+## HOW to DEBUG
+* Debug Message Manipulation
+  * https://stackoverflow.com/questions/6596764/streaming-webcam-with-rtsp
+```
+$ GST_DEBUG=0 ./test-launch --gst-debug=0 "v4l2src device=/dev/video0 ! videoconvert ! queue ! x264enc ! video/x-h264,alignment=au,stream-format=byte-stream,profile=main ! h264parse ! mpegtsmux name=muxer ! tsparse ! rtpmp2tpay name=pay0 pt=96 "
+```
