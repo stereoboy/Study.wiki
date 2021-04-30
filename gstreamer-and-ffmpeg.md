@@ -47,7 +47,10 @@
 * https://www.ffmpeg.org/
 * Unofficial Tutorials
   * http://dranger.com/ffmpeg/
-
+### How to capture Audio Only from Webcam
+```
+$ ffmpeg -f pulse -i default output.wav
+```
 ### How can I capture audio AND video simultenaous with ffmpeg from a linux USB capture device
 * https://stackoverflow.com/questions/6311560/how-can-i-capture-audio-and-video-simultenaous-with-ffmpeg-from-a-linux-usb-capt
 ```
@@ -60,6 +63,8 @@ default
     Playback/recording through the PulseAudio sound server
 null
     Discard all samples (playback) or generate zero samples (capture)
+pulse
+    PulseAudio Sound Server
 ...
 dmix:CARD=StudioTM,DEV=0
     Microsoft® LifeCam Studio(TM), USB Audio
