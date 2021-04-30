@@ -2,6 +2,9 @@
 
 
 ## gstreamer and ffmpeg Overview
+* https://www.quora.com/Multimedia-Which-is-better-FFmpeg-or-GStreamer-Why#:~:text=GStreamer%20is%20a%20broader%20library,operations%2C%20GStreamer%20is%20super%20powerful.
+> GStreamer is a broader library, and can actually use FFmpeg plugins. For simple and typical transcoding jobs, maybe FFmpeg is easier to use. But for more complex operations, GStreamer is super powerful.
+
 ### gstreamer with RTSP
 ### ffmpeg with RTSP
 * FFmpeg를 사용하여 웹캠 영상과 동영상 파일을  RTSP 스트리밍하기
@@ -14,6 +17,7 @@
 * Simple Tutorial on Ubuntu
   * https://webnautes.tistory.com/1426?category=874967
 * Basic tutorial 1: Hello world!
+  * https://gitlab.freedesktop.org/gstreamer/gst-docs
   * https://gstreamer.freedesktop.org/documentation/tutorials/basic/hello-world.html?gi-language=c
 * Pipeline manipulation
   * https://gstreamer.freedesktop.org/documentation/application-development/advanced/pipeline-manipulation.html?gi-language=c
