@@ -53,6 +53,31 @@
 ```
 $ ffmpeg -y -f alsa -i hw:0 -f v4l2 -i /dev/video0  -vcodec libx264  -t 20 prueba1.mp4
 ```
+* https://stackoverflow.com/questions/11625020/recording-sound-from-webcam-using-ffmpeg
+```
+$ arecord -L
+default
+    Playback/recording through the PulseAudio sound server
+null
+    Discard all samples (playback) or generate zero samples (capture)
+...
+dmix:CARD=StudioTM,DEV=0
+    Microsoft® LifeCam Studio(TM), USB Audio
+    Direct sample mixing device
+dsnoop:CARD=StudioTM,DEV=0
+    Microsoft® LifeCam Studio(TM), USB Audio
+    Direct sample snooping device
+hw:CARD=StudioTM,DEV=0
+    Microsoft® LifeCam Studio(TM), USB Audio
+    Direct hardware device without any conversions
+plughw:CARD=StudioTM,DEV=0
+    Microsoft® LifeCam Studio(TM), USB Audio
+    Hardware device with all software conversions
+
+```
+```
+$ ffmpeg -y  -f alsa -i "plughw:CARD=StudioTM,DEV=0"  -f v4l2 -i /dev/video0  -vcodec libx264  -t 20 prueba1.mp4
+```
 ### Stream camera video and audio with FFmpeg
 * http://4youngpadawans.com/stream-camera-video-and-audio-with-ffmpeg/
 
