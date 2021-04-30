@@ -50,7 +50,9 @@
 
 ### How can I capture audio AND video simultenaous with ffmpeg from a linux USB capture device
 * https://stackoverflow.com/questions/6311560/how-can-i-capture-audio-and-video-simultenaous-with-ffmpeg-from-a-linux-usb-capt
-
+```
+$ ffmpeg -y -f alsa -i hw:0 -f v4l2 -i /dev/video0  -vcodec libx264  -t 20 prueba1.mp4
+```
 ### Stream camera video and audio with FFmpeg
 * http://4youngpadawans.com/stream-camera-video-and-audio-with-ffmpeg/
 
