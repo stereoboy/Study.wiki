@@ -16,10 +16,12 @@
 * Unofficial Overview
   * https://medium.com/may-i-lab/gstreamer-gstreamer-%EA%B8%B0%EC%B4%88-da5015f531fc
 ### gstreamer command line usages
-* Simple usage (Playing in local): https://webnautes.tistory.com/1426?category=874967
-```
-$ gst-launch-1.0 autovideosrc device=/dev/video0 !  autovideosink
-```
+* Simple usage (Playing in local)
+  * https://webnautes.tistory.com/1426?category=874967
+  * https://medium.com/@petehouston/play-webcam-using-gstreamer-9b7596e4e181
+  ```
+  $ gst-launch-1.0 autovideosrc device=/dev/video0 !  autovideosink
+  ```
 * Simple usage using gst-launch through UDP
   * https://endland.medium.com/gstreamer-%EC%8B%A4%EC%8B%9C%EA%B0%84-streaming-f7e6f4608768
   * Sender Side
