@@ -48,6 +48,12 @@
 * Unofficial Tutorials
   * http://dranger.com/ffmpeg/
 
+### How can I capture audio AND video simultenaous with ffmpeg from a linux USB capture device
+* https://stackoverflow.com/questions/6311560/how-can-i-capture-audio-and-video-simultenaous-with-ffmpeg-from-a-linux-usb-capt
+
 ### Stream camera video and audio with FFmpeg
 * http://4youngpadawans.com/stream-camera-video-and-audio-with-ffmpeg/
+
+### Capture Audio ALSA
+* https://trac.ffmpeg.org/wiki/Capture/ALSA
 
