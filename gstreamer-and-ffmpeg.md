@@ -11,9 +11,23 @@
 * FFmpeg를 사용하여 웹캠 영상과 동영상 파일을  RTSP 스트리밍하기
   * https://webnautes.tistory.com/1427
   * Assume additional RTSP Setup, FFmpeg is just transfer video streaming to RTSP server.
+---
 ## gstreamer
 ### gstreamer command line usages
-
+* Simple usage (Playing in local): https://webnautes.tistory.com/1426?category=874967
+```
+$ gst-launch-1.0 autovideosrc device=/dev/video0 !  autovideosink
+```
+* Simple usage using gst-launch through UDP 
+  * Client Side
+    ```
+    $ gst-launch-1.0 -v v4l2src device=/dev/video0 ! video/x-raw, width=640, height=480 ! videoconvert ! jpegenc ! rtpjpegpay ! udpsink 
+    host=127.0.0.1 port=8554
+    ```
+  * Server Side
+    ```
+    $ gst-launch-1.0 udpsrc port=8554 ! application/x-rtp,encoding-name=JPEG,payload=26 ! rtpjpegdepay ! jpegdec ! autovideosink
+    ```
 ### gstreamer Tutorials
 * Simple Tutorial on Ubuntu
   * https://webnautes.tistory.com/1426?category=874967
@@ -25,6 +39,10 @@
 
 
 ## ffmpeg
+* https://www.ffmpeg.org/
+* Unofficial Tutorials
+  * http://dranger.com/ffmpeg/
+
 ### Stream camera video and audio with FFmpeg
 * http://4youngpadawans.com/stream-camera-video-and-audio-with-ffmpeg/
 
