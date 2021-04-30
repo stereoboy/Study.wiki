@@ -49,7 +49,10 @@
   * http://dranger.com/ffmpeg/
 ### How to capture Audio Only from Webcam
 ```
-$ ffmpeg -f pulse -i default output.wav
+$ ffmpeg -f pulse -i default out.wav
+```
+```
+$ ffmpeg -f alsa -i hw:1 -t 30 out.wav
 ```
 ### How can I capture audio AND video simultenaous with ffmpeg from a linux USB capture device
 * https://stackoverflow.com/questions/6311560/how-can-i-capture-audio-and-video-simultenaous-with-ffmpeg-from-a-linux-usb-capt
