@@ -18,13 +18,14 @@
 ```
 $ gst-launch-1.0 autovideosrc device=/dev/video0 !  autovideosink
 ```
-* Simple usage using gst-launch through UDP (https://endland.medium.com/gstreamer-%EC%8B%A4%EC%8B%9C%EA%B0%84-streaming-f7e6f4608768)
-  * Client Side
+* Simple usage using gst-launch through UDP
+  * https://endland.medium.com/gstreamer-%EC%8B%A4%EC%8B%9C%EA%B0%84-streaming-f7e6f4608768
+  * Sender Side
     ```
     $ gst-launch-1.0 -v v4l2src device=/dev/video0 ! video/x-raw, width=640, height=480 ! videoconvert ! jpegenc ! rtpjpegpay ! udpsink 
     host=127.0.0.1 port=8554
     ```
-  * Server Side
+  * Receiver Side
     ```
     $ gst-launch-1.0 udpsrc port=8554 ! application/x-rtp,encoding-name=JPEG,payload=26 ! rtpjpegdepay ! jpegdec ! autovideosink
     ```
