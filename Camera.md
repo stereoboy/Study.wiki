@@ -3,7 +3,13 @@
 * https://www.raspberrypi.org/forums/viewtopic.php?t=307637
 
 ## Checking HW
-* MACROSILICON HDMI-USB Converter Case
+* HOW to check Audio/Video HW
+  * https://www.diyaudio.com/forums/pc-based/357873-macrosilicon-2109-cheap-usb-hdmi-capture.html
+
+### MACROSILICON HDMI-USB Converter Case
+#### References
+* Making the Macrosilicon MS2109 HDMI-to-USB capture device work on Linux
+  * https://www.mjt.me.uk/posts/fixing-missing-macrosilicon-ms2109/
 ```
 $ pactl list short sources
 0	alsa_output.pci-0000_01_00.1.hdmi-stereo-extra2.monitor	module-alsa-card.c	s16le 2ch 44100Hz	SUSPENDED
