@@ -3,10 +3,16 @@
 * https://bluexmas.tistory.com/1155
 * https://challenger100.wordpress.com/2018/12/22/gst-rtsp-server-%EC%82%BD%EC%A7%88%EA%B8%B0-1/
 * https://blog.daum.net/4dearlife/9
-## Tutorials
+### (For References) VLC player로 RTSP Streaming Server 구성 및 출력하기 
+* https://m.blog.naver.com/freepsw/221843681304
+### (For References) ffmpeg rtsp with non-gst-rtsp-server
+* https://realapril.tistory.com/41
+
+
+## Official Tutorials
 * https://github.com/GStreamer/gst-rtsp-server/examples
 
-### [GStreamer] RTSP Server 구축 with FFmpeg Player(gst-rtsp-server)
+### [GStreamer] RTSP Server(gst-rtsp-server) 구축 with FFmpeg Player
 * https://argc.tistory.com/346
 * server
 ```
@@ -16,6 +22,11 @@ $ ./gst-rtsp-server/examples/test_video
 ```
 $ ffplay rtsp://192.168.0.224:8554/test
 ```
+
+## Python gst-python gst-rtsp-server
+  * https://github.com/superdump/pyrtsp
+  * https://dkant.net/2019/05/17/Gstreamer01/
+
 
 ## HOW to DEBUG
 * Debug Message Manipulation
