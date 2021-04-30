@@ -13,6 +13,8 @@
   * Assume additional RTSP Setup, FFmpeg is just transfer video streaming to RTSP server.
 ---
 ## gstreamer
+* Unofficial Overview
+  * https://medium.com/may-i-lab/gstreamer-gstreamer-%EA%B8%B0%EC%B4%88-da5015f531fc
 ### gstreamer command line usages
 * Simple usage (Playing in local): https://webnautes.tistory.com/1426?category=874967
 ```
