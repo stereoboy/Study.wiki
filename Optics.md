@@ -1,6 +1,8 @@
 
 # Notes
 ## Basics
+### OpticalLimits's Tech Articles
+* https://www.opticallimits.com/lensDesignIntro
 ### Convex Lens
 * https://www.khanacademy.org/science/physics/geometric-optics/lenses/v/convex-lens-examples
 ### 광학 렌즈 기하학 이해하기
