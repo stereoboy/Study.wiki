@@ -33,9 +33,12 @@ https://courses.lumenlearning.com/boundless-physics/chapter/lenses/
 ## Zoom Lens
 ### Lens Second Principal Point (제2주점이란?)
 * https://blog.naver.com/candyflip/80133032440
-### http://www.hypoptics.com/lens-assembly/zoom-lenses.html
+### Hyperion: Zoom Lenses
+* http://www.hypoptics.com/lens-assembly/zoom-lenses.html
 
+### Zoom AF-S VR Nikkor 70-200mm f/2.8G with Visualization
+* http://www.pierretoscani.com/divers-objectifs-1.html
 
-##
+## Mics
 ### Olympus's Microscope Optical Components Introduction
 * https://www.olympus-lifescience.com/ko/microscope-resource/primer/anatomy/components/
