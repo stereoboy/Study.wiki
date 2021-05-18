@@ -1,6 +1,12 @@
 
 # Notes
-## LumenLearning's Boundless Physics: Geometric Optics [Link](https://courses.lumenlearning.com/boundless-physics/)
+## Basics
+### Convex Lens
+* https://www.khanacademy.org/science/physics/geometric-optics/lenses/v/convex-lens-examples
+### 광학 렌즈 기하학 이해하기
+* https://www.edmundoptics.co.kr/knowledge-center/application-notes/optics/understanding-optical-lens-geometries/
+
+### LumenLearning's Boundless Physics: Geometric Optics [Link](https://courses.lumenlearning.com/boundless-physics/)
 https://courses.lumenlearning.com/boundless-physics/chapter/lenses/
 > The Thin Lens Equation and Magnification
 >
@@ -17,3 +23,13 @@ https://courses.lumenlearning.com/boundless-physics/chapter/lenses/
 >A ray entering a converging lens through its focal point exits parallel to its axis.
 >
 >A ray that enters a diverging lens by heading toward the focal point on the opposite side exits parallel to the axis.
+
+## Zoom Lens
+### Lens Second Principal Point (제2주점이란?)
+* https://blog.naver.com/candyflip/80133032440
+### http://www.hypoptics.com/lens-assembly/zoom-lenses.html
+
+
+##
+### Olympus's Microscope Optical Components Introduction
+* https://www.olympus-lifescience.com/ko/microscope-resource/primer/anatomy/components/
