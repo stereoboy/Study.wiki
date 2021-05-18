@@ -5,6 +5,8 @@
 * https://www.khanacademy.org/science/physics/geometric-optics/lenses/v/convex-lens-examples
 ### 광학 렌즈 기하학 이해하기
 * https://www.edmundoptics.co.kr/knowledge-center/application-notes/optics/understanding-optical-lens-geometries/
+### Focal Length 및 Field of View 이해하기
+* https://www.edmundoptics.co.kr/knowledge-center/application-notes/imaging/understanding-focal-length-and-field-of-view/
 
 ### LumenLearning's Boundless Physics: Geometric Optics [Link](https://courses.lumenlearning.com/boundless-physics/)
 https://courses.lumenlearning.com/boundless-physics/chapter/lenses/
