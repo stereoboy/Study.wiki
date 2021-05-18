@@ -4,6 +4,7 @@
 - [[Tracking using Filter]]
 - [[Control and Planning]]
 - [[Math]]
+- [[Optics]]
 #### HW
 - [[Arduino]]
 - [[FPGA]]
