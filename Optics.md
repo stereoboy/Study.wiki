@@ -30,6 +30,9 @@ https://courses.lumenlearning.com/boundless-physics/chapter/lenses/
 >
 >A ray that enters a diverging lens by heading toward the focal point on the opposite side exits parallel to the axis.
 
+### 렌즈에 따른 피사계 심도 
+* https://guzene.tistory.com/147
+
 ## Zoom Lens
 ### Lens Second Principal Point (제2주점이란?)
 * https://blog.naver.com/candyflip/80133032440
