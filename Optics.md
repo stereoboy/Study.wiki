@@ -32,6 +32,8 @@ https://courses.lumenlearning.com/boundless-physics/chapter/lenses/
 
 ### 렌즈에 따른 피사계 심도 
 * https://guzene.tistory.com/147
+### Focal length (or focal length)
+* http://www.pierretoscani.com/focale.html
 
 ## Zoom Lens
 ### Lens Second Principal Point (제2주점이란?)
