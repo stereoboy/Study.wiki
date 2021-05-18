@@ -7,6 +7,8 @@
 * https://www.edmundoptics.co.kr/knowledge-center/application-notes/optics/understanding-optical-lens-geometries/
 ### Focal Length 및 Field of View 이해하기
 * https://www.edmundoptics.co.kr/knowledge-center/application-notes/imaging/understanding-focal-length-and-field-of-view/
+### <카메라와 렌즈의 구조 I> 렌즈의 초점(포커스) 구동 방식에 대하여
+* https://surplusperson.tistory.com/192
 
 ### LumenLearning's Boundless Physics: Geometric Optics [Link](https://courses.lumenlearning.com/boundless-physics/)
 https://courses.lumenlearning.com/boundless-physics/chapter/lenses/
