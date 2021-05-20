@@ -1,6 +1,9 @@
 
 # Notes
-## Basics
+## Fundamentals
+### Design and Correction Lecture
+* https://www.iap.uni-jena.de/iapmedia/de/Lecture/Optical+Design+with+Zemax1377986400/
+
 ### OpticalLimits's Tech Articles
 * https://www.opticallimits.com/lensDesignIntro
 ### Convex Lens
