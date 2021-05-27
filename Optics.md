@@ -1,6 +1,8 @@
 
 # Notes
 ## Fundamentals
+### Nd, Vd in OpticStuido
+* https://www.edmundoptics.co.kr/knowledge-center/application-notes/optics/optical-glass/
 ### Design and Correction Lecture
 * https://www.iap.uni-jena.de/iapmedia/de/Lecture/Optical+Design+with+Zemax1377986400/
 
