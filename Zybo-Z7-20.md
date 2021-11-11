@@ -12,5 +12,5 @@
 # Serial
 * Connect by `minicom`
 ```
-$ minicom -D /dev/ttyUSB1 -b 230400 // baudrate 115200 for Zybo-z7-pcam-5c
+$ minicom -D /dev/ttyUSB1 -b 115200 // baudrate 115200 for Zybo-z7-pcam-5c
 ```
