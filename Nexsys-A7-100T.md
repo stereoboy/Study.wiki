@@ -118,3 +118,7 @@ Device Descriptor:
         bInterval               0
 
 ```
+* Connect by `minicom`
+```
+$ minicom -D /dev/ttyUSB1 -b 230400 // baudrate 230400 for Nexsys-A7-100T-DMA-Audio
+```
