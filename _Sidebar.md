@@ -10,6 +10,7 @@
 - [[FPGA]]
   - [[TCL]]
   - [[Nexsys A7 100T]]
+  - [[Zybo Z7 20]]
   - [[Version Control for Vivado]]
 - [[Serial Programming]]
 - [[Camera]]
