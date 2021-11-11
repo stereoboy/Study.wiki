@@ -8,6 +8,10 @@
 * https://github.com/stereoboy/Advanced-Embedded-System-Design-Flow-on-Zynq
 * https://github.com/stereoboy/High-Level-Synthesis-Flow-on-Zynq-using-Vivado-HLS
 ## Lectures & Blogs
+
+### Vivado workshop
+  * https://www.xilinx.com/support/university/vivado/vivado-workshops.html
+
 ### XUP (Xilinx University Program)
   * https://www.xilinx.com/support/university.html
     * Advanced Embedded System Design on Zynq using Vivado:
