@@ -1,5 +1,5 @@
 ## Setup
-* Wired Network
+### Setup Wired Network
 ```
 $ vim /etc/dhcpcd.conf
 ```
@@ -11,15 +11,22 @@ static domain_name_servers=168.126.63.1 8.8.8.8
 ```
 * SSH Setup with Terminal
   * https://phoenixnap.com/kb/enable-ssh-raspberry-pi
-
-* sharing connection to other pcs via wired-ethernet 
-  ```
-  $ nm-connection-editor // Old-type connection editor
-  ```
-  * https://askubuntu.com/questions/169473/sharing-connection-to-other-pcs-via-wired-ethernet
-
-* Setup Hangul
+### Setup Hangul
   * http://leechoong.com/posts/2017/raspberrypi_korean/
   ```
   $ sudo apt-get install ibus ibus-hangul fonts-unfonts-core
   ```
+
+
+## sharing connection to other pcs via wired-ethernet
+
+  * How to share wired network connection in 18.04
+    * https://askubuntu.com/questions/1039907/how-to-share-wired-network-connection-in-18-04 
+    ```
+    $ nm-connection-editor // Old-type connection editor
+    ```
+    ```
+    Warning! It's important to note that you may have to unplug and replug your network cable or reset the connection in order for it to work.
+    ```
+  * https://askubuntu.com/questions/169473/sharing-connection-to-other-pcs-via-wired-ethernet
+
