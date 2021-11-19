@@ -34,7 +34,17 @@ pose_estimation.prototxt                            100%[=======================
 yolov3-tiny-416.zip                                 100%[===================================================================================================================>] 156.92M  4.38MB/s    in 42s     
 ResNet50_224x224.prototxt                           100%[===================================================================================================================>]  34.20K  --.-KB/s    in 0.1s    
 ssd-mobilenet-v1.zip                                100%[===================================================================================================================>] 171.01M  4.48MB/s    in 40s
+```
+```
 wom@wom-nano:~/work/jetson_benchmarks$ sudo python3 benchmark.py --all --csv_file_path ./benchmark_csv/tx2-nano-benchmarks.csv \
+                            --model_dir ./models \
+                            --jetson_devkit nano \
+                            --gpu_freq 921600000 --power_mode 0 --precision fp16
+```
+
+ 
+```
+$ sudo python3 benchmark.py --model_name ssd-mobilenet-v1 --csv_file_path ./benchmark_csv/tx2-nano-benchmarks.csv \
                             --model_dir ./models \
                             --jetson_devkit nano \
                             --gpu_freq 921600000 --power_mode 0 --precision fp16
