@@ -11,7 +11,11 @@ sudo sh -c ‘echo 255 > /sys/devices/pwm-fan/target_pwm’
 tegrastats
 ```
 
-## Benchmark
+## Benchmark (for Fan)
+>> this benchmarks force to make `/sys/devices/pwm-fan/target_pwm` as 255 forced 
+
+* https://developer.nvidia.com/embedded/jetson-nano-dl-inference-benchmarks
+
 * https://github.com/NVIDIA-AI-IOT/jetson_benchmarks
 ```
 $ git clone https://github.com/NVIDIA-AI-IOT/jetson_benchmarks.git
