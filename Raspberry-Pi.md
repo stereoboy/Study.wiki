@@ -14,3 +14,9 @@ static domain_name_servers=168.126.63.1 8.8.8.8
 
 * sharing connection to other pcs via wired-ethernet 
   * https://askubuntu.com/questions/169473/sharing-connection-to-other-pcs-via-wired-ethernet
+
+* Setup Hangul
+  * http://leechoong.com/posts/2017/raspberrypi_korean/
+  ```
+  $ sudo apt-get install ibus ibus-hangul fonts-unfonts-core
+  ```
