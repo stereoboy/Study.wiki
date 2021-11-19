@@ -6,6 +6,7 @@
 - [[Math]]
 - [[Optics]]
 #### HW
+- [[Jetson Nano]]
 - [[Arduino]]
 - [[Raspberry Pi]]
 - [[FPGA]]
