@@ -14,18 +14,18 @@ tegrastats
 ## Benchmark
 * https://github.com/NVIDIA-AI-IOT/jetson_benchmarks
 ```
-wom@wom-nano:~/work$ git clone https://github.com/NVIDIA-AI-IOT/jetson_benchmarks.git
+$ git clone https://github.com/NVIDIA-AI-IOT/jetson_benchmarks.git
 Cloning into 'jetson_benchmarks'...
 remote: Enumerating objects: 49, done.
 remote: Counting objects: 100% (49/49), done.
 remote: Compressing objects: 100% (34/34), done.
 remote: Total 49 (delta 18), reused 41 (delta 13), pack-reused 0
 Unpacking objects: 100% (49/49), done.
-wom@wom-nano:~/work$ cd jetson_benchmarks/
-wom@wom-nano:~/work/jetson_benchmarks$ mkdir models
-wom@wom-nano:~/work/jetson_benchmarks$ sudo sh install_requirements.sh
+$ cd jetson_benchmarks/
+$ mkdir models
+$ sudo sh install_requirements.sh
 ...
-wom@wom-nano:~/work/jetson_benchmarks$ python3 utils/download_models.py --all --csv_file_path ./benchmark_csv/tx2-nano-benchmarks.csv --save_dir ./models/
+$ python3 utils/download_models.py --all --csv_file_path ./benchmark_csv/tx2-nano-benchmarks.csv --save_dir ./models/
 inception_v4.prototxt                               100%[===================================================================================================================>] 118.14K   396KB/s    in 0.3s    
 vgg19_N2.prototxt                                   100%[===================================================================================================================>]   5.80K  --.-KB/s    in 0s      
 super_resolution_bsd500.zip                         100%[===================================================================================================================>] 990.22K  1.13MB/s    in 0.9s    
