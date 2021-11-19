@@ -7,6 +7,7 @@
 - [[Optics]]
 #### HW
 - [[Arduino]]
+- [[Raspberry Pi]]
 - [[FPGA]]
   - [[TCL]]
   - [[Nexsys A7 100T]]
