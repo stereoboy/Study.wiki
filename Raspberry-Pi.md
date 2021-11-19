@@ -13,6 +13,9 @@ static domain_name_servers=168.126.63.1 8.8.8.8
   * https://phoenixnap.com/kb/enable-ssh-raspberry-pi
 
 * sharing connection to other pcs via wired-ethernet 
+  ```
+  $ nm-connection-editor // Old-type connection editor
+  ```
   * https://askubuntu.com/questions/169473/sharing-connection-to-other-pcs-via-wired-ethernet
 
 * Setup Hangul
