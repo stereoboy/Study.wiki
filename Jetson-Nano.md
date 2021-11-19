@@ -25,7 +25,7 @@ $ cd jetson_benchmarks/
 $ mkdir models
 $ sudo sh install_requirements.sh
 ...
-$ python3 utils/download_models.py --all --csv_file_path ./benchmark_csv/tx2-nano-benchmarks.csv --save_dir ./models/
+$ python3 utils/download_models.py --all --csv_file_path ./benchmark_csv/tx2-nano-benchmarks.csv --save_dir ~/work/jetson_benchmarks/models/
 inception_v4.prototxt                               100%[===================================================================================================================>] 118.14K   396KB/s    in 0.3s    
 vgg19_N2.prototxt                                   100%[===================================================================================================================>]   5.80K  --.-KB/s    in 0s      
 super_resolution_bsd500.zip                         100%[===================================================================================================================>] 990.22K  1.13MB/s    in 0.9s    
@@ -37,7 +37,7 @@ ssd-mobilenet-v1.zip                                100%[=======================
 ```
 ```
 wom@wom-nano:~/work/jetson_benchmarks$ sudo python3 benchmark.py --all --csv_file_path ./benchmark_csv/tx2-nano-benchmarks.csv \
-                            --model_dir ./models \
+                            --model_dir ~/work/jetson_benchmarks/models \
                             --jetson_devkit nano \
                             --gpu_freq 921600000 --power_mode 0 --precision fp16
 ```
@@ -45,7 +45,7 @@ wom@wom-nano:~/work/jetson_benchmarks$ sudo python3 benchmark.py --all --csv_fil
  
 ```
 $ sudo python3 benchmark.py --model_name ssd-mobilenet-v1 --csv_file_path ./benchmark_csv/tx2-nano-benchmarks.csv \
-                            --model_dir ./models \
+                            --model_dir ~/work/jetson_benchmarks/models \
                             --jetson_devkit nano \
                             --gpu_freq 921600000 --power_mode 0 --precision fp16
 ```
