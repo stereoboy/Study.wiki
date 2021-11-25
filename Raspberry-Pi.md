@@ -30,3 +30,11 @@ static domain_name_servers=168.126.63.1 8.8.8.8
     ```
   * https://askubuntu.com/questions/169473/sharing-connection-to-other-pcs-via-wired-ethernet
 
+## Hardware Setup
+
+### Raspberry Pi3 Pin Mapping
+* https://docs.microsoft.com/ko-kr/windows/iot-core/learn-about-hardware/pinmappings/pinmappingsrpi 
+![](https://docs.microsoft.com/ko-kr/windows/iot-core/media/pinmappingsrpi/rp2_pinout.png)
+
+* https://www.etechnophiles.com/raspberry-pi-3-gpio-pinout-pin-diagram-and-specs-in-detail-model-b/
+![](https://www.etechnophiles.com/wp-content/uploads/2020/12/R-PI-pinout.jpg?ezimgfmt=rs%3Adevice%2Frscb40-1)
