@@ -5,10 +5,12 @@
 - [[Control and Planning]]
 - [[Math]]
 - [[Optics]]
-#### HW
+#### HW - Dev Kit
 - [[Jetson Nano]]
 - [[Arduino]]
 - [[Raspberry Pi]]
+- [[Google Coral Module]]
+#### HW
 - [[FPGA]]
   - [[TCL]]
   - [[Nexsys A7 100T]]
