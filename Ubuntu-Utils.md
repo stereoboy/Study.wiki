@@ -5,7 +5,10 @@
 * Tools for dynamic library loading
 
 # Package Utils
-
+## Download Packages from Web
+### Example of libeigen3-dev of bionic
+* https://packages.ubuntu.com/bionic/libeigen3-dev
+* https://packages.ubuntu.com/bionic/libeigen3-dev/download
 ## Use `add-apt-repository`
 * https://itsfoss.com/add-apt-repository-command-not-found/
 ```sh
