@@ -22,7 +22,7 @@ sudo add-apt-repository ppa:graphics-drivers
 sudo apt-get update
 sudo apt-get install nvidia-driver-xxx
 ```
-
+* PPA Graphics-Drivers Team Page: https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa
 ### Downgrade pkg version
 ```sh
 apt-cache showpkg <package_name>
