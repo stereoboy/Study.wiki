@@ -2,7 +2,8 @@
 - [[Electrical Engineering]]
 - [[Physics]]
 - [[Tracking using Filter]]
-- [[Control and Planning]]
+- Robotics
+  - [[Control and Planning]]
 - [[Math]]
 - [[Optics]]
 #### HW - Dev Kit
