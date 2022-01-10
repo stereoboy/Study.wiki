@@ -48,4 +48,4 @@
 - [[RL]]
 - [[NLP]]
 #### Coursera
-- [Robotics](https://github.com/stereoboy/Coursera/wiki/Robotics-UPENN)
+- [Robotics-UPENN](https://github.com/stereoboy/Coursera/wiki/Robotics-UPENN)
