@@ -22,6 +22,62 @@ sudo add-apt-repository ppa:graphics-drivers
 sudo apt-get update
 sudo apt-get install nvidia-driver-xxx
 ```
+### Intel integrated HD graphics for Display, NVIDIA-GPU for CUDA
+```
+## check display card and driver status
+sudo lshw -c display
+# or sudo lshw -c video
+
+## check loaded display card and driver
+lsmod | grep nvidia
+# or nvidia-smi
+# or lsmod | grep nouveau
+
+## remove old Nvidia driver
+sudo apt purge nvidia-*
+# or sudo apt remove nvidia-*
+
+## add driver repository
+sudo add-apt-repository ppa:graphics-drivers/ppa
+
+## identify suitable driver version
+sudo ubuntu-drivers devices
+## if ubuntu-drivers command not found
+sudo apt install ubuntu-drivers-common
+
+## install drivers from ppa database
+sudo apt install nvidia-driver-430
+# sudo apt install nvidia-XYXYX nvidia-settings
+# v430 was the recommended and the latest by writing this gist
+
+## this installs drivers from Nvidia
+wget http://us.download.nvidia.com/tesla/418.67/NVIDIA-Linux-x86_64-418.67.run
+# or wget http://us.download.nvidia.com/XFree86/Linux-x86_64/418.74/NVIDIA-Linux-x86_64-418.74.run
+# supporting packages may need to be installed before running following
+sudo bash ./NVIDIA-Linux-x86_64-418.67.run --dkms
+
+## reboot
+sudo reboot
+
+## check driver details and settings
+nvidia-smi or nvidia-settings
+
+## select driver
+prime-select query
+## usage: sudo prime-select nvidia or sudo prime-select intel
+
+## set nvidia
+sudo prime-select nvidia 
+
+## Reboot and Goto BIOS
+## Set BIOS Display Setup as Integrated Graphics, not External GPU or External PCI
+## connect HDMI cable to intel GPU Head
+## Reboot
+
+## display usage
+dpkg -L nvidia-driver-430
+
+```
 * PPA Graphics-Drivers Team Page: https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa
 ### Downgrade pkg version
 ```sh
