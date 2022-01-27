@@ -1,4 +1,6 @@
-
+## References
+* User Guide
+  * https://developer.nvidia.com/embedded/downloads#?search=Jetson%20Nano%20Developer%20Kit%20User%20Guide
 
 ## Fan Control
 ```
