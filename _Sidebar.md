@@ -33,6 +33,7 @@
 #### Video Streaming
 - [[gstreamer and ffmpeg]]
   - [[Camera]]
+  - [[gstreamer samples]]
 - [[gstreamer with RTSP]]
 - [[WebRTC]]
 #### 3Ds
