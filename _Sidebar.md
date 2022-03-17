@@ -34,6 +34,7 @@
 - [[gstreamer and ffmpeg]]
   - [[Camera]]
   - [[gstreamer samples]]
+  - [[gstreamer android tutorials]]
 - [[gstreamer with RTSP]]
 - [[WebRTC]]
 #### 3Ds
