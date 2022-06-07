@@ -38,6 +38,9 @@
   * https://webnautes.tistory.com/1426?category=874967
 * Basic tutorial 1: Hello world!
   * https://gitlab.freedesktop.org/gstreamer/gst-docs
+      ```
+      $ gst-launch-1.0 playbin uri=https://www.freedesktop.org/software/gstreamer-sdk/data/media/sintel_trailer-480p.webm
+      ```
   * https://gstreamer.freedesktop.org/documentation/tutorials/basic/hello-world.html?gi-language=c
 * Pipeline manipulation
   * https://gstreamer.freedesktop.org/documentation/application-development/advanced/pipeline-manipulation.html?gi-language=c
