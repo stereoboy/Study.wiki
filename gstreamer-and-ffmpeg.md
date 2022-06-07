@@ -34,6 +34,8 @@
     $ gst-launch-1.0 udpsrc port=8554 ! application/x-rtp,encoding-name=JPEG,payload=26 ! rtpjpegdepay ! jpegdec ! autovideosink
     ```
 ### gstreamer Tutorials
+* Simple References written in Korean
+  * https://medium.com/may-i-lab/gstreamer-gstreamer-%EA%B8%B0%EC%B4%88-da5015f531fc
 * Simple Tutorial on Ubuntu
   * https://webnautes.tistory.com/1426?category=874967
 * Basic tutorial 1: Hello world!
