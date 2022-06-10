@@ -26,6 +26,7 @@ GSTREAMER_ROOT_ANDROID=/home/wom/jylee/gstreamer_1_16_3
 | gst-docs | 1.16.0 |
 |gstreamer-binary | 1.16.3 |
 
+## Build with Command Line (https://developer.android.com/studio/build/building-cmdline)
 ```
 C:\Users\wom\Documents\gst-docs\examples\tutorials\android>gradlew -q projects
 
