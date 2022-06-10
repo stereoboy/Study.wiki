@@ -6,6 +6,9 @@
 | Gradle | 4.8.1 |
 | NDK | 21.4.7075529 |
 
+* Android Studio-AGP-Gradle Version reference
+  * https://developer.android.com/studio/releases/gradle-plugin
+
 ## env Setup
 * Environment Variables
 ```
