@@ -1,3 +1,11 @@
+## Test Env: Component and SDK Tool Description
+| Name    |  Version |
+| --- | --- |
+| Android Studio | 4.2.2 |
+| Android Gradle Plugin | 3.1.4 |
+| Gradle | 4.8.1 |
+| NDK | 21.4.7075529 |
+
 ## env Setup
 * Environment Variables
 ```
