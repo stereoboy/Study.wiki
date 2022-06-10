@@ -20,6 +20,8 @@ GSTREAMER_ROOT_ANDROID=/home/wom/jylee/gstreamer_1_16_3
 * Match `gst-docs version` by git-tag to `gstreamer-binaries's version` (https://gstreamer.freedesktop.org/data/pkg/android/)
 * Open `Gstreamer Tutorials`
   * Open `./gst-docs/examples/tutorials/android/build.gradle`
-```
 
-```
+| Name    |  Version |
+| --- | --- |
+| gst-docs | 1.16.0 |
+|gstreamer-binary | 1.16.3 |
