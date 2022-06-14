@@ -14,7 +14,7 @@
 |---    |-----| ---   | ---            | --- | ---    | --- | ---          |
 |  O    |  O  |   X   | 3.1.4 | 3.1.4 | 4.4 | 19.2.5345600 | Error while starting native debug session: com.intellij.execution.ExecutionException: LLDB package hasn't been found |
 |  O    |  O  |   X   | 3.1.4 | 3.1.4 | 4.4 | 21.4.7075529 | Error while starting native debug session: com.intellij.execution.ExecutionException: LLDB package hasn't been found |
-|  O    |  O  |   X   | 3.1.4 | 3.1.4 | 4.4 | 23.0.7599858| NDK does not contain any platforms |
+|  X    |  -  |   -   | 3.1.4 | 3.1.4 | 4.4 | 23.0.7599858| NDK does not contain any platforms |
 |  X    |  -  |   -   | 3.1.4 | 3.1.4 | 4.4 | 23.1.7779620| NDK does not contain any platforms |
 |  X    |  -  |   -   | 3.1.4 | 3.1.4 | 4.4 | 23.2.8568313| NDK does not contain any platforms |
 
