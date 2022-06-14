@@ -34,6 +34,7 @@
 - [[gstreamer and ffmpeg]]
   - [[Camera]]
   - [[gstreamer samples]]
+  - [gstreamer android tutorials](https://github.com/stereoboy/gst-docs/wiki)
   - [[gstreamer android tutorials 1.16.0]]
   - [[gstreamer android tutorials 1.19.2]]
 - [[gstreamer with RTSP]]
