@@ -35,6 +35,7 @@
   - [[Camera]]
   - [[gstreamer samples]]
   - [[gstreamer android tutorials 1.16.0]]
+  - [[gstreamer android tutorials 1.19.2]]
 - [[gstreamer with RTSP]]
 - [[WebRTC]]
 #### 3Ds
