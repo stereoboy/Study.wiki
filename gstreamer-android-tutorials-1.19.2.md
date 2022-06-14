@@ -1,3 +1,4 @@
+
 ## Test Env: Component and SDK Tool Description
 | Name    |  Version |
 | --- | --- |
@@ -8,6 +9,11 @@
 
 * Android Studio-AGP-Gradle Version reference
   * https://developer.android.com/studio/releases/gradle-plugin
+### Grid Search for matched-versions
+| No  | Android Studio | AGP | Gradle | NDK | Descriptions |
+| --- | ---            | --- | ---    | --- | ---          |
+|     | 3.1.4 | 3.1.4 | 4.4 | 21.4.7075529 | Error while starting native debug session: com.intellij.execution.ExecutionException: LLDB package hasn't been found |
+
 
 ## env Setup
 * Environment Variables
