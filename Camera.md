@@ -129,6 +129,115 @@ Streaming Parameters Video Capture:
                      focus_auto 0x009a090c (bool)   : default=1 value=1
                   zoom_absolute 0x009a090d (int)    : min=0 max=317 step=1 default=0 value=0
 ```
+```
+$ gst-device-monitor-1.0
+Probing devices...
+
+
+Device found:
+
+	name  : LifeCam Studio Analog Mono
+	class : Audio/Source
+	caps  : audio/x-raw, format=(string){ S16LE, S16BE, F32LE, F32BE, S32LE, S32BE, S24LE, S24BE, S24_32LE, S24_32BE, U8 }, layout=(string)interleaved, rate=(int)[ 1, 2147483647 ], channels=(int)[ 1, 32 ];
+	        audio/x-alaw, rate=(int)[ 1, 2147483647 ], channels=(int)[ 1, 32 ];
+	        audio/x-mulaw, rate=(int)[ 1, 2147483647 ], channels=(int)[ 1, 32 ];
+	properties:
+		alsa.resolution_bits = 16
+		device.api = alsa
+		device.class = sound
+		alsa.class = generic
+		alsa.subclass = generic-mix
+		alsa.name = "USB\ Audio"
+		alsa.id = "USB\ Audio"
+		alsa.subdevice = 0
+		alsa.subdevice_name = "subdevice\ \#0"
+		alsa.device = 0
+		alsa.card = 3
+		alsa.card_name = "Microsoft\302\256\ LifeCam\ Studio\(TM\)"
+		alsa.long_card_name = "Microsoft\ Microsoft\302\256\ LifeCam\ Studio\(TM\)\ at\ usb-0000:06:00.0-2.4\,\ high\ speed"
+		alsa.driver_name = snd_usb_audio
+		device.bus_path = pci-0000:06:00.0-usb-0:2.4:1.2
+		sysfs.path = /devices/pci0000:00/0000:00:1c.4/0000:06:00.0/usb5/5-2/5-2.4/5-2.4:1.2/sound/card3
+		udev.id = "usb-Microsoft_Microsoft\302\256_LifeCam_Studio_TM_-02"
+		device.bus = usb
+		device.vendor.id = 045e
+		device.vendor.name = "Microsoft\ Corp."
+		device.product.id = 0772
+		device.product.name = "LifeCam\ Studio"
+		device.serial = "Microsoft_Microsoft\302\256_LifeCam_Studio_TM_"
+		device.form_factor = webcam
+		device.string = hw:3
+		device.buffering.buffer_size = 192000
+		device.buffering.fragment_size = 96000
+		device.access_mode = mmap+timer
+		device.profile.name = analog-mono
+		device.profile.description = "Analog\ Mono"
+		device.description = "LifeCam\ Studio\ Analog\ Mono"
+		alsa.mixer_name = "USB\ Mixer"
+		alsa.components = USB045e:0772
+		module-udev-detect.discovered = 1
+		device.icon_name = camera-web-usb
+	gst-launch-1.0 pulsesrc device=alsa_input.usb-Microsoft_Microsoft___LifeCam_Studio_TM_-02.analog-mono ! ...
+
+
+...
+
+Device found:
+
+	name  : Microsoft® LifeCam Studio(TM):
+	class : Video/Source
+	caps  : video/x-raw, format=(string)YUY2, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)5/1;
+	        video/x-raw, format=(string)YUY2, width=(int)1280, height=(int)720, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)960, height=(int)544, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)800, height=(int)600, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)800, height=(int)448, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)640, height=(int)480, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)640, height=(int)360, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)424, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)352, height=(int)288, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)320, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)176, height=(int)144, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        video/x-raw, format=(string)YUY2, width=(int)160, height=(int)120, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)1280, height=(int)720, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)960, height=(int)544, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)800, height=(int)600, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)800, height=(int)448, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)640, height=(int)480, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)640, height=(int)360, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)432, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)352, height=(int)288, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)320, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)176, height=(int)144, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	        image/jpeg, width=(int)160, height=(int)120, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 15/2 };
+	properties:
+		udev-probed = true
+		device.bus_path = pci-0000:06:00.0-usb-0:2.4:1.0
+		sysfs.path = /sys/devices/pci0000:00/0000:00:1c.4/0000:06:00.0/usb5/5-2/5-2.4/5-2.4:1.0/video4linux/video0
+		device.bus = usb
+		device.subsystem = video4linux
+		device.vendor.id = 045e
+		device.vendor.name = Microsoft
+		device.product.id = 0772
+		device.product.name = "Microsoft\302\256\ LifeCam\ Studio\(TM\):"
+		device.serial = "Microsoft_Microsoft\302\256_LifeCam_Studio_TM_"
+		device.capabilities = :capture:
+		device.api = v4l2
+		device.path = /dev/video0
+		v4l2.device.driver = uvcvideo
+		v4l2.device.card = "Microsoft\302\256\ LifeCam\ Studio\(TM\):"
+		v4l2.device.bus_info = usb-0000:06:00.0-2.4
+		v4l2.device.version = 266002 (0x00040f12)
+		v4l2.device.capabilities = 2216689665 (0x84200001)
+		v4l2.device.device_caps = 69206017 (0x04200001)
+	gst-launch-1.0 v4l2src ! ...
+
+...
+
+```
+```
+$ gst-launch-1.0 pulsesrc device=alsa_input.usb-Microsoft_Microsoft___LifeCam_Studio_TM_-02.analog-mono ! autoaudiosink  v4l2src device=/dev/video0 ! jpegdec ! xvimagesink
+```
 
 ## Logitech HD Pro Webcam C920
 ```
