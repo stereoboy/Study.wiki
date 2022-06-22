@@ -8,8 +8,8 @@
 * `gst-device-monitor-1.0` for check Audio/Video Device Names
   * https://stackoverflow.com/questions/53940019/how-to-find-the-device-index-of-external-camera-for-gstreamer
 
-### MACROSILICON HDMI-USB Converter Case
-#### References
+## MACROSILICON HDMI-USB Converter Case
+### References
 * Making the Macrosilicon MS2109 HDMI-to-USB capture device work on Linux
   * https://www.mjt.me.uk/posts/fixing-missing-macrosilicon-ms2109/
 ```
