@@ -1,6 +1,9 @@
 ## Contents
 
 
+## GStreamer Build Setup
+* https://github.com/stereoboy/devel/wiki/Docker#gstreamer
+
 ## gstreamer and ffmpeg Overview
 ### gstreamer vs ffmpeg
 * https://www.quora.com/Multimedia-Which-is-better-FFmpeg-or-GStreamer-Why#:~:text=GStreamer%20is%20a%20broader%20library,operations%2C%20GStreamer%20is%20super%20powerful.
