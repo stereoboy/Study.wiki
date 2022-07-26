@@ -18,7 +18,7 @@
   - [[Zybo Z7 20]]
   - [[Version Control for Vivado]]
 - [[Serial Programming]]
-- [[Camera]]
+- [[Cameras]]
 #### Tips
 - [[Python]]
 - [[Ubuntu Utils]]
@@ -32,7 +32,7 @@
 - [Web](https://github.com/stereoboy/webserver_samples/wiki)
 #### Video Streaming
 - [[gstreamer and ffmpeg]]
-  - [[Camera]]
+  - [[Cameras]]
   - [[gstreamer samples]]
   - [gstreamer android tutorials](https://github.com/stereoboy/gst-docs/wiki)
   - [[gstreamer android tutorials 1.16.0]]
