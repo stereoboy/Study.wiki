@@ -1,9 +1,5 @@
 ## Contents
 
-
-## GStreamer Build Setup
-* https://github.com/stereoboy/devel/wiki/Docker#gstreamer
-
 ## gstreamer and ffmpeg Overview
 ### gstreamer vs ffmpeg
 * https://www.quora.com/Multimedia-Which-is-better-FFmpeg-or-GStreamer-Why#:~:text=GStreamer%20is%20a%20broader%20library,operations%2C%20GStreamer%20is%20super%20powerful.
@@ -15,10 +11,16 @@
   * https://webnautes.tistory.com/1427
   * Assume additional RTSP Setup, FFmpeg is just transfer video streaming to RTSP server.
 ---
-## gstreamer
+
+## GStreamer
+
 * Unofficial Overview
   * https://medium.com/may-i-lab/gstreamer-gstreamer-%EA%B8%B0%EC%B4%88-da5015f531fc
-### gstreamer command line usages
+
+### GStreamer Build Setup
+* https://github.com/stereoboy/devel/wiki/Docker#gstreamer
+
+### GStreamer command line usages
 * Simple usage (Playing in local)
   * https://webnautes.tistory.com/1426?category=874967
   * https://medium.com/@petehouston/play-webcam-using-gstreamer-9b7596e4e181
