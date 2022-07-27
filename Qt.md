@@ -1,4 +1,5 @@
 # Reference
+* https://www.qt.io/developers?hsLang=en
 * doc.qt.io
   * https://doc.qt.io/
 * qt wiki
