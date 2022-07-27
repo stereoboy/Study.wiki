@@ -77,7 +77,7 @@ $ cat ./windowApp.desktop
 Name=windowApp
 Comment=None
 Exec=windowApp
-Icon=<icon_name_only> # no extension
+Icon=<icon_name_only> # no extension https://github.com/probonopd/linuxdeployqt/issues/383
 Type=Application
 Categories=Qt;Utility;Documentation;
 Terminal=false
@@ -205,3 +205,17 @@ at https://github.com/AppImage/appimage.github.io
 * open `installer-framework/installerfw.pro` with `qtcreator` of Qt9.5.9
 * build Release mode
 
+
+*
+```
+$ cat ./config/config.xml 
+<?xml version="1.0" encoding="UTF-8"?>
+<Installer>
+    <Name>Your application</Name>
+    <Version>1.0.0</Version>
+    <Title>Your application Installer</Title>
+    <Publisher>Your vendor</Publisher>
+    <StartMenuDir>Super App</StartMenuDir>
+    <TargetDir>@HomeDir@/InstallationDirectory</TargetDir>
+</Installer>
+```
