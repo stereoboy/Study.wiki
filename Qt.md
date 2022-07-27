@@ -83,7 +83,8 @@ Categories=Qt;Utility;Documentation;
 Terminal=false
 StartupNotify=true
 ```
-```
+
+```sh
 ./linuxdeployqt-continuous-x86_64.AppImage  ./build-windowApp-Desktop-Release/windowApp -appimage -verbose=1
 linuxdeployqt  (commit d6ac06c), build 19 built on 2022-07-04 19:17:26 UTC
 Not using FHS-like mode
