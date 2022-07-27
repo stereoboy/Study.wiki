@@ -6,10 +6,12 @@
   * https://wiki.qt.io/Main
 ## qt installer framework
 * https://doc.qt.io/qtinstallerframework/
+* https://wiki.qt.io/Qt-Installer-Framework
 * https://github.com/seungin/today-i-learned/blob/master/qt/qt-installer-framework-tutorial.md 
 
 ### Download 3.2.2 for Qt5.9.5
 * https://download.qt.io/official_releases/qt-installer-framework/
+
 
 # Items
 ## Install
