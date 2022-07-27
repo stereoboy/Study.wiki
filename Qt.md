@@ -10,11 +10,14 @@
 # Items
 ## Install
 * References
+  * https://wiki.qt.io/Basic_Requirements_Help
+  * https://wiki.qt.io/Install_Qt_5_on_Ubuntu
   * https://lucidar.me/en/dev-c-cpp/how-to-install-qt-creator-on-ubuntu-18-04/
   * https://vitux.com/compiling-your-first-qt-program-in-ubuntu/
 ```
-sudo apt install build-essential qtcreator qt5-default
-sudo apt install qt5-doc qtbase5-examples qtbase5-doc-html
+sudo apt-get install -y build-essential libgl1-mesa-dev
+sudo apt-get install qtcreator qt5-default
+sudo apt-get install qt5-doc qtbase5-examples qtbase5-doc-html
 
 sudo apt-get update
 sudo apt-get install -y qt5-default qtcreator
