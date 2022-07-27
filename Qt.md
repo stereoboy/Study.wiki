@@ -255,5 +255,6 @@ index 1038f91..dd996b0 100644
 
 * run
 ```
-windowApp (master)$  ../build-installerfw-Desktop-Release/bin/binarycreator -c config/config.xml -p packages windowApp
+windowApp (master)$  ../build-installerfw-Desktop-Release/bin/binarycreator \ 
+-c config/config.xml -p packages windowApp
 ```
