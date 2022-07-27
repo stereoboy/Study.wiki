@@ -206,16 +206,54 @@ at https://github.com/AppImage/appimage.github.io
 * build Release mode
 
 
-*
+* modify `config/config.xml`, `packages/com.crazinglab.winApp/meta/package.xml
+```diff
+windowApp (master)$ git diff
+diff --git a/config/config.xml b/config/config.xml
+index db02746..770323b 100644
+--- a/config/config.xml
++++ b/config/config.xml
+@@ -1,9 +1,9 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+ <Installer>
+-    <Name>Your application</Name>
++    <Name>windowApp</Name>
+     <Version>1.0.0</Version>
+-    <Title>Your application Installer</Title>
+-    <Publisher>Your vendor</Publisher>
++    <Title>windowApp</Title>
++    <Publisher>CrazingLab</Publisher>
+     <StartMenuDir>Super App</StartMenuDir>
+-    <TargetDir>@HomeDir@/InstallationDirectory</TargetDir>
++    <TargetDir>@HomeDir@/windowApp</TargetDir>
+ </Installer>
+diff --git a/packages/com.crazinglab.winApp/meta/package.xml b/packages/com.crazinglab.winApp/meta/package.xml
+index 1038f91..dd996b0 100644
+--- a/packages/com.crazinglab.winApp/meta/package.xml
++++ b/packages/com.crazinglab.winApp/meta/package.xml
+@@ -1,15 +1,11 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+ <Package>
+-    <DisplayName>The root component</DisplayName>
+-    <Description>Install this example.</Description>
++    <DisplayName>windowApp</DisplayName>
++    <Description>Install windowApp.</Description>
+     <Version>0.1.0-1</Version>
+-    <ReleaseDate>2010-09-21</ReleaseDate>
++    <ReleaseDate>2022-07-27</ReleaseDate>
+     <Licenses>
+         <License name="Beer Public License Agreement" file="license.txt" />
+     </Licenses>
+-    <Default>script</Default>
+-    <Script>installscript.qs</Script>
+-    <UserInterfaces>
+-        <UserInterface>page.ui</UserInterface>
+-    </UserInterfaces>
++    <Default>true</Default>
+ </Package>
 ```
-$ cat ./config/config.xml 
-<?xml version="1.0" encoding="UTF-8"?>
-<Installer>
-    <Name>Your application</Name>
-    <Version>1.0.0</Version>
-    <Title>Your application Installer</Title>
-    <Publisher>Your vendor</Publisher>
-    <StartMenuDir>Super App</StartMenuDir>
-    <TargetDir>@HomeDir@/InstallationDirectory</TargetDir>
-</Installer>
+
+* run
+```
+windowApp (master)$  ../build-installerfw-Desktop-Release/bin/binarycreator -c config/config.xml -p packages windowApp
 ```
