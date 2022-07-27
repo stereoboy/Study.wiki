@@ -61,3 +61,9 @@ QT_VERSION:5.9.5
 * [https://bit.ly/2lWYdAo](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa1dUak9YUERHdHhmRno0Q3Voem83X3ZRUU9UQXxBQ3Jtc0tuUmN1SG9zYUJmTGVrSjZ1cjZMeDE1ME9ndjZHZnRZQVktb0VORHNnc1hnTFVHX0VEbHRSN1JrTEg3aUpCWGRDSUFMTHRkdml2VHFiaXhUVzZzNVpsdE4yZDJ4VzN1U0pWR1JESU4ycjlxenF5UlE5NA&q=https%3A%2F%2Fbit.ly%2F2lWYdAo&v=9G9_7czvGpY)
 
 [<img src="https://img.youtube.com/vi/9G9_7czvGpY/0.jpg" alt="drawing" width="720"/>](https://youtu.be/9G9_7czvGpY)
+
+
+* https://github.com/qtproject/installer-framework/tree/3.2.3
+```
+sudo apt-get install qtdeclarative5-private-dev qtbase5-private-dev  
+```
