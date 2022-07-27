@@ -6,7 +6,7 @@
   * https://wiki.qt.io/Main
 ## qt installer framework
 * https://doc.qt.io/qtinstallerframework/
-
+* https://github.com/seungin/today-i-learned/blob/master/qt/qt-installer-framework-tutorial.md 
 # Items
 ## Install
 * References
