@@ -62,8 +62,146 @@ QT_VERSION:5.9.5
 
 [<img src="https://img.youtube.com/vi/9G9_7czvGpY/0.jpg" alt="drawing" width="720"/>](https://youtu.be/9G9_7czvGpY)
 
+### Preprocess: `linuxdeployqt`
+* https://github.com/probonopd/linuxdeployqt/wiki
+```
+# Get and run linuxdeployqt
+wget -c https://github.com/probonopd/linuxdeployqt/releases/download/continuous/linuxdeployqt-continuous-x86_64.AppImage
+chmod a+x linuxdeployqt-continuous-x86_64.AppImage
+```
+* create `Icon`.{png|svg}
+* create `windowApp.desktop`
+```
+$ cat ./windowApp.desktop 
+[Desktop Entry]
+Name=windowApp
+Comment=None
+Exec=windowApp
+Icon=<icon_name_only> # no extension
+Type=Application
+Categories=Qt;Utility;Documentation;
+Terminal=false
+StartupNotify=true
+```
+```
+./linuxdeployqt-continuous-x86_64.AppImage  ./build-windowApp-Desktop-Release/windowApp -appimage -verbose=1
+linuxdeployqt  (commit d6ac06c), build 19 built on 2022-07-04 19:17:26 UTC
+Not using FHS-like mode
+app-binary: "/home/jylee/work2/qt5/build-windowApp-Desktop-Release/windowApp"
+appDirPath: "/home/jylee/work2/qt5/build-windowApp-Desktop-Release"
+relativeBinPath: "windowApp"
+Keeping existing AppRun
+WARNING: "/home/jylee/work2/qt5/build-windowApp-Desktop-Release/qt.conf" already exists, will not overwrite.
+appimagetool, continuous build (commit e30750f), build <local dev build> built on 2022-04-03 14:40:54 UTC
+fatal: not a git repository (or any parent up to mount point /home/jylee)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Failed to run 'git rev-parse --short HEAD: Child process exited with code 128 (code 128)
+Desktop file: /home/jylee/work2/qt5/build-windowApp-Desktop-Release/windowApp.desktop
+Name: windowApp
+Icon: meld
+Exec: windowApp
+Comment: None
+Type: Application
+Categories: Qt;Utility;Documentation;
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libXau.so.6 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/liblzma.so.5 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-xinerama.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libXdmcp.so.6 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-xkb.so.1 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-shape.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libpcre.so.3 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-sync.so.1 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-glx.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-randr.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-icccm.so.4 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libgraphite2.so.3 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libicuuc.so.60 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-render.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/liblz4.so.1 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libQt5Svg.so.5 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libgcrypt.so.20 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libjpeg.so.8 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-keysyms.so.1 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-xfixes.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libQt5XcbQpa.so.5 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libicui18n.so.60 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libdouble-conversion.so.1 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libQt5Widgets.so.5 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libglib-2.0.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxkbcommon-x11.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libQt5Core.so.5 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libQt5Gui.so.5 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libpng16.so.16 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-util.so.1 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxkbcommon.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-image.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libQt5DBus.so.5 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libFcitxQt5DBusAddons.so.1 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libXi.so.6 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libsystemd.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libdbus-1.so.3 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libXext.so.6 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-render-util.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libicudata.so.60 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libX11-xcb.so.1 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libbsd.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/lib/libxcb-shm.so.0 used for determining architecture x86_64
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release/windowApp used for determining architecture x86_64
+Using architecture x86_64
+App name for filename: windowApp
+/home/jylee/work2/qt5/build-windowApp-Desktop-Release should be packaged as windowApp-x86_64.AppImage
+Deleting pre-existing .DirIcon
+Creating .DirIcon symlink based on information from desktop file
+Generating squashfs...
+Size of the embedded runtime: 189632 bytes
+mksquashfs commandline: /tmp/.mount_linuxd6KksST/usr/bin/../lib/appimagekit/mksquashfs /home/jylee/work2/qt5/build-windowApp-Desktop-Release windowApp-x86_64.AppImage -offset 189632 -comp gzip -root-owned -noappend -mkfs-time 0 
+Parallel mksquashfs: Using 8 processors
+Creating 4.0 filesystem on windowApp-x86_64.AppImage, block size 131072.
+[==============================================================================================================================================================================================\] 610/610 100%
 
-* https://github.com/qtproject/installer-framework/tree/3.2.3
+Exportable Squashfs 4.0 filesystem, gzip compressed, data block size 131072
+	compressed data, compressed metadata, compressed fragments,
+	compressed xattrs, compressed ids
+	duplicates are removed
+Filesystem size 24028.96 Kbytes (23.47 Mbytes)
+	36.18% of uncompressed filesystem size (66421.10 Kbytes)
+Inode table size 3358 bytes (3.28 Kbytes)
+	42.30% of uncompressed inode table size (7939 bytes)
+Directory table size 1789 bytes (1.75 Kbytes)
+	41.54% of uncompressed directory table size (4307 bytes)
+Number of duplicate files found 14
+Number of inodes 183
+Number of files 130
+Number of fragments 25
+Number of symbolic links  2
+Number of device nodes 0
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 51
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+Embedding ELF...
+Marking the AppImage as executable...
+Embedding MD5 digest
+Success
+
+Please consider submitting your AppImage to AppImageHub, the crowd-sourced
+central directory of available AppImages, by opening a pull request
+at https://github.com/AppImage/appimage.github.io
+
 ```
-sudo apt-get install qtdeclarative5-private-dev qtbase5-private-dev  
-```
+* ignore `windowApp-x86_64.AppImage`
+
+### Build from Source
+* Source repository for Qt5.9.5
+  * https://github.com/qtproject/installer-framework/tree/3.2.3
+  * Requisites
+    ```
+    sudo apt-get install qtdeclarative5-private-dev qtbase5-private-dev  
+    ```
+* open `installer-framework/installerfw.pro` with `qtcreator` of Qt9.5.9
+* build Release mode
+
