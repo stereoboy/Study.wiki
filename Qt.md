@@ -15,6 +15,12 @@
 ```
 sudo apt install build-essential qtcreator qt5-default
 sudo apt install qt5-doc qtbase5-examples qtbase5-doc-html
+
+sudo apt-get update
+sudo apt-get install -y qt5-default qtcreator
+sudo apt-get install -y qt5-doc qtbase5-examples qtbase5-doc-html
+sudo apt-get install -y qt3d5-dev qt3d5-examples qt3d5-doc-html
+sudo apt-get install -y qt3d-defaultgeometryloader-plugin
 ```
 ## Tools
 * `qmake`
