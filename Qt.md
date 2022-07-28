@@ -401,7 +401,6 @@ windowApp (master)$ tree -d -L 3
 ├── windowApp.pro
 ├── windowApp.pro.user
 └── windowApp.run
-
 ```
 * run
 ```
