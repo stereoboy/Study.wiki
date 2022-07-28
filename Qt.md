@@ -364,7 +364,15 @@ index 1038f91..dd996b0 100644
 +    <Default>true</Default>
  </Package>
 ```
-
+```
+windowApp (master)$ tree -d -L 3
+.
+├── config
+└── packages
+    └── com.crazinglab.winApp
+        ├── data
+        └── meta
+```
 * run
 ```
 windowApp (master)$  ../installer-framework/bin/binarycreator -c config/config.xml -p packages windowApp.run
