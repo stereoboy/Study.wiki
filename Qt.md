@@ -270,7 +270,7 @@ make module-qtbase-clean module-qtdeclarative-clean module-qttools-clean module-
 ```
 installer-framework# ../qt5/qtbase/bin/qmake -r
 ```
-* build Release mode (?)
+* build Release mode (?) https://stackoverflow.com/questions/8949956/build-qt-project-in-debug-mode-from-command-line-aka-bash-script-in-linux
 ```
 installer-framework# ../qt5/qtbase/bin/qmake -r CONFIG+=release
 ```
