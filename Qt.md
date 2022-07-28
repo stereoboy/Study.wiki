@@ -31,7 +31,7 @@ sudo apt-get install -y qt5-doc qtbase5-examples qtbase5-doc-html
 sudo apt-get install -y qt3d5-dev qt3d5-examples qt3d5-doc-html
 sudo apt-get install -y qt3d-defaultgeometryloader-plugin
 ```
-## Build from source code
+## Build Qt5 from source code
 * https://github.com/qt/qt5
 * https://wiki.qt.io/Building_Qt_5_from_Git#Getting_the_source_code
 
@@ -209,17 +209,79 @@ at https://github.com/AppImage/appimage.github.io
 ```
 * ignore `windowApp-x86_64.AppImage`
 
+
+### Build **static** Qt5 from source code
+* https://github.com/qt/qt5
+* https://wiki.qt.io/Building_Qt_5_from_Git#Getting_the_source_code
+* https://doc.qt.io/qtinstallerframework/ifw-getting-started.html#configuring-qt
+```
+sudo apt-get install python
+git clone git://code.qt.io/qt/qt5.git
+cd qt5
+git checkout v5.9.5 -b 5_9_5
+git submodule update --init --recursive qtbase/ ./qtdeclarative/ ./qttools/ ./qttranslations/
+./configure -prefix $PWD/qtbase -release -static -accessibility -qt-zlib -qt-libpng -qt-libjpeg -qt-pcre -no-glib -no-cups -no-sql-sqlite -no-qml-debug -no-opengl -no-egl -no-xinput2 -no-sm -no-icu -nomake examples -nomake tests -no-libudev
+make module-qtbase module-qtdeclarative module-qttools module-qttranslations -j
+```
 ### Build from Source
 * Source repository for Qt5.9.5
   * https://github.com/qtproject/installer-framework/tree/3.2.3
-  * Requisites
+  * ~Requisites~ (It's not for Static Qt5 built above)
     ```
     sudo apt-get install qtdeclarative5-private-dev qtbase5-private-dev  
     ```
-* open `installer-framework/installerfw.pro` with `qtcreator` of Qt9.5.9
-* build Release mode
+* ~open `installer-framework/installerfw.pro` with `qtcreator` of Qt9.5.9~
+```
+installer-framework# ../qt5/qtbase/bin/qmake -r
+```
+* build Release mode (?)
+```
+installer-framework# ../qt5/qtbase/bin/qmake -r CONFIG+=release
+```
+* check executables' status
+``` 
+# readelf -d ./bin/binarycreator 
 
-
+Dynamic section at offset 0x19a2600 contains 35 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [libutil.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libxcb.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000000000000c (INIT)               0x118000
+ 0x000000000000000d (FINI)               0x12aa0d4
+ 0x0000000000000019 (INIT_ARRAY)         0x1937aa8
+ 0x000000000000001b (INIT_ARRAYSZ)       744 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x1937d90
+ 0x000000000000001c (FINI_ARRAYSZ)       16 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x3d8
+ 0x0000000000000005 (STRTAB)             0x32a8
+ 0x0000000000000006 (SYMTAB)             0x458
+ 0x000000000000000a (STRSZ)              7952 (bytes)
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000015 (DEBUG)              0x0
+ 0x0000000000000003 (PLTGOT)             0x19a3870
+ 0x0000000000000002 (PLTRELSZ)           10752 (bytes)
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000017 (JMPREL)             0x1155e8
+ 0x0000000000000007 (RELA)               0x5818
+ 0x0000000000000008 (RELASZ)             1113552 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW PIE
+ 0x000000006ffffffe (VERNEED)            0x5598
+ 0x000000006fffffff (VERNEEDNUM)         8
+ 0x000000006ffffff0 (VERSYM)             0x51b8
+ 0x000000006ffffff9 (RELACOUNT)          43918
+ 0x0000000000000000 (NULL)               0x0
+```
+### Create configuration files
+* copy example/tutorial
 * modify `config/config.xml`, `packages/com.crazinglab.winApp/meta/package.xml
 ```diff
 windowApp (master)$ git diff
