@@ -31,6 +31,10 @@ sudo apt-get install -y qt5-doc qtbase5-examples qtbase5-doc-html
 sudo apt-get install -y qt3d5-dev qt3d5-examples qt3d5-doc-html
 sudo apt-get install -y qt3d-defaultgeometryloader-plugin
 ```
+## Build from source code
+* https://github.com/qt/qt5
+* https://wiki.qt.io/Building_Qt_5_from_Git#Getting_the_source_code
+
 ## Tools
 * `qmake`
   * installed after installing package `qt5-default`
