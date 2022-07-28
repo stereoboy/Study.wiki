@@ -364,7 +364,7 @@ index 1038f91..dd996b0 100644
 +    <Default>true</Default>
  </Package>
 ```
-```
+```sh
 windowApp (master)$ tree -d -L 3
 .
 ├── config
