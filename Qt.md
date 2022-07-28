@@ -215,7 +215,7 @@ at https://github.com/AppImage/appimage.github.io
 * https://wiki.qt.io/Building_Qt_5_from_Git#Getting_the_source_code
 * https://doc.qt.io/qtinstallerframework/ifw-getting-started.html#configuring-qt
 ```
-sudo apt-get install python
+sudo apt-get install python libfontconfig1-dev
 git clone git://code.qt.io/qt/qt5.git
 cd qt5
 git checkout v5.9.5 -b 5_9_5
