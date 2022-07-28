@@ -338,6 +338,5 @@ index 1038f91..dd996b0 100644
 
 * run
 ```
-windowApp (master)$  ../installer-framework/bin/binarycreator \ 
--c config/config.xml -p packages windowApp.run
+windowApp (master)$  ../installer-framework/bin/binarycreator -c config/config.xml -p packages windowApp.run
 ```
