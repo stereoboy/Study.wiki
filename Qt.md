@@ -216,6 +216,8 @@ at https://github.com/AppImage/appimage.github.io
 * https://doc.qt.io/qtinstallerframework/ifw-getting-started.html#configuring-qt
 ```
 sudo apt-get install python libfontconfig1-dev
+```
+```
 git clone git://code.qt.io/qt/qt5.git
 cd qt5
 git checkout v5.9.5 -b 5_9_5
@@ -225,6 +227,31 @@ sudo apt-get build-dep qtbase5-dev // or sudo apt-get install qtbase5-dev
 ./configure -prefix $PWD/qtbase -release -static -accessibility -qt-zlib -qt-libpng -qt-libjpeg -qt-pcre \
  -no-glib -no-cups -no-sql-sqlite -no-qml-debug -no-opengl -no-egl -no-xinput2 -no-sm -no-icu \
  -nomake examples -nomake tests -no-libudev
+
+...
+Qt Gui:
+  Accessibility .......................... yes
+  FreeType ............................... yes
+    Using system FreeType ................ yes
+  HarfBuzz ............................... yes
+    Using system HarfBuzz ................ no
+  Fontconfig ............................. yes
+  Image formats:
+    GIF .................................. yes
+    ICO .................................. yes
+    JPEG ................................. yes
+      Using system libjpeg ............... no
+    PNG .................................. yes
+      Using system libpng ................ no
+  EGL .................................... no
+  OpenVG ................................. no
+  OpenGL:
+    Desktop OpenGL ....................... no
+    OpenGL ES 2.0 ........................ no
+    OpenGL ES 3.0 ........................ no
+    OpenGL ES 3.1 ........................ no
+  Session Management ..................... no
+...
 
 make module-qtbase module-qtdeclarative module-qttools module-qttranslations -j
 ```
