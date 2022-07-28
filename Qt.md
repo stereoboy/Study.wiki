@@ -220,8 +220,14 @@ git clone git://code.qt.io/qt/qt5.git
 cd qt5
 git checkout v5.9.5 -b 5_9_5
 git submodule update --init --recursive qtbase/ ./qtdeclarative/ ./qttools/ ./qttranslations/
-./configure -prefix $PWD/qtbase -release -static -accessibility -qt-zlib -qt-libpng -qt-libjpeg -qt-pcre -no-glib -no-cups -no-sql-sqlite -no-qml-debug -no-opengl -no-egl -no-xinput2 -no-sm -no-icu -nomake examples -nomake tests -no-libudev
+sudo apt-get build-dep qtbase5-dev // or sudo apt-get install qtbase5-dev
+
+./configure -prefix $PWD/qtbase -release -static -accessibility -qt-zlib -qt-libpng -qt-libjpeg -qt-pcre \
+ -no-glib -no-cups -no-sql-sqlite -no-qml-debug -no-opengl -no-egl -no-xinput2 -no-sm -no-icu \
+ -nomake examples -nomake tests -no-libudev
+
 make module-qtbase module-qtdeclarative module-qttools module-qttranslations -j
+
 make module-qtbase-clean module-qtdeclarative-clean module-qttools-clean module-qttranslations-clean
 ```
 ### Build from Source
