@@ -225,11 +225,11 @@ sudo apt-get build-dep qtbase5-dev // or sudo apt-get install qtbase5-dev
 ./configure -prefix $PWD/qtbase -release -static -accessibility -qt-zlib -qt-libpng -qt-libjpeg -qt-pcre \
  -no-glib -no-cups -no-sql-sqlite -no-qml-debug -no-opengl -no-egl -no-xinput2 -no-sm -no-icu \
  -nomake examples -nomake tests -no-libudev
+
+make module-qtbase module-qtdeclarative module-qttools module-qttranslations -j
 ```
 ```
 rm ./config.cache
-make module-qtbase module-qtdeclarative module-qttools module-qttranslations -j
-
 make module-qtbase-clean module-qtdeclarative-clean module-qttools-clean module-qttranslations-clean
 ```
 ### Build from Source
