@@ -368,10 +368,40 @@ index 1038f91..dd996b0 100644
 windowApp (master)$ tree -d -L 3
 .
 ├── config
-└── packages
-    └── com.crazinglab.winApp
-        ├── data
-        └── meta
+│   └── config.xml
+├── main.cpp
+├── mainwindow.cpp
+├── mainwindow.h
+├── mainwindow.ui
+├── packages
+│   └── com.crazinglab.winApp
+│       ├── data
+│       │   ├── AppRun -> windowApp
+│       │   ├── config
+│       │   ├── default.png
+│       │   ├── doc
+│       │   ├── installcontent.txt
+│       │   ├── lib
+│       │   ├── main.o
+│       │   ├── mainwindow.o
+│       │   ├── Makefile
+│       │   ├── meld.svg
+│       │   ├── moc_mainwindow.cpp
+│       │   ├── moc_mainwindow.o
+│       │   ├── moc_predefs.h
+│       │   ├── plugins
+│       │   ├── qt.conf
+│       │   ├── translations
+│       │   ├── ui_mainwindow.h
+│       │   ├── windowApp
+│       │   └── windowApp.desktop
+│       └── meta
+│           ├── license.txt
+│           └── package.xml
+├── windowApp.pro
+├── windowApp.pro.user
+└── windowApp.run
+
 ```
 * run
 ```
