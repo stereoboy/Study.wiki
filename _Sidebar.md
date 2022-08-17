@@ -35,6 +35,7 @@
 - [[gstreamer and ffmpeg]]
   - [[Cameras]]
   - [gstreamer samples](https://github.com/stereoboy/gstreamer_samples/wiki)
+  - [gst_device_monitor_android](https://github.com/stereoboy/gst_device_monitor_android/wiki)
   - [gst-docs](https://github.com/stereoboy/gst-docs/wiki)
   - [gstreamer android tutorials](https://github.com/stereoboy/gst-docs/wiki)
   - [[gstreamer android tutorials 1.16.0]]
