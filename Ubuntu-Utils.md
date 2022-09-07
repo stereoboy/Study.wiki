@@ -117,3 +117,7 @@ Press [ENTER] to continue or Ctrl-c to cancel removing it.
 
 # Google Remote Setup for Ubuntu
 * https://blog.naver.com/PostView.nhn?blogId=tinz6461&logNo=222296002269&parentCategoryNo=&categoryNo=54&viewDate=&isShowPopularPosts=true&from=search
+
+
+# Hangul Korean Setup with `ibus` on Ubuntu
+* https://greedywyatt.tistory.com/105
