@@ -19,6 +19,7 @@
   - [[Version Control for Vivado]]
 - [[Serial Programming]]
 - [[Cameras]]
+- [[USB]]
 #### Tips
 - [[Python]]
 - [[Ubuntu Utils]]
