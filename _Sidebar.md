@@ -29,6 +29,7 @@
 - [[Qt]]
 - [[CMake]]
 - [[Cuda]]
+ - [[Audio Recording on PC]]
 #### Web & Network
 - [Web](https://github.com/stereoboy/webserver_samples/wiki)
 - [Socket, Network Performance](https://github.com/stereoboy/network_samples) 
