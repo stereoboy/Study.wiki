@@ -40,10 +40,9 @@
   - [[Cameras]]
   - [gstreamer samples](https://github.com/stereoboy/gstreamer_samples/wiki)
   - [gst-tools-android](https://github.com/stereoboy/gst-tools-android/wiki)
-  - [gst-docs](https://github.com/stereoboy/gst-docs/wiki)
-  - [gstreamer android tutorials](https://github.com/stereoboy/gst-docs/wiki)
-  - [[gstreamer android tutorials 1.16.0]]
-  - [[gstreamer android tutorials 1.19.2]]
+  - [gst-docs: gstreamer android tutorials](https://github.com/stereoboy/gst-docs/wiki)
+    - [[gstreamer android tutorials 1.16.0]]
+    - [[gstreamer android tutorials 1.19.2]]
 - [[gstreamer with RTSP]]
 - [[WebRTC]]
 #### 3Ds
