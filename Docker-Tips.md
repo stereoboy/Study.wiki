@@ -1,3 +1,15 @@
+## 
+* https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes
+```
+docker system prune -a
+```
+```
+docker system prune -f
+```
+```
+docker system prune
+```
+
 
 ## Use non-root id
 * get `<user_name>`, `<uid>` from `id -u`, `<gid>` from `id -g`
