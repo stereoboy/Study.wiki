@@ -17,7 +17,7 @@ docker system prune
 * access as root: `docker exec -it <container> /bin/bash`
 ```
 groupadd -g <gid> <user_name>
-useradd -r -u <uid> -g <user_name> <user_name>
+useradd -s -r -u <uid> -g <user_name> <user_name>
 passwd <user_name>
 usermod -aG sudo,adm <user_name>
 ```
