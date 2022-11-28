@@ -9,6 +9,7 @@
 
 ### Tutorials
 * Official basic tutorials: https://docs.ros.org/en/humble/Tutorials.html
+  * https://github.com/ros/ros_tutorials/tree/humble
 * Robot Industrial Workshop: https://ros2-industrial-workshop.readthedocs.io/en/latest/
   * https://ros2-industrial-workshop.readthedocs.io/en/latest/_source/navigation/ROS2-Turtlebot.html
 * Ros industrial: https://github.com/ros-industrial
