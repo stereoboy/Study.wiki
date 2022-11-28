@@ -16,6 +16,7 @@ docker system prune
 * get `<user_name>`, `<uid>` from `id -u`, `<gid>` from `id -g`
 * access as root: `docker exec -it <container> /bin/bash`
 ```
+apt-get install sudo 
 groupadd -g <gid> <user_name>
 useradd -m -r -u <uid> -g <user_name> <user_name>
 passwd <user_name>
