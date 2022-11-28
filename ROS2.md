@@ -7,6 +7,25 @@
   * https://www.youtube.com/watch?v=X9uYIumhU8E&list=PLieE0qnqO2kTNCznjLX_AaXe2hNJ-IpVQ
   * https://puzzling-cashew-c4c.notion.site/ROS-2-fdf98ed40c4e4bd386a8f1c5b76984a4
 
-
+### Tutorials
+* Official basic tutorials: https://docs.ros.org/en/humble/Tutorials.html
+* Robot Industrial Workshop: https://ros2-industrial-workshop.readthedocs.io/en/latest/
+  * https://ros2-industrial-workshop.readthedocs.io/en/latest/_source/navigation/ROS2-Turtlebot.html
+* Ros industrial: https://github.com/ros-industrial
+  * Workshop repository: https://github.com/ros-industrial/ros2_i_training
 ### Gazebo
 * Install: https://gazebosim.org/docs/garden/install_ubuntu
+
+### Tips
+```
+rosdep install -i --from-path src --rosdistro humble -y
+colcon build --syslink-install
+```
+
+```
+rqt_graph
+ros2 topic list
+ros2 topic info /cmd_vel
+ros2 interface show geometry_msgs/Twist
+
+```
