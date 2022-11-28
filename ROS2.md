@@ -21,6 +21,7 @@
 ```
 rosdep install -i --from-path src --rosdistro humble -y
 colcon build --syslink-install
+colcon build --symlink-install --packages-select
 ```
 
 ```
