@@ -18,7 +18,7 @@ docker system prune
 ```
 apt-get install sudo 
 groupadd -g <gid> <user_name>
-useradd -m -r -u <uid> -g <user_name> <user_name>
+useradd -m -r -u <uid> -g <user_name> <user_name> // -m for creating home directory /home/<user_name>
 passwd <user_name>
 usermod -aG sudo,adm <user_name>
 ```
