@@ -67,3 +67,6 @@ docker run  --gpus=all -it \
 ```
 * Capabilities Setup
   * https://github.com/NVIDIA/nvidia-container-runtime#nvidia_driver_capabilities
+
+## Use Docker Hub for sharing
+* https://docs.docker.com/docker-hub/repos/
