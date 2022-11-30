@@ -31,3 +31,7 @@ ros2 topic info /cmd_vel
 ros2 interface show geometry_msgs/Twist
 
 ```
+
+#
+* https://puzzling-cashew-c4c.notion.site/ROS-2-Node-Package-9093c602cb5c466b94071eb096375b54
+* https://ros.org/reps/rep-2005.html
