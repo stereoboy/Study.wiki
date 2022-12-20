@@ -26,7 +26,22 @@ usermod -aG sudo,adm <user_name>
 ```
 
 ```
-
+* `sudo` setting
+  * https://tuxthink.blogspot.com/2012/05/user-is-not-in-sudoers-file-this.html
+> User is not in the sudoers file. This incident will be reported
+> On using the sudo command if we see the error
+> User is not in the sudoers file.  This incident will be reported
+> This means that the user as whom we have logged in and are trying to run the command "sudo" does not have the permission to do so.
+> Only the users listed in /etc/sudoers have the permission to use the command "sudo".
+> To give the sudo permission to a user we need to add the user to the file /etc/sudoers file.
+> Open the file /etc/sudoers as root.
+```
+sudo vi /etc/sudoers 
+```
+* Add the line
+```
+username ALL = (ALL) ALL 
+```
 ## Use GUI
 
 ### X11 Rendering
