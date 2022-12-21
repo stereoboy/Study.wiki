@@ -18,6 +18,18 @@ diff --color  -u test0.txt test1.txt
  adfadfasd
 +
 ```
+# Network Utils
+## `nmcli`: network device setup
+* https://unix.stackexchange.com/questions/264452/how-to-update-the-gateway-with-nmcli
+## `brctl`: bridge setup
+* https://wiki.debian.org/BridgeNetworkConnections
+* https://wiki.archlinux.org/title/network_bridge
+* https://superuser.com/questions/709879/setting-up-a-wifi-hotspot-with-brctl-and-hostapd
+* https://serverfault.com/questions/152363/bridging-wlan0-to-eth0
+* https://siamdaarc.tistory.com/107#:~:text=%EB%A6%AC%EB%88%85%EC%8A%A4%EC%97%90%EC%84%9C%20%EB%B8%8C%EB%A6%AC%EC%A7%80%EB%A5%BC%20%EC%B6%94%EA%B0%80%ED%95%98%EB%8A%94%20%EB%AA%85%EB%A0%B9%EC%96%B4%EC%9D%B4%EB%8B%A4.
+
+## `iptables`
+* https://phoenixnap.com/kb/iptables-delete-rule
 
 # Package Utils
 ## Download Packages from Web
