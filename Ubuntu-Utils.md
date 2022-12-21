@@ -4,6 +4,21 @@
 * https://unix.stackexchange.com/questions/425251/using-ldconfig-and-ld-so-conf-versus-ld-library-path
 * Tools for dynamic library loading
 
+## `diff`
+```diff
+diff --color  -u test0.txt test1.txt 
+--- test0.txt	2022-12-21 13:13:54.344511510 +0900
++++ test1.txt	2022-12-21 13:13:47.704507874 +0900
+@@ -1,5 +1,5 @@
+ abcdefg
+ fadsafdf
+-adfafadsf
+-fdsfaadsf
++fadfadfadfadsfad
+ adfadfasd
++
+```
+
 # Package Utils
 ## Download Packages from Web
 ### Example of libeigen3-dev of bionic
