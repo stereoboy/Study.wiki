@@ -26,7 +26,7 @@
 - [[Python]]
 - [[Ubuntu Utils]]
 - [[Docker Tips]]
-  - [Docker Samples](https://github.com/stereoboy/docker_samples/wiki)
+  - [Docker Samples](https://github.com/stereoboy/devel/wiki/Docker-Samples)
 - [[Anoconda Tips]]
 - [[X Windows]]
 - [[Qt]]
