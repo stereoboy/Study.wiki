@@ -17,10 +17,10 @@ docker system prune
 * access as root: `docker exec -it <container> /bin/bash`
 ```
 apt-get install sudo 
-groupadd -g <gid> <user_name>
-useradd -m -r -u <uid> -g <user_name> <user_name> // -m for creating home directory /home/<user_name>
-passwd <user_name>
-usermod -aG sudo,adm <user_name>
+groupadd -g <gid> <user_name> // create group
+useradd -m -r -u <uid> -g <user_name> <user_name> // create user, -m for creating home directory /home/<user_name>
+passwd <user_name>                  
+usermod -aG sudo,adm <user_name>  // set user into groups
 ```
 
 * `sudo` setting
