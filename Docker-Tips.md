@@ -22,10 +22,7 @@ useradd -m -r -u <uid> -g <user_name> <user_name> // -m for creating home direct
 passwd <user_name>
 usermod -aG sudo,adm <user_name>
 ```
-* access as user_name: `docker exec -it --user $(id -u):$(id -g)`
-```
 
-```
 * `sudo` setting
   * https://tuxthink.blogspot.com/2012/05/user-is-not-in-sudoers-file-this.html
 > User is not in the sudoers file. This incident will be reported
@@ -42,6 +39,9 @@ sudo vi /etc/sudoers
 ```
 username ALL = (ALL) ALL 
 ```
+
+* access as user_name: `docker exec -it --user $(id -u):$(id -g)`
+
 ## Use GUI
 
 ### X11 Rendering
