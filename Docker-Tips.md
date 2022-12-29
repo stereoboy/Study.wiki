@@ -13,7 +13,7 @@ docker system prune
 
 
 ## Use non-root id
-* get `<user_name>`, `<uid>` from `id -u`, `<gid>` from `id -g`
+* get `<user_name>`, `<uid>` from `id -u`, `<gid>` from `id -g` in **HOST**
 * access as root: `docker exec -it <container> /bin/bash`
 ```
 apt-get install sudo 
