@@ -57,3 +57,8 @@ ros2 node info /rviz2 --no-daemon
 ros2 action info /navigate_to_pose -v
 ros2 interface show nav2_msgs/action/NavigateToPose
 ```
+
+## Troubleshooting
+* rqt button not show icon
+  * https://answers.ros.org/question/372890/rqt-button-not-show-icon/
+  * `ln -s /usr/share/icons/Tango ~/.icons/hicolor`
