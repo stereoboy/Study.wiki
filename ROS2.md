@@ -35,3 +35,25 @@ ros2 interface show geometry_msgs/Twist
 #
 * https://puzzling-cashew-c4c.notion.site/ROS-2-Node-Package-9093c602cb5c466b94071eb096375b54
 * https://ros.org/reps/rep-2005.html
+
+## `UR3` example
+* https://github.com/UniversalRobots/Universal_Robots_ROS2_Description
+* https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver
+
+## `turtlebot3_navigation2` example
+* https://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#gazebo-simulation
+* https://emanual.robotis.com/docs/en/platform/turtlebot3/nav_simulation/
+```
+$ cd ~/turtlebot3_ws/src/
+$ git clone -b foxy-devel https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git
+$ cd ~/turtlebot3_ws && colcon build --symlink-install
+```
+```
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_navigation2 navigation2.launch.py use_sim_time:=True map:=map/map.yaml
+```
+```
+ros2 node info /rviz2 --no-daemon
+ros2 action info /navigate_to_pose -v
+ros2 interface show nav2_msgs/action/NavigateToPose
+```
