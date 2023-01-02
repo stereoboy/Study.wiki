@@ -2,7 +2,9 @@
 ## References
 * Linux TV GStreamer Wiki
   * https://www.linuxtv.org/wiki/index.php/GStreamer
-* Gstreamer Pipeline Samples
+* Pipeline Examples from the Official Web Page
+  * https://thiblahute.github.io/GStreamer-doc/tools/gst-launch.html?gi-language=c#pipeline-examples
+* GStreamer Pipeline Samples
   * https://gist.github.com/liviaerxin/bb34725037fd04afa76ef9252c2ee875
 * GStreamer Debugging Options
   * https://developer.ridgerun.com/wiki/index.php/GStreamer_Debugging
