@@ -1,5 +1,4 @@
 #### Fundamentals
-- [[Git Tips]]
 - [[Electrical Engineering]]
 - [[Physics]]
 - [[Tracking using Filter]]
@@ -24,6 +23,7 @@
 - [[Cameras]]
 - [[USB]]
 #### Tips
+- [[Git Tips]]
 - [[Python]]
 - [[Ubuntu Utils]]
 - [[Docker Tips]]
