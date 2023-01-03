@@ -1,4 +1,14 @@
-
+## Tips
+```
+git log --follow -p // follow history of renamed files
+```
+## `tig` for cli gui
+```
+sudo apt-get install -y tig
+```
+```
+tig --follow -p
+```
 ## How To: Merge a Git submodule into its main repository
 * https://stackoverflow.com/questions/23327701/git-merge-submodule-into-parent-tree-cleanly-and-preserving-commit-history
 ```
