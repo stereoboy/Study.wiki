@@ -1,0 +1,21 @@
+
+## How To: Merge a Git submodule into its main repository
+* https://stackoverflow.com/questions/23327701/git-merge-submodule-into-parent-tree-cleanly-and-preserving-commit-history
+```
+1. git remote add -f Bproject /path/to/B
+2. git merge -s ours --no-commit --allow-unrelated-histories Bproject/master
+3. git read-tree --prefix=dir-B/ -u Bproject/master
+4. git commit -m "Merge B project as our subdirectory"
+
+5. git pull -s subtree Bproject master
+
+
+1. name the other project "Bproject", and fetch.
+2. prepare for the later step to record the result as a merge.
+3. read "master" branch of Bproject to the subdirectory "dir-B".
+4. record the merge result.
+
+5. pull in subsequent update from Bproject using "subtree" merge
+```
+* https://medium.com/walkme-engineering/how-to-merge-a-git-submodule-into-its-main-repository-d83a215a319c
+* https://docs.github.com/en/get-started/using-git/about-git-subtree-merges
