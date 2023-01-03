@@ -1,5 +1,5 @@
 #### Fundamentals
-- [[Git]]
+- [[Git Tips]]
 - [[Electrical Engineering]]
 - [[Physics]]
 - [[Tracking using Filter]]
