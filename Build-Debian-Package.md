@@ -1,6 +1,6 @@
 # References
 * https://www.debian.org/doc/manuals/debmake-doc/ch04.en.html
-
+* edit `Makefile`, orgarnize indent with `tab`
 * edit `debian/source/include-binaries`
 ```
 debian/debhello/usr/bin/hello
