@@ -23,6 +23,7 @@
 - [[Cameras]]
 - [[USB]]
 #### Tips
+- [[Build Debian Package]]
 - [[Git Tips]]
 - [[Python]]
 - [[Ubuntu Utils]]
