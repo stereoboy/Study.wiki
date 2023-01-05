@@ -18,7 +18,7 @@ tar czvf debhello-0.0.tar.gz ./debhello-0.0
 
 ## with `dpkg-buildpackage -us -uc`
 ```
-dpkg-build package -b -us -uc // -b binary only
+dpkg-buildpackage -b -us -uc // -b binary only
 ```
 ### 
 * https://www.debian.org/doc/manuals/maint-guide/build.en.html#quickrebuild
