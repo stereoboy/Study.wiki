@@ -1,8 +1,10 @@
 # References
-* https://www.debian.org/doc/manuals/debmake-doc/ch04.en.html
-* edit `Makefile`, orgarnize indent with `tab`
-* edit `debian/source/include-binaries`
-
+* Guide for Debian Maintainers
+  * https://www.debian.org/doc/manuals/debmake-doc/ch04.en.html
+  * edit `Makefile`, orgarnize indent with `tab`
+  * edit `debian/source/include-binaries`
+* Debian New Maintainers' Guide (Old version)
+  * https://www.debian.org/doc/manuals/maint-guide/build.en.html
 ## with `debmake`
 ```
 debian/debhello/usr/bin/hello
