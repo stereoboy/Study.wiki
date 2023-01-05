@@ -5,6 +5,8 @@
   * edit `debian/source/include-binaries`
 * Debian New Maintainers' Guide (Old version)
   * https://www.debian.org/doc/manuals/maint-guide/build.en.html
+* `{pre,post}{inst,rm}`
+  * https://ivanitlearning.wordpress.com/2019/10/27/writing-your-own-deb-package/
 ## with `debmake`
 ```
 debian/debhello/usr/bin/hello
