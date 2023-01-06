@@ -1,3 +1,37 @@
 # References
 * Offical User Guide
   * https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html
+
+
+# S3
+## Simple Guide
+### Configure
+```
+$ aws configure
+AWS Access Key ID [None]: ****************M6FY
+AWS Secret Access Key [None]: ************************************zLEK
+Default region name [None]: ap-northeast-2
+Default output format [None]: json
+$ aws configure list
+      Name                    Value             Type    Location
+      ----                    -----             ----    --------
+   profile                <not set>             None    None
+access_key     ****************M6FY shared-credentials-file    
+secret_key     ****************zLEK shared-credentials-file    
+    region           ap-northeast-2      config-file    ~/.aws/config
+$ aws s3 ls
+2019-10-18 16:25:47 crazinglab-ball-detection
+2019-11-15 20:17:51 crazinglab-ball-image-data
+2019-11-15 09:54:34 crazinglab-internship-summer-2018
+2019-11-15 10:02:20 crazinglab-internship-summer-2019
+2019-10-18 15:15:51 crazinglab-test
+2019-11-15 10:04:23 crazinglab-video-data
+2023-01-06 11:45:29 wom-published
+2020-09-07 23:14:55 wom-videos
+$ aws s3 mv ~/Downloads/prnt_58840.pdf s3://wom-ai-published/debs/
+move: ../../Downloads/prnt_58840.pdf to s3://wom-ai-published/debs/prnt_58840.pdf
+$ aws s3 ls s3://wom-ai-published/debs
+                           PRE debs/
+
+
+```
