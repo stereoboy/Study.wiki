@@ -6,7 +6,7 @@
 # S3
 ## Simple Guide
 ### Configure
-```
+```bash
 $ aws configure
 AWS Access Key ID [None]: ****************M6FY
 AWS Secret Access Key [None]: ************************************zLEK
@@ -21,8 +21,9 @@ access_key     ****************M6FY shared-credentials-file
 secret_key     ****************zLEK shared-credentials-file    
     region           ap-northeast-2      config-file    ~/.aws/config
 ```
-```
-$ aws configure import --csv file:///home/wom/Downloads/credentials.csv //User Name in csv is set as a profile
+```bash
+//"User Name" in csv is set as a profile
+$ aws configure import --csv file:///home/wom/Downloads/credentials.csv
 Successfully imported 1 profile(s)
 
 $ aws configure list-profiles
@@ -39,7 +40,7 @@ $ aws s3 ls --profile jy@wom.ai
 2023-01-06 14:16:34 wom-ai-published
 2020-09-07 23:14:54 wom-videos
 ```
-```
+```bash
 $ aws s3 ls
 2019-10-18 16:25:47 crazinglab-ball-detection
 2019-11-15 20:17:51 crazinglab-ball-image-data
