@@ -22,6 +22,24 @@ secret_key     ****************zLEK shared-credentials-file
     region           ap-northeast-2      config-file    ~/.aws/config
 ```
 ```
+$ aws configure import --csv file:///home/wom/Downloads/credentials.csv //User Name in csv is set as a profile
+Successfully imported 1 profile(s)
+
+$ aws configure list-profiles
+default
+jy@wom.ai
+
+$ aws s3 ls --profile jy@wom.ai
+2019-10-18 15:38:48 crazinglab-ball-detection
+2019-11-13 19:05:58 crazinglab-ball-image-data
+2019-11-15 09:54:33 crazinglab-internship-summer-2018
+2019-11-15 09:52:07 crazinglab-internship-summer-2019
+2019-10-18 15:15:49 crazinglab-test
+2019-11-08 17:09:15 crazinglab-video-data
+2023-01-06 14:16:34 wom-ai-published
+2020-09-07 23:14:54 wom-videos
+```
+```
 $ aws s3 ls
 2019-10-18 16:25:47 crazinglab-ball-detection
 2019-11-15 20:17:51 crazinglab-ball-image-data
