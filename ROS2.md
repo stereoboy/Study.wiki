@@ -53,9 +53,9 @@ git checkout foxy
 cd ../..
 rosdep update
 rosdep install --ignore-src --from-paths src -y
+apt-get install ros-foxy-joint-state-publisher-gui //missing ros package
 colcon build --symlink-install
 source install/setup.bash
-apt-get install ros-foxy-joint-state-publisher-gui //missing ros package
 ```
 
 ## `turtlebot3_navigation2` example for `foxy`
