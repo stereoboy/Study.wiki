@@ -19,7 +19,7 @@
 
 ### Tips
 ```
-rosdep install -i --from-path src --rosdistro humble -y
+rosdep install -i --from-path src --rosdistro foxy -y
 colcon build --syslink-install
 colcon build --symlink-install --packages-select
 ```
