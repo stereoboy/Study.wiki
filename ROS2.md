@@ -47,6 +47,16 @@ ros2 launch ur_description view_ur.launch.py ur_type:=ur5e
 ```
 ## `UR3` example for `foxy`
 * https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver
+```
+cd Universal_Robots_ROS2_Driver
+git checkout foxy
+cd ../..
+rosdep update
+rosdep install --ignore-src --from-paths src -y
+colcon build --symlink-install
+source install/setup.bash
+apt-get install ros-foxy-joint-state-publisher-gui //missing ros package
+```
 
 ## `turtlebot3_navigation2` example for `foxy`
 * https://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#gazebo-simulation
