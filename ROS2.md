@@ -39,6 +39,12 @@ ros2 interface show geometry_msgs/Twist
 ## `UR3` example for `humble`
 * https://github.com/UniversalRobots/Universal_Robots_ROS2_Description
 * https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver
+```
+rosdep update
+rosdep install --ignore-src --from-paths src -y
+colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+source install/setup.bash
+```
 
 ## `turtlebot3_navigation2` example for `foxy`
 * https://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#gazebo-simulation
