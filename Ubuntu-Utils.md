@@ -49,6 +49,23 @@ sudo add-apt-repository ppa:graphics-drivers
 sudo apt-get update
 sudo apt-get install nvidia-driver-xxx
 ```
+
+```
+$ ubuntu-drivers list
+nvidia-driver-525, (kernel modules provided by linux-modules-nvidia-525-generic)
+nvidia-driver-418-server, (kernel modules provided by linux-modules-nvidia-418-server-generic)
+nvidia-driver-515-server, (kernel modules provided by linux-modules-nvidia-515-server-generic)
+nvidia-driver-470, (kernel modules provided by linux-modules-nvidia-470-generic)
+nvidia-driver-510, (kernel modules provided by linux-modules-nvidia-510-generic)
+nvidia-driver-450-server, (kernel modules provided by linux-modules-nvidia-450-server-generic)
+nvidia-driver-470-server, (kernel modules provided by linux-modules-nvidia-470-server-generic)
+nvidia-driver-515, (kernel modules provided by linux-modules-nvidia-515-generic)
+nvidia-driver-525-server, (kernel modules provided by nvidia-dkms-525-server)
+nvidia-driver-390, (kernel modules provided by linux-modules-nvidia-390-generic)
+
+```
+
+
 ### Intel integrated HD graphics for Display, NVIDIA-GPU for CUDA
 ```
 ## check display card and driver status
