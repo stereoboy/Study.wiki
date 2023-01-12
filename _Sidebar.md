@@ -34,9 +34,9 @@
 - [[Qt]]
 - [[CMake]]
 - [[Cuda]]
- - [[Audio Recording on PC]]
+- [[Audio Recording on PC]]
 - [[AWS Cli]]
-  [[Tmux]]
+- [[Tmux]]
 #### Web & Network
 - [Web](https://github.com/stereoboy/webserver_samples/wiki)
 - [Socket, Network Performance](https://github.com/stereoboy/network_samples) 
