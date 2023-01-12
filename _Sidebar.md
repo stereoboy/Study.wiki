@@ -27,7 +27,7 @@
 - [[Git Tips]]
 - [[Python]]
 - [[Ubuntu Utils]]
-  - [[nmcli]]
+  - [[Network Setup]]
 - [[Docker Tips]]
   - [Docker Samples](https://github.com/stereoboy/devel/wiki/Docker-Samples)
 - [[Anoconda Tips]]
