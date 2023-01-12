@@ -1,0 +1,146 @@
+
+## References
+* https://developer-old.gnome.org/NetworkManager/stable/nmcli.html
+* https://itsfoss.com/connect-wifi-terminal-ubuntu/
+* https://www.lesstif.com/system-admin/linux-network-manager-nmcli-77955300.html
+* https://linux.die.net/man/1/nmcli
+* https://fedingo.com/how-to-connect-to-wifi-using-nmcli/
+
+## Manual
+```
+wom@nesfr4:~$ nmcli device wifi 
+IN-USE  BSSID              SSID                         MODE   CHAN  RATE        SIGNAL  BARS  SECURITY  
+        98:DA:C4:C8:B8:9B  wom_ai                       Infra  5     540 Mbit/s  100     ▂▄▆█  WPA2 WPA3 
+        6A:DA:C4:C8:B8:9D  --                           Infra  5     540 Mbit/s  100     ▂▄▆█  WPA2      
+        70:5D:CC:D4:38:9B  NESFRVR_5G                   Infra  36    540 Mbit/s  100     ▂▄▆█  WPA2      
+        62:DA:C4:C8:B8:9C  --                           Infra  36    540 Mbit/s  100     ▂▄▆█  WPA2      
+        98:DA:C4:C8:B8:9A  wom_ai                       Infra  36    540 Mbit/s  100     ▂▄▆█  WPA2 WPA3 
+        86:25:19:B8:17:84  DIRECT-84 C56x Series        Infra  5     65 Mbit/s   85      ▂▄▆█  WPA2      
+        88:36:6C:D6:63:98  --                           Infra  2     540 Mbit/s  84      ▂▄▆█  WPA2      
+        88:36:6C:D6:63:9B  Magdata_5G                   Infra  153   540 Mbit/s  79      ▂▄▆_  WPA2      
+        90:9F:33:D2:83:16  --                           Infra  5     270 Mbit/s  74      ▂▄▆_  WPA2      
+        B4:A9:4F:0F:77:24  KT_GiGA_2G_Wave2_7720        Infra  6     130 Mbit/s  57      ▂▄▆_  WPA1 WPA2 
+        1C:39:29:10:04:92  AD_402_AIR_910604_WW-0492    Infra  11    65 Mbit/s   49      ▂▄__  WPA2      
+        C0:06:C3:05:20:F6  TP-Link_20F6                 Infra  4     270 Mbit/s  47      ▂▄__  WPA2      
+        64:E5:99:CF:B9:24  MotionG2                     Infra  4     270 Mbit/s  47      ▂▄__  WPA1 WPA2 
+        88:36:6C:7E:27:52  DESIGNUNO02                  Infra  7     270 Mbit/s  37      ▂▄__  WPA2      
+        64:E5:99:CF:B9:20  MotionG5                     Infra  157   270 Mbit/s  37      ▂▄__  WPA1 WPA2 
+        90:9F:33:65:AA:BE  maven-AP2-5G                 Infra  161   405 Mbit/s  37      ▂▄__  WPA2      
+        B4:A9:4F:05:DF:C9  penta_5G_                    Infra  44    540 Mbit/s  35      ▂▄__  WPA1 WPA2 
+        B4:A9:4F:0F:77:23  KT_GiGA_5G_Wave2_7720        Infra  161   270 Mbit/s  35      ▂▄__  WPA1 WPA2 
+        88:36:6C:8C:8E:24  iptime                       Infra  9     270 Mbit/s  34      ▂▄__  WPA2      
+        C6:A9:4F:0F:77:23  --                           Infra  161   270 Mbit/s  34      ▂▄__  WPA1 WPA2 
+        1C:39:29:0F:FE:F9  AT_402_AIR_910604_WW_fef9    Infra  11    65 Mbit/s   30      ▂___  WPA2      
+        C4:65:16:7C:12:E2  DIRECT-E1-HP OfficeJet 6960  Infra  6     65 Mbit/s   29      ▂___  WPA2      
+        B4:A9:4F:05:67:BA  KT_GiGA_5G_Wave2_67B7        Infra  153   540 Mbit/s  25      ▂___  WPA1 WPA2 
+        70:5D:CC:93:3B:94  MAVEN EDUCATION_5G           Infra  36    540 Mbit/s  22      ▂___  WPA2      
+        34:8A:12:62:E2:F2  SMIC_PANGYO                  Infra  100   270 Mbit/s  19      ▂___  WPA2 WPA3 
+        34:8A:12:62:E2:F1  --                           Infra  100   270 Mbit/s  17      ▂___  WPA2      
+        34:8A:12:62:E2:F3  SMIC_GUEST                   Infra  100   270 Mbit/s  17      ▂___  WPA2 WPA3 
+
+IN-USE  BSSID              SSID                         MODE   CHAN  RATE        SIGNAL  BARS  SECURITY  
+        70:5D:CC:D4:38:9B  NESFRVR_5G                   Infra  36    540 Mbit/s  80      ▂▄▆_  WPA2      
+        98:DA:C4:C8:B8:9B  wom_ai                       Infra  5     540 Mbit/s  79      ▂▄▆_  WPA2 WPA3 
+        98:DA:C4:C8:B8:9A  wom_ai                       Infra  36    540 Mbit/s  79      ▂▄▆_  WPA2 WPA3 
+        86:25:19:B8:17:84  DIRECT-84 C56x Series        Infra  5     65 Mbit/s   55      ▂▄__  WPA2      
+        88:36:6C:D6:63:9B  Magdata_5G                   Infra  153   540 Mbit/s  54      ▂▄__  WPA2      
+        88:36:6C:D6:63:98  --                           Infra  2     540 Mbit/s  52      ▂▄__  WPA2      
+        88:3C:1C:B2:B1:D1  Magdata_Guest                Infra  1     260 Mbit/s  30      ▂___  WPA1 WPA2 
+        20:4E:F6:0A:16:6B  fc-nx-ap                     Infra  1     54 Mbit/s   27      ▂___  WPA1 WPA2 
+        1C:39:29:10:04:92  AD_402_AIR_910604_WW-0492    Infra  11    65 Mbit/s   24      ▂___  WPA2      
+        C4:65:16:7C:12:E2  DIRECT-E1-HP OfficeJet 6960  Infra  6     65 Mbit/s   22      ▂___  WPA2      
+        1C:39:29:0F:FE:F9  AT_402_AIR_910604_WW_fef9    Infra  11    65 Mbit/s   19      ▂___  WPA2     
+
+```
+```
+wom@nesfr4:~$ nmcli connection show NESFRVR_5G 
+connection.id:                          NESFRVR_5G
+connection.uuid:                        bf4a05d5-5608-47c3-870a-d1a1bed24635
+connection.stable-id:                   --
+connection.type:                        802-11-wireless
+connection.interface-name:              wlan0
+connection.autoconnect:                 yes
+connection.autoconnect-priority:        0
+connection.autoconnect-retries:         -1 (default)
+connection.multi-connect:               0 (default)
+connection.auth-retries:                -1
+connection.timestamp:                   1673258078
+...
+```
+* https://askubuntu.com/questions/775057/how-can-i-set-mac-address-using-the-command-line-in-ubuntu-16-04
+```
+wom@nesfr4:~$ nmcli device wifi connect NESFRVR_5G password C0m0t0m0 
+Device 'wlan0' successfully activated with 'bf4a05d5-5608-47c3-870a-d1a1bed24635'.
+
+wom@nesfr4:~$ nmcli connection edit NESFRVR_5G 
+
+===| nmcli interactive connection editor |===
+
+Editing existing '802-11-wireless' connection: 'NESFRVR_5G'
+
+Type 'help' or '?' for available commands.
+Type 'print' to show all the connection properties.
+Type 'describe [<setting>.<prop>]' for detailed property description.
+
+You may edit the following settings: connection, 802-11-wireless (wifi), 802-11-wireless-security (wifi-sec), 802-1x, ethtool, match, ipv4, ipv6, tc, proxy
+nmcli> set 802-11-wireless.mac-address 58:86:94:f2:30:ea
+nmcli> set connection.interface-name 
+Enter 'interface-name' value:         // <- None for wildcard
+nmcli> save persistent 
+Connection 'NESFRVR_5G' (bf4a05d5-5608-47c3-870a-d1a1bed24635) successfully updated.
+nmcli> quit
+```
+
+```
+wom@nesfr4:~$ nmcli connection show NESFRVR_5G 
+connection.id:                          NESFRVR_5G
+connection.uuid:                        bf4a05d5-5608-47c3-870a-d1a1bed24635
+connection.stable-id:                   --
+connection.type:                        802-11-wireless
+connection.interface-name:              --             //<- None
+connection.autoconnect:                 yes
+connection.autoconnect-priority:        0
+connection.autoconnect-retries:         -1 (default)
+connection.multi-connect:               0 (default)
+connection.auth-retries:                -1
+connection.timestamp:                   1673258235
+connection.read-only:                   no
+connection.permissions:                 --
+connection.zone:                        --
+connection.master:                      --
+connection.slave-type:                  --
+connection.autoconnect-slaves:          -1 (default)
+connection.secondaries:                 --
+connection.gateway-ping-timeout:        0
+connection.metered:                     unknown
+connection.lldp:                        default
+connection.mdns:                        -1 (default)
+connection.llmnr:                       -1 (default)
+connection.wait-device-timeout:         -1
+802-11-wireless.ssid:                   NESFRVR_5G
+802-11-wireless.mode:                   infrastructure
+802-11-wireless.band:                   --
+802-11-wireless.channel:                0
+802-11-wireless.bssid:                  --
+802-11-wireless.rate:                   0
+802-11-wireless.tx-power:               0
+802-11-wireless.mac-address:            58:86:94:F2:30:EA //<-Set USB Wifi Module
+...
+```
+```
+wom@nesfrvr-dev-3:~$ nmcli device status 
+DEVICE         TYPE      STATE         CONNECTION 
+wlan0          wifi      connected     NESFR4_5G  
+l4tbr0         bridge    connected     l4tbr0     
+docker0        bridge    connected     docker0    
+p2p-dev-wlan0  wifi-p2p  disconnected  --         
+eth0           ethernet  unavailable   --         
+dummy0         dummy     unmanaged     --         
+rndis0         ethernet  unmanaged     --         
+usb0           ethernet  unmanaged     --         
+lo             loopback  unmanaged     --
+```
+```
+wom@nesfr4:~$ nmcli connection delete NESFRVR_5G 
+Connection 'NESFRVR_5G' (777d912a-30c8-4738-8c69-70e33005643f) successfully deleted.
+```
