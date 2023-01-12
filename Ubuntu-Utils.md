@@ -152,6 +152,7 @@ sudo systemctl set-default graphical.target
 sudo reboot
 ```
 ## `jounalctl -b -1` for Shutdown Process
+* https://forums.linuxmint.com/viewtopic.php?t=232668
 ```
  Change the line in /etc/systemd/journald.conf from the compiled-in default...
 #Storage=auto
