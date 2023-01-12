@@ -158,6 +158,33 @@ sudo reboot
 #Storage=auto
 ```
 ## Power Key Setup
+### Shut down immediately by Power Key
+
+#### Graphical Mode
+* On `gdm` 60secs delay set as default
+* To off the delay setting, follow the line below
+  * https://www.reddit.com/r/pop_os/comments/nwphr2/disable_60_seconds_delay_for_shutdown_restart/
+  * https://ubuntuforums.org/archive/index.php/t-1903620.html
+```sh
+$ gsettings list-recursively | grep logout-prompt
+org.gnome.SessionManager logout-prompt true
+$ gsettings set org.gnome.SessionManager logout-prompt false
+$ gsettings get  org.gnome.SessionManager logout-prompt
+true
+```
+* https://manpages.ubuntu.com/manpages/bionic/man1/dconf.1.html
+```
+$ dconf write /org/gnome/gnome-session/logout-prompt false
+$ dconf read /org/gnome/gnome-session/logout-prompt 
+true
+```
+* use `dconf-editor` for editing SessionManager
+  * https://askubuntu.com/questions/15262/graphical-editor-for-gsettings-dconf
+#### Text Mode
+* Nothing to do
+
+#### Ignore Power Key
+
 * https://ramenshin.tistory.com/444
 ```
 sudo vim /etc/systemd/logind.conf
@@ -167,6 +194,8 @@ HandlePowerKey=ignore
 
 sudo systemctl restart systemd-logind
 ```
+
+
 # Dell Aurora Kernel Panics
 * https://www.dell.com/community/Linux-General/Kernel-Panic-comfirmed/td-p/4687595
 
