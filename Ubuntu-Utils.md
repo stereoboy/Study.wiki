@@ -138,6 +138,34 @@ Press [ENTER] to continue or Ctrl-c to cancel removing it.
 ```
 
 
+## Window Mode
+* How to switch boot target to text or GUI in systemd Linux
+  * https://www.cyberciti.biz/faq/switch-boot-target-to-text-gui-in-systemd-linux/
+```
+systemctl get-default
+sudo systemctl set-default multi-user.target
+sudo systemctl reboot
+```
+```
+systemctl get-default
+sudo systemctl set-default graphical.target
+sudo reboot
+```
+## `jounalctl -b -1` for Shutdown Process
+```
+ Change the line in /etc/systemd/journald.conf from the compiled-in default...
+#Storage=auto
+```
+## Power Key Setup
+* https://ramenshin.tistory.com/444
+```
+sudo vim /etc/systemd/logind.conf
+...
+HandlePowerKey=ignore
+...
+
+sudo systemctl restart systemd-logind
+```
 # Dell Aurora Kernel Panics
 * https://www.dell.com/community/Linux-General/Kernel-Panic-comfirmed/td-p/4687595
 
