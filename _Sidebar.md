@@ -36,7 +36,8 @@
 - [[CMake]]
 - [[Cuda]]
 - [[Audio Recording on PC]]
-- [[AWS Cli]]
+- [[AWS]]
+  - [[AWS Cli]]
 - [[Tmux]]
 #### Web & Network
 - [Web](https://github.com/stereoboy/webserver_samples/wiki)
