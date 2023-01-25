@@ -4,6 +4,11 @@
 * https://unix.stackexchange.com/questions/425251/using-ldconfig-and-ld-so-conf-versus-ld-library-path
 * Tools for dynamic library loading
 
+## `cpp` to print defined macros recursively
+* https://stackoverflow.com/questions/503878/how-to-know-what-the-errno-means
+```
+cpp -dM /usr/include/errno.h | grep 'define E' | sort -n -k 3
+```
 ## `diff`
 ```diff
 diff --color  -u test0.txt test1.txt 
