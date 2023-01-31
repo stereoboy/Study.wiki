@@ -51,7 +51,7 @@ source install/setup.bash
 ros2 launch ur_description view_ur.launch.py ur_type:=ur5e
 ```
 ## `UR3` example for `foxy`
-* https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver
+* https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/tree/foxy
 ```
 cd Universal_Robots_ROS2_Driver
 git checkout foxy
