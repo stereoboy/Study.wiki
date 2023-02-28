@@ -58,8 +58,7 @@ ros2 launch ur_description view_ur.launch.py ur_type:=ur5e
 cd Universal_Robots_ROS2_Driver
 git checkout foxy
 cd ../..
-rosdep update
-rosdep install --ignore-src --from-paths src -y
+rosdep update && rosdep install --ignore-src --from-paths src -y
 apt-get install ros-foxy-joint-state-publisher-gui //missing ros package
 colcon build --symlink-install
 source install/setup.bash
