@@ -62,6 +62,8 @@ rosdep update && rosdep install --ignore-src --from-paths src -y
 apt-get install ros-foxy-joint-state-publisher-gui //missing ros package
 colcon build --symlink-install
 source install/setup.bash
+
+ros2 launch ur_description view_ur.launch.py ur_type:=ur5e
 ```
 
 ## `turtlebot3_navigation2` example for `foxy`
