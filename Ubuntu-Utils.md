@@ -1,5 +1,45 @@
 
 # Basic Utils
+## Thread Analysis using `ps`
+```
+# ps -aux                                                                                                                          
+                                                                                                                                                    
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND                                                                          
+root           1  0.0  0.0   3884  3060 pts/2    Ss   02:24   0:00 bash                                                                             
+root          50  0.0  0.0   9612  3228 pts/2    S+   02:25   0:00 tmux                                                                             
+root          52  0.7  0.1  38908 32288 ?        Rs   02:25   1:41 tmux                                                                             
+root          53  0.0  0.0   3884  3096 pts/3    Ss   02:25   0:00 -bash                                                                            
+root          63  0.0  0.0   3884  3088 pts/4    Ss+  02:25   0:00 -bash                                                                            
+pulse        323  2.8  0.0 460016 27688 ?        S<l  02:29   5:58 pulseaudio -D --verbose --exit-idle-time=-1 --system --disallow-exit             
+root         340  0.0  0.0   3884  3084 pts/5    Ss   02:29   0:00 -bash                                                                            
+root        2341 85.2  0.1 1284732 41936 pts/5   Sl+  05:58   0:06 ./nesfr_vr_ros2                                                                  
+root        2380  0.0  0.0   5480  2392 pts/3    R+   05:59   0:00 ps -aux
+# ps -T -p 2341
+    PID    SPID TTY          TIME CMD
+   2341    2341 pts/5    00:00:00 nesfr_vr_main
+   2341    2358 pts/5    00:00:02 rs2-gimbal-ctrl
+   2341    2359 pts/5    00:00:00 robot-ctrl
+   2341    2360 pts/5    00:00:00 robot-ctrl
+   2341    2361 pts/5    00:00:00 robot-ctrl
+   2341    2362 pts/5    00:00:00 robot-ctrl
+   2341    2363 pts/5    00:00:00 robot-ctrl
+   2341    2364 pts/5    00:00:00 robot-ctrl
+   2341    2365 pts/5    00:00:00 robot-ctrl
+   2341    2366 pts/5    00:00:00 robot-ctrl
+   2341    2367 pts/5    00:00:00 robot-ctrl
+   2341    2368 pts/5    00:00:00 robot-ctrl
+   2341    2369 pts/5    00:00:00 robot-ctrl
+   2341    2370 pts/5    00:00:02 v4l2src-right:s
+   2341    2371 pts/5    00:00:02 v4l2src-left:sr
+   2341    2372 pts/5    00:00:02 v4l2src-main:sr
+   2341    2373 pts/5    00:00:00 threaded-ml
+   2341    2374 pts/5    00:00:00 pulsesrc-audio-
+   2341    2375 pts/5    00:00:00 threaded-ml
+   2341    2376 pts/5    00:00:00 queue0:src
+   2341    2377 pts/5    00:00:00 udpsrc-audio-ou
+   2341    2378 pts/5    00:00:00 pulsesrc-audio-
+   2341    2379 pts/5    00:00:00 pool-nesfr_vr_r
+```
 ## `ldconfig` & `/etc/ld.so.conf`
 * https://unix.stackexchange.com/questions/425251/using-ldconfig-and-ld-so-conf-versus-ld-library-path
 * Tools for dynamic library loading
