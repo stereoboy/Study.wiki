@@ -1,6 +1,7 @@
 
 # Basic Utils
 ## Thread Analysis using `ps`
+* https://unixhealthcheck.com/blog?id=465
 ```
 # ps -aux                                                                                                                          
                                                                                                                                                     
