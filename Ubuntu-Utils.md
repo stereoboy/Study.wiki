@@ -12,7 +12,7 @@ root          53  0.0  0.0   3884  3096 pts/3    Ss   02:25   0:00 -bash
 root          63  0.0  0.0   3884  3088 pts/4    Ss+  02:25   0:00 -bash                                                                            
 pulse        323  2.8  0.0 460016 27688 ?        S<l  02:29   5:58 pulseaudio -D --verbose --exit-idle-time=-1 --system --disallow-exit             
 root         340  0.0  0.0   3884  3084 pts/5    Ss   02:29   0:00 -bash                                                                            
-root        2341 85.2  0.1 1284732 41936 pts/5   Sl+  05:58   0:06 ./nesfr_vr_ros2                                                                  
+root        2341 85.2  0.1 1284732 41936 pts/5   Sl+  05:58   0:06 ./nesfr_vr_ros2       # <- target_process_to_analyze
 root        2380  0.0  0.0   5480  2392 pts/3    R+   05:59   0:00 ps -aux
 # ps -T -p 2341
     PID    SPID TTY          TIME CMD
