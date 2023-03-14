@@ -11,6 +11,11 @@ docker system prune -f
 docker system prune
 ```
 
+## Open Another shell
+```
+ docker exec -it <container> bash
+```
+
 
 ## Use non-root id
 * get `<user_name>`, `<uid>` from `id -u`, `<gid>` from `id -g` in **HOST**
