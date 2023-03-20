@@ -41,7 +41,8 @@
 - [[Tmux]]
 #### Web & Network
 - [Web](https://github.com/stereoboy/webserver_samples/wiki)
-- [Socket, Network Performance](https://github.com/stereoboy/network_samples) 
+- [Socket, Network Performance](https://github.com/stereoboy/network_samples/wiki) 
+- [Android Socket Cpp](https://github.com/stereoboy/network-android/wiki)
 #### Video Streaming
 - [[gstreamer and ffmpeg]]
   - [[Cameras]]
