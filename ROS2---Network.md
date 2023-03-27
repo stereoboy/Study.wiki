@@ -6,6 +6,8 @@
 
 * !!! https://answers.ros.org/question/405753/limit-ros-traffic-to-specific-network-interface/
 
+* https://dds-demonstrators.readthedocs.io/en/latest/Teams/1.Hurricane/setupCycloneDDS.html
+
 ```
 export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterface>wlan1</></></></>'
 
