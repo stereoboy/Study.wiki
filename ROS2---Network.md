@@ -3,6 +3,9 @@
 * https://answers.ros.org/question/375360/multiple-network-interfaces-with-rmw_cyclonedds_cpp/
 * https://github.com/eclipse-cyclonedds/cyclonedds
 
+
+* !!! https://answers.ros.org/question/405753/limit-ros-traffic-to-specific-network-interface/
+
 ```
 export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterface>wlan1</></></></>'
 
