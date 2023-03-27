@@ -83,6 +83,8 @@ ros2 node info /rviz2 --no-daemon
 ros2 action info /navigate_to_pose -v
 ros2 interface show nav2_msgs/action/NavigateToPose
 ```
+## `ros2 doctor --report`
+* https://answers.ros.org/question/389469/only-loopback-works-for-cyclone-dds-no-multicast/
 
 ## Troubleshooting
 * rqt button not show icon
