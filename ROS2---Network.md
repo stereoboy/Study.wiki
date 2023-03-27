@@ -72,6 +72,7 @@ listener  176427             wom    7u  IPv4 642863      0t0  UDP *:7401
 ```
 export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterface>wlan1</></></></>'
 
-
-
+```
+```
+export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterfaceAddress>wlan1</></></></>' // deprecated???
 ```
