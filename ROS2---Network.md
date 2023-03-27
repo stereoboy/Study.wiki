@@ -17,6 +17,9 @@ export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterface>wlan1</></
 export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterfaceAddress>wlan1</></></></>' // deprecated???
 ```
 
+### Fast DDS Discovery
+* https://docs.ros.org/en/galactic/Tutorials/Advanced/Discovery-Server/Discovery-Server.html
+
 ### `ros2 doctor --report`
 * https://answers.ros.org/question/389469/only-loopback-works-for-cyclone-dds-no-multicast/
 
