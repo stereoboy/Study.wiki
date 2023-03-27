@@ -7,6 +7,7 @@
 * !!! https://answers.ros.org/question/405753/limit-ros-traffic-to-specific-network-interface/
 
 * https://dds-demonstrators.readthedocs.io/en/latest/Teams/1.Hurricane/setupCycloneDDS.html
+* https://answers.ros.org/question/327228/ros2-what-does-the-discovery-multicast-port-do/
 
 ```
 export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterface>wlan1</></></></>'
