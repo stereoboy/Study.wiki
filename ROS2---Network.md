@@ -1,3 +1,15 @@
+### `export CYCLONEDDS_URI=` for CycloneDDS
+* https://iroboteducation.github.io/create3_docs/setup/xml-config/
+* https://answers.ros.org/question/375360/multiple-network-interfaces-with-rmw_cyclonedds_cpp/
+* https://github.com/eclipse-cyclonedds/cyclonedds
+
+```
+export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterface>wlan1</></></></>'
+
+```
+```
+export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterfaceAddress>wlan1</></></></>' // deprecated???
+```
 
 ### `ROS_LOCALHOST_ONLY=`
 * https://github.com/micro-ROS/micro-ROS-Agent/issues/49
@@ -64,15 +76,4 @@ listener  176427             wom    5u  IPv4 642861      0t0  UDP 172.17.0.1:443
 listener  176427             wom    6u  IPv4 642862      0t0  UDP *:7400 
 listener  176427             wom    7u  IPv4 642863      0t0  UDP *:7401 
 
-```
-### `export CYCLONEDDS_URI=` for CycloneDDS
-* https://iroboteducation.github.io/create3_docs/setup/xml-config/
-* https://answers.ros.org/question/375360/multiple-network-interfaces-with-rmw_cyclonedds_cpp/
-
-```
-export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterface>wlan1</></></></>'
-
-```
-```
-export CYCLONEDDS_URI='<CycloneDDS><Domain><General><NetworkInterfaceAddress>wlan1</></></></>' // deprecated???
 ```
