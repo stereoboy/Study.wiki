@@ -55,7 +55,9 @@ ss -uap
 ```
 ### `sudo lsof -i -P -n`
 *https://www.cyberciti.biz/faq/unix-linux-check-if-port-is-in-use-command/
-
+```
+sudo apt-get install lsof
+```
 ```
 $ sudo lsof -i -P -n 
 [sudo] password for wom: 
