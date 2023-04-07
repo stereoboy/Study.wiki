@@ -75,6 +75,8 @@ $ git clone -b foxy-devel https://github.com/ROBOTIS-GIT/turtlebot3_simulations.
 $ cd ~/turtlebot3_ws && colcon build --symlink-install
 ```
 ```
+export TURTLEBOT3_MODEL=burger
+source ./install/setup.bash
 ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
 ros2 launch turtlebot3_navigation2 navigation2.launch.py use_sim_time:=True map:=map/map.yaml
 ```
