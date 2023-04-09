@@ -88,6 +88,11 @@ ros2 interface show nav2_msgs/action/NavigateToPose
 ## `ros2 doctor --report`
 * https://answers.ros.org/question/389469/only-loopback-works-for-cyclone-dds-no-multicast/
 
+## Build Custom MSG
+* https://answers.ros.org/question/370126/what-happens-to-constants-in-a-msg/
+* https://docs.ros.org/en/foxy/Concepts/About-ROS-Interfaces.html#constants
+* https://github.com/ros-planning/navigation2/blob/galactic/nav2_msgs/action/NavigateToPose.action
+
 ## Troubleshooting
 * rqt button not show icon
   * https://answers.ros.org/question/372890/rqt-button-not-show-icon/
