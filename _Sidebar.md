@@ -30,6 +30,7 @@
 - [[Ubuntu Utils]]
   - [[Shared Memory]]
   - [[Network Setup]]
+  - [[rsyslog]]
 - [[Docker Tips]]
   - [Docker Samples](https://github.com/stereoboy/devel/wiki/Docker-Samples)
 - [[Anoconda Tips]]
