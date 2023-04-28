@@ -1,5 +1,11 @@
 
 # Basic Utils
+## `truncate`
+* [I cannot clear syslog but I can remove it?](https://askubuntu.com/questions/436051/i-cannot-clear-syslog-but-i-can-remove-it)
+```
+truncate -s 0 /var/log/syslog
+```
+
 ## Thread Analysis using `ps`
 * https://unixhealthcheck.com/blog?id=465
 ```
