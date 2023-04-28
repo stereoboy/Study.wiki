@@ -28,6 +28,7 @@
 - [[Git Tips]]
 - [[Python]]
 - [[Ubuntu Utils]]
+  - [[Shared Memory]]
   - [[Network Setup]]
 - [[Docker Tips]]
   - [Docker Samples](https://github.com/stereoboy/devel/wiki/Docker-Samples)
