@@ -1,5 +1,8 @@
 
 # Basic Utils
+## `locale`
+* https://velog.io/@markyang92/Ubuntu-locale
+
 ## `truncate`
 * [I cannot clear syslog but I can remove it?](https://askubuntu.com/questions/436051/i-cannot-clear-syslog-but-i-can-remove-it)
 ```
