@@ -31,6 +31,7 @@
   - [[Shared Memory]]
   - [[Network Setup]]
   - [[rsyslog]]
+  - [[ssh forwarding]]
 - [[Docker Tips]]
   - [Docker Samples](https://github.com/stereoboy/devel/wiki/Docker-Samples)
 - [[Anoconda Tips]]
