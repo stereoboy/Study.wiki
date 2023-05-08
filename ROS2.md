@@ -83,6 +83,10 @@ ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
 export TURTLEBOT3_MODEL=burger
 source ./install/setup.bash
 ros2 launch turtlebot3_navigation2 navigation2.launch.py use_sim_time:=True map:=map/map.yaml
+```
+```
+export TURTLEBOT3_MODEL=burger
+source ./install/setup.bash
 ros2 run turtlebot3_teleop teleop_keyboard
 ```
 ```
