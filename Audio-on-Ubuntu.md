@@ -5,7 +5,15 @@
   ```
   amixer -D pulse sset Master 70%
   ```
+
+## Alsamixer
 [<img src="https://img.youtube.com/vi/5432YL29twA/0.jpg" alt="drawing" width="320"/>](https://youtu.be/5432YL29twA)
+```
+$ sudo apt-get install alsa-utils
+$ alsamixer
+```
+* <F6> to select Device
+* <F5> to select Type
 
 ## Audio Recorder
 * Install
