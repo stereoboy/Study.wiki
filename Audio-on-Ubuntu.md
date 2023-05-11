@@ -5,7 +5,7 @@
   ```
   amixer -D pulse sset Master 70%
   ```
-[<img src="https://img.youtube.com/vi/5432YL29twA/0.jpg" alt="drawing" width="640"/>](https://youtu.be/5432YL29twA)
+[<img src="https://img.youtube.com/vi/5432YL29twA/0.jpg" alt="drawing" width="320"/>](https://youtu.be/5432YL29twA)
 
 ## Audio Recorder
 * Install
