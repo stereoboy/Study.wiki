@@ -24,6 +24,7 @@
 - [[Cameras]]
 - [[USB]]
 #### Tips
+- [[Audio on Ubuntu]]
 - [[Build Debian Package]]
 - [[Git Tips]]
 - [[Python]]
