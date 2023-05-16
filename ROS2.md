@@ -9,8 +9,10 @@
 ### Implementation Code
 * python-implementation
   * https://github.com/ros2/rclpy/tree/rolling/rclpy/src/rclpy
-### Command Tool Source
-* `send_goal`
+### ROS2 Action
+* ROS2 Python Action API Reference
+  * https://docs.ros2.org/galactic/api/rclpy/api/actions.html
+* `send_goal` Command Tool Source
   * https://github.com/ros2/ros2cli/blob/galactic/ros2action/ros2action/verb/send_goal.py
 
 ### Tutorials
