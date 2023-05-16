@@ -6,6 +6,9 @@
 
   * https://www.youtube.com/watch?v=X9uYIumhU8E&list=PLieE0qnqO2kTNCznjLX_AaXe2hNJ-IpVQ
   * https://puzzling-cashew-c4c.notion.site/ROS-2-fdf98ed40c4e4bd386a8f1c5b76984a4
+### Command Tool Source
+* `send_goal`
+  * https://github.com/ros2/ros2cli/blob/galactic/ros2action/ros2action/verb/send_goal.py
 
 ### Tutorials
 * Official basic tutorials: https://docs.ros.org/en/humble/Tutorials.html
