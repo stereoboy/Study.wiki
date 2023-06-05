@@ -12,8 +12,13 @@
   * https://www.socketxp.com/iot/remote-access-iot-ssh-over-the-internet/
 * 150. [SSH, Network] SSH 포트 포워딩(SSH 터널링)의 개념 및 사용 방법
   * https://blog.naver.com/PostView.naver?blogId=alice_k106&logNo=221364560794
+  * https://blog.naver.com/alice_k106/221364560794
 * 서버에서 원격시스템 접근
   * https://system-monitoring.readthedocs.io/en/latest/ssh.html
+* SSH 리버스 터널링 접속하기
+  * https://modera.tistory.com/149
+* reverse-ssh-port-forwarding
+  * https://toic.org/blog/2009/reverse-ssh-port-forwarding/
 
 ## Example
 * Client Side (Target to connect)
