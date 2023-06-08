@@ -47,10 +47,38 @@ wom@wom:~$ sudo lshw -class network
 ## `iw`
 * https://wireless.wiki.kernel.org/en/users/documentation/iw
 ```
-iw dev
+$ iw dev
+phy#1
+        Interface wlan1
+                ifindex 8
+                wdev 0x100000001
+                addr 58:86:94:f3:1c:0c
+                ssid NESFRVR_5G
+                type managed
+                txpower 20.00 dBm
+phy#0
+        Interface wlan0
+                ifindex 4
+                wdev 0x1
+                addr 90:e8:68:bc:70:91
+                type managed
+                txpower 42949572.96 dBm
 
 ```
+```
+wom@nesfr7-01:~$ iw dev wlan1  link
+Connected to 70:5d:cc:d4:38:9b (on wlan1)
+        SSID: NESFRVR_5G
+        freq: 5500
+        RX: 336172475 bytes (241660 packets)
+        TX: 6874636 bytes (76887 packets)
+        signal: -42 dBm
+        tx bitrate: 1300.0 MBit/s
 
+        bss flags:      short-slot-time
+        dtim period:    0
+        beacon int:     0
+```
 ## `nmcli` Manual
 ```
 wom@nesfr4:~$ nmcli device wifi 
