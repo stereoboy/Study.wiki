@@ -80,6 +80,59 @@ Connected to 70:5d:cc:d4:38:9b (on wlan1)
         dtim period:    0
         beacon int:     0
 ```
+```
+$ sudo iw dev wlan1 scan                                                                                                                                                                                                                                                                                                                                                                                         
+BSS 70:5d:cc:d4:38:9b(on wlan1) -- associated                                                                                                                                                                                                                                                                                                                                                                                   
+        TSF: 1106193419 usec (0d, 00:18:26)                                                                                                                                                                                                                                                                                                                                                                                     
+        freq: 5500                                                                                                                                                                                                                                                                                                                                                                                                              
+        beacon interval: 100 TUs                                                                                                                                                                                                                                                                                                                                                                                                
+        capability: ESS Privacy SpectrumMgmt RadioMeasure (0x1111)                                                                                                                                                                                                                                                                                                                                                              
+        signal: -43.00 dBm                                                                                                                                                                                                                                                                                                                                                                                                      
+        last seen: 0 ms ago                                                                                                                                                                                                                                                                                                                                                                                                     
+        SSID: NESFRVR_5G
+        Supported rates: 6.0* 9.0 12.0* 18.0 24.0* 36.0 48.0 54.0 
+        TIM: DTIM Count 0 DTIM Period 1 Bitmap Control 0x2 Bitmap[0] 0x40
+        Country: US     Environment: Indoor/Outdoor
+                Channels [36 - 48] @ 30 dBm
+                Channels [52 - 64] @ 24 dBm
+                Channels [100 - 144] @ 24 dBm
+                Channels [149 - 165] @ 30 dBm
+        Power constraint: 0 dB
+        TPC report: TX power: 18 dBm
+        RSN:     * Version: 1
+                 * Group cipher: CCMP
+                 * Pairwise ciphers: CCMP
+                 * Authentication suites: PSK
+                 * Capabilities: 16-PTKSA-RC 1-GTKSA-RC (0x000c)
+        BSS Load:
+                 * station count: 3
+                 * channel utilisation: 2/255
+                 * available admission capacity: 0 [*32us]
+        HT capabilities:
+                Capabilities: 0x1ef
+                        RX LDPC
+                        HT20/HT40
+                        SM Power Save disabled
+                        RX HT20 SGI
+                        RX HT40 SGI
+                        TX STBC
+                        RX STBC 1-stream
+                        Max AMSDU length: 3839 bytes
+                        No DSSS/CCK HT40
+                Maximum RX AMPDU length 65535 bytes (exponent: 0x003)
+                Minimum RX AMPDU time spacing: 4 usec (0x05)
+                HT RX MCS rate indexes supported: 0-31
+                HT TX MCS rate indexes are undefined
+        HT operation:
+                 * primary channel: 100
+                 * secondary channel offset: above
+                 * STA channel width: any
+                 * RIFS: 0
+                 * HT protection: no
+                 * non-GF present: 1
+                 * OBSS non-GF present: 0
+...
+```
 ## `nmcli` Manual
 ```
 wom@nesfr4:~$ nmcli device wifi 
