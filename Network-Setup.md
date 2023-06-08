@@ -6,7 +6,18 @@
 * https://linux.die.net/man/1/nmcli
 * https://fedingo.com/how-to-connect-to-wifi-using-nmcli/
 
-## Manual
+## ~`iwlist`~
+* deprecated tool, use `iw`
+* https://en.wikipedia.org/wiki/Wireless_tools_for_Linux
+
+## `iw`
+* https://wireless.wiki.kernel.org/en/users/documentation/iw
+```
+iw dev
+
+```
+
+## `nmcli` Manual
 ```
 wom@nesfr4:~$ nmcli device wifi 
 IN-USE  BSSID              SSID                         MODE   CHAN  RATE        SIGNAL  BARS  SECURITY  
