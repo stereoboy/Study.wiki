@@ -6,6 +6,7 @@
 * https://linux.die.net/man/1/nmcli
 * https://fedingo.com/how-to-connect-to-wifi-using-nmcli/
 ## `lshw`
+* https://askubuntu.com/questions/1131018/change-phy-index-of-wireless-devices
 ```
 wom@wom:~$ sudo lshw -class network
 [sudo] password for wom: 
