@@ -5,7 +5,41 @@
 * https://www.lesstif.com/system-admin/linux-network-manager-nmcli-77955300.html
 * https://linux.die.net/man/1/nmcli
 * https://fedingo.com/how-to-connect-to-wifi-using-nmcli/
+## `lshw`
+```
+wom@wom:~$ sudo lshw -class network
+[sudo] password for wom: 
+  *-network                 
+       description: Wireless interface
+       product: QCA6174 802.11ac Wireless Network Adapter
+       vendor: Qualcomm Atheros
+       physical id: 0
+       bus info: pci@0000:05:00.0
+       logical name: wlp5s0
+       version: 32
+       serial: 9c:b6:d0:b7:d5:b5
+       width: 64 bits
+       clock: 33MHz
+       capabilities: pm msi pciexpress bus_master cap_list ethernet physical wireless
+       configuration: broadcast=yes driver=ath10k_pci driverversion=5.15.0-70-generic firmware=WLAN.RM.4.4.1-00157-QCARMSWPZ-1 ip=192.168.0.2 latency=0 link=yes multicast=yes wireless=IEEE 802.11
+       resources: irq:145 memory:ec200000-ec3fffff
+  *-network
+       description: Ethernet interface
+       product: Killer E2500 Gigabit Ethernet Controller
+       vendor: Qualcomm Atheros
+       physical id: 0
+       bus info: pci@0000:06:00.0
+       logical name: enp6s0
+       version: 10
+       serial: d8:9e:f3:98:c1:76
+       capacity: 1Gbit/s
+       width: 64 bits
+       clock: 33MHz
+       capabilities: pm pciexpress msi msix bus_master cap_list ethernet physical tp 10bt 10bt-fd 100bt 100bt-fd 1000bt-fd autonegotiation
+       configuration: autonegotiation=on broadcast=yes driver=alx driverversion=5.15.0-70-generic latency=0 link=no multicast=yes port=twisted pair
+       resources: irq:19 memory:ec400000-ec43ffff ioport:d000(size=128)
 
+```
 ## ~`iwlist`~
 * deprecated tool, use `iw`
 * https://en.wikipedia.org/wiki/Wireless_tools_for_Linux
