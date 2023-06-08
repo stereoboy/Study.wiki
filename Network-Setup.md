@@ -155,3 +155,8 @@ lo             loopback  unmanaged     --
 wom@nesfr4:~$ nmcli connection delete NESFRVR_5G 
 Connection 'NESFRVR_5G' (777d912a-30c8-4738-8c69-70e33005643f) successfully deleted.
 ```
+* Password
+```
+nmcli> print 802-11-wireless-security.psk
+802-11-wireless-security.psk: XXXXXXXX
+```
