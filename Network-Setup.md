@@ -3,8 +3,12 @@
 * https://developer-old.gnome.org/NetworkManager/stable/nmcli.html
 * https://itsfoss.com/connect-wifi-terminal-ubuntu/
 * https://www.lesstif.com/system-admin/linux-network-manager-nmcli-77955300.html
-* https://linux.die.net/man/1/nmcli
-* https://fedingo.com/how-to-connect-to-wifi-using-nmcli/
+* nmcli(1) - Linux man page
+  * https://linux.die.net/man/1/nmcli
+* How to Connect to Wifi using nmcli
+  * https://fedingo.com/how-to-connect-to-wifi-using-nmcli/
+* Chapter 43. Introduction to NetworkManager Debugging
+  * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/introduction-to-networkmanager-debugging_configuring-and-managing-networking
 ## `lshw`
 * https://askubuntu.com/questions/1131018/change-phy-index-of-wireless-devices
 ```
