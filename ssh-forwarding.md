@@ -91,3 +91,8 @@ Last login: Tue May  2 17:34:14 2023 from 192.168.0.13
 wom@nesfr7-01:~$
 ```
 
+### Port Check
+```
+sudo netstat -ap | grep 8588
+```
+```
