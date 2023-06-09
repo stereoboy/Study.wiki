@@ -19,6 +19,8 @@
   * https://modera.tistory.com/149
 * reverse-ssh-port-forwarding
   * https://toic.org/blog/2009/reverse-ssh-port-forwarding/
+* SSH tunnel as systemd service
+  * https://ivanmorenoj.medium.com/ssh-tunnel-as-systemd-service-3c53bd157ac1
 
 ## Example
 * Client Side (Target to connect)
