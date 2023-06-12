@@ -93,8 +93,23 @@ Last login: Tue May  2 17:34:14 2023 from 192.168.0.13
 wom@nesfr7-01:~$
 ```
 
-### Port Check
+### Management from Server
+* Port Check
 ```
-sudo netstat -ap | grep 8588
+$ sudo netstat -ap | grep 8587
+tcp        0      0 localhost:8587          0.0.0.0:*               LISTEN      1287/sshd: ubuntu   
+tcp6       0      0 ip6-localhost:8587      [::]:*                  LISTEN      1287/sshd: ubuntu 
 ```
+* Kill Session from Server
+```
+$ ps -aux | grep sshd
+root         655  0.0  0.3  12184  7400 ?        Ss   Jun11   0:00 sshd: /usr/sbin/sshd -D -o AuthorizedKeysCommand /usr/share/ec2-instance-connect/eic_run_authorized_keys %u %f -o AuthorizedKeysCommandUser ec2-instance-connect [listener] 0 of 10-100 startups
+root         840  0.0  0.4  13800  9020 ?        Ss   00:01   0:00 sshd: ubuntu [priv]
+ubuntu       942  0.0  0.3  13932  6236 ?        S    00:01   0:00 sshd: ubuntu@pts/0
+root        1214  0.0  0.4  13808  9032 ?        Ss   00:45   0:00 sshd: ubuntu [priv]
+ubuntu      1287  0.0  0.2  13940  5420 ?        S    00:45   0:00 sshd: ubuntu             <- ssh-forwarding process 
+ubuntu      1298  0.0  0.1   8168  2548 pts/1    S+   00:48   0:00 grep --color=auto sshd
+```
+```
+kill -9 1287
 ```
