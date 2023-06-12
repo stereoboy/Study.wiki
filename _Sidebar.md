@@ -24,7 +24,6 @@
 - [[Cameras]]
 - [[USB]]
 #### Tips
-- [[Audio on Ubuntu]]
 - [[Build Debian Package]]
 - [[Git Tips]]
 - [[Python]]
@@ -34,6 +33,8 @@
   - [[rsyslog]]
   - [[ssh forwarding]]
   - [[Systemd Service]]
+  - [[Audio on Ubuntu]]
+  - [[Bluetooth Setup]]
 - [[Docker Tips]]
   - [Docker Samples](https://github.com/stereoboy/devel/wiki/Docker-Samples)
 - [[Anoconda Tips]]
