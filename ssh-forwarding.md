@@ -94,13 +94,29 @@ wom@nesfr7-01:~$
 ```
 
 ### Management from Server
+
 * Port Check
+  * * https://superuser.com/questions/127863/manually-closing-a-port-from-commandline
 ```
 $ sudo netstat -ap | grep 8587
 tcp        0      0 localhost:8587          0.0.0.0:*               LISTEN      1287/sshd: ubuntu   
 tcp6       0      0 ip6-localhost:8587      [::]:*                  LISTEN      1287/sshd: ubuntu 
 ```
 * Kill Session from Server
+  * If a previous client connection is not closed properly, the process server-side continues to occupy the port. In such case, we should kill the process from the server
+  ```
+  Jun 12 00:53:29 ip-172-31-13-19 sshd[1323]: Accepted publickey for ubuntu from 221.150.237.133 port 59524 ssh2: RSA 
+  SHA256:QPGRt0lJzMsgd+mtkQvuIzFl+bLT32PINYyq2O29dRI
+  Jun 12 00:53:29 ip-172-31-13-19 sshd[1323]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+  Jun 12 00:53:29 ip-172-31-13-19 systemd[1]: Started Session 6 of user ubuntu.
+  Jun 12 00:53:29 ip-172-31-13-19 systemd-logind[487]: New session 6 of user ubuntu.
+  Jun 12 00:53:29 ip-172-31-13-19 sshd[1396]: error: bind [127.0.0.1]:8587: Address already in use
+  Jun 12 00:53:29 ip-172-31-13-19 sshd[1396]: error: channel_setup_fwd_listener_tcpip: cannot listen to port: 8587
+  Jun 12 00:53:29 ip-172-31-13-19 sshd[1323]: pam_unix(sshd:session): session closed for user ubuntu
+  Jun 12 00:53:29 ip-172-31-13-19 systemd-logind[487]: Session 6 logged out. Waiting for processes to exit.
+  Jun 12 00:53:29 ip-172-31-13-19 systemd[1]: session-6.scope: Succeeded.
+  Jun 12 00:53:29 ip-172-31-13-19 systemd-logind[487]: Removed session 6.
+  ```
 ```
 $ ps -aux | grep sshd
 root         655  0.0  0.3  12184  7400 ?        Ss   Jun11   0:00 sshd: /usr/sbin/sshd -D -o AuthorizedKeysCommand /usr/share/ec2-instance-connect/eic_run_authorized_keys %u %f -o AuthorizedKeysCommandUser ec2-instance-connect [listener] 0 of 10-100 startups
