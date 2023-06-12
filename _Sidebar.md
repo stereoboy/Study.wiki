@@ -50,6 +50,7 @@
 - [Web](https://github.com/stereoboy/webserver_samples/wiki)
 - [Socket, Network Performance](https://github.com/stereoboy/network_samples/wiki) 
 - [Android Socket Cpp](https://github.com/stereoboy/network-android/wiki)
+- [[WiFi]]
 #### Video Streaming
 - [[gstreamer and ffmpeg]]
   - [[Cameras]]
