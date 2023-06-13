@@ -7,7 +7,7 @@
 
 * How to Set Up Remote Logging on Linux Using rsyslog
   * https://www.makeuseof.com/set-up-linux-remote-logging-using-rsyslog/
-
+## Remote Logging by `rsyslog`
 * Server
 ```diff
 diff --color -u /etc/rsyslog.conf.backup /etc/rsyslog.conf
