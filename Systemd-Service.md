@@ -97,5 +97,14 @@ halt.target
 ○   ├─shutdown.target
 ○   └─umount.target
 
+```
 
+## `logger` as logging util for system log
+* https://manpages.ubuntu.com/manpages/focal/man1/logger.1.html
+```
+$ logger -p syslog.err test
+```
+```
+jounalctl -f
+Jun 13 18:09:25 nesfr7-01 wom[6082]: test      
 ```
