@@ -45,3 +45,24 @@ $ git rev-parse --short HEAD
 $ git rev-parse --abbrev-ref HEAD
 main
 ```
+### `git describe`
+* https://git-scm.com/docs/git-describe
+* https://shanepark.tistory.com/392
+```
+$ git tag -n
+docker-v0.0.3   update: update comments in nesfr_vr_remote_tunnel.service
+docker-v0.0.4   docker-v0.0.4
+docker-v0.1.0   update: remove acpid-poweroff
+v0.0.0          initial version
+v0.1.0          update: update scripts for debian packaging
+v0.3.0          update: subscribe current pose from rover
+$ git describe --tags
+docker-v0.1.0-5-g7668341   // <- latest tag
+$ git describe 
+docker-v0.0.4-15-g7668341 // <- annotated tag
+$ git describe --tags --match="v*"
+v0.3.0-6-g7668341    // <- matching pattern
+$ git describe --all --tags --match="v*"
+tags/v0.3.0-6-g7668341
+```
+
