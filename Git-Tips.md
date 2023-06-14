@@ -29,3 +29,19 @@ tig --follow -p
 ```
 * https://medium.com/walkme-engineering/how-to-merge-a-git-submodule-into-its-main-repository-d83a215a319c
 * https://docs.github.com/en/get-started/using-git/about-git-subtree-merges
+
+## Print Version Info
+- https://stackoverflow.com/questions/4022180/how-to-add-a-custom-macro-when-using-ndk
+- https://stackoverflow.com/questions/9869349/shell-script-call-from-android-mk-standard-output-and-missing-separator-error
+- https://stackoverflow.com/questions/1404796/how-can-i-get-the-latest-tag-name-in-current-branch-in-git
+- https://stackoverflow.com/questions/5694389/get-the-short-git-version-hash
+```
+$ git describe --tags
+v0.3.1-2-g07736b5
+
+$ git rev-parse --short HEAD
+07736b5
+
+$ git rev-parse --abbrev-ref HEAD
+main
+```
