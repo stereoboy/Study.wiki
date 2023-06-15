@@ -1,8 +1,15 @@
 ## References
 * https://design.ros2.org/
-* ROS 2 Common Packages
-  * https://www.ros.org/reps/rep-2005.html
-
+* Index of ROS Enhancement Proposals (REPs)
+  * https://ros.org/reps/rep-0000.html
+  * ROS 2 Common Packages
+    * https://www.ros.org/reps/rep-2005.html
+  * ROS 2 Releases and Target Platforms
+    * https://ros.org/reps/rep-2000.html
+### ROS Industrial
+* https://rosindustrial.org/
+* ROS Industrial Training WiKi
+   * https://industrial-training-master.readthedocs.io/en/latest/
 ### Youtube 강좌
 [<img src="https://img.youtube.com/vi/X9uYIumhU8E/0.jpg" alt="drawing" width="640"/>](https://youtu.be/X9uYIumhU8E)
 
@@ -40,7 +47,11 @@ ros2 topic list
 ros2 topic info /cmd_vel
 ros2 interface show geometry_msgs/Twist
 
+ros2 pkg list        // show installed packages
+ros2 pkg executables // show executables in installed packages
+ros2 pkg prefix      // show installed directory
 ```
+
 ## a-list-of-robots-running-on-ros2
 * https://www.theconstructsim.com/a-list-of-robots-running-on-ros2/
 
