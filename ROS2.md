@@ -6,6 +6,8 @@
     * https://www.ros.org/reps/rep-2005.html
   * ROS 2 Releases and Target Platforms
     * https://ros.org/reps/rep-2000.html
+  * ROS2 DDS QOS
+    * https://velog.io/@katinon/ROS2-ROS-2%EC%9D%98-DDS%EC%99%80-QoS
 ### ROS Industrial
 * https://rosindustrial.org/
 * ROS Industrial Training WiKi
