@@ -33,6 +33,8 @@
   * Workshop repository: https://github.com/ros-industrial/ros2_i_training
 ### Gazebo
 * Install: https://gazebosim.org/docs/garden/install_ubuntu
+### Colcon
+* https://colcon.readthedocs.io/en/released/reference/verb/build.html
 
 ### Tips
 ```
