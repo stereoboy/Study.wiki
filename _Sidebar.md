@@ -6,7 +6,6 @@
   - [[Control and Planning]]
 - [[Math]]
 - [[Optics]]
-- [[Embedded Linux]]
 #### Robot
 - [[ROS2]]
 - [[ROS2 - Network]] 
@@ -24,6 +23,8 @@
 - [[Serial Programming]]
 - [[Cameras]]
 - [[USB]]
+- [[Embedded Linux]]
+  - [[Jetson]]
 #### Tips
 - [[Build Debian Package]]
 - [[Git Tips]]
