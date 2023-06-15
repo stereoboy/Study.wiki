@@ -23,8 +23,8 @@
 - [[Serial Programming]]
 - [[Cameras]]
 - [[USB]]
-- [[Embedded Linux]]
-  - [[Jetson]]
+- Embedded Linux
+  - [[NVIDIA Jetson]]
 #### Tips
 - [[Build Debian Package]]
 - [[Git Tips]]
