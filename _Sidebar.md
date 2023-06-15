@@ -6,6 +6,7 @@
   - [[Control and Planning]]
 - [[Math]]
 - [[Optics]]
+- [[Embedded Linux]]
 #### Robot
 - [[ROS2]]
 - [[ROS2 - Network]] 
