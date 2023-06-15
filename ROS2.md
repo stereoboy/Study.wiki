@@ -9,7 +9,7 @@
   * ROS2 DDS QOS
     * https://velog.io/@katinon/ROS2-ROS-2%EC%9D%98-DDS%EC%99%80-QoS
   * Remapping Names: https://design.ros2.org/articles/static_remapping.html
-  *   
+  * ROS2 middleware interface: https://design.ros2.org/articles/ros_middleware_interface.html  
 ### ROS Industrial
 * https://rosindustrial.org/
 * ROS Industrial Training WiKi
