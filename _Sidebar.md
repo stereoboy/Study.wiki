@@ -29,6 +29,7 @@
 - [[Build Debian Package]]
 - [[Git Tips]]
 - [[Python]]
+- [[CPP]]
 - [[Ubuntu Utils]]
   - [[Shared Memory]]
   - [[Network Setup]]
