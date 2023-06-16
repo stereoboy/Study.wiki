@@ -11,8 +11,50 @@
   * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/introduction-to-networkmanager-debugging_configuring-and-managing-networking
 ## `avahi-browse`
 * https://wiki.archlinux.org/title/avahi
+* https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=forioso&logNo=220144805739
 ```
+$ arp -i wlp5s0
+Address                  HWtype  HWaddress           Flags Mask            Iface
+_gateway                 ether   70:5d:cc:d4:38:98   C                     wlp5s0
+192.168.0.16             ether   90:e8:68:bc:89:b5   C                     wlp5s0
+192.168.0.15             ether   82:73:11:05:eb:03   C                     wlp5s0
+192.168.0.13             ether   58:86:94:f3:1c:0c   C                     wlp5s0
 
+$ avahi-browse --all --ignore-local --resolve
++ wlp5s0 IPv6 nesfr7-01                                     _mytest._tcp         local
++ wlp5s0 IPv4 nesfr7-01                                     _mytest._tcp         local
++ wlp5s0 IPv6 ____________ iPhone (2)                       _rdlink._tcp         local
++ wlp5s0 IPv4 ____________ iPhone (2)                       _rdlink._tcp         local
+= wlp5s0 IPv6 nesfr7-01                                     _mytest._tcp         local
+   hostname = [nesfr7-01.local]
+   address = [fe80::b3c0:b26b:42be:6452]
+   port = [9876]
+   txt = []
+= wlp5s0 IPv4 nesfr7-01                                     _mytest._tcp         local
+   hostname = [nesfr7-01.local]
+   address = [192.168.0.13]
+   port = [9876]
+   txt = []
+= wlp5s0 IPv6 ____________ iPhone (2)                       _rdlink._tcp         local
+   hostname = [ijaeyeong-ui-iPhone-2.local]
+   address = [192.168.0.15]
+   port = [54813]
+   txt = ["rpAD=d5851a4e7c93" "rpVr=440.10" "rpBA=03:B1:75:F4:31:AA"]
+= wlp5s0 IPv4 ____________ iPhone (2)                       _rdlink._tcp         local
+   hostname = [ijaeyeong-ui-iPhone-2.local]
+   address = [192.168.0.15]
+   port = [54813]
+   txt = ["rpAD=d5851a4e7c93" "rpVr=440.10" "rpBA=03:B1:75:F4:31:AA"]
+
+$ avahi-browse -arp
++;wlp5s0;IPv6;nesfr7-01;_mytest._tcp;local
++;wlp5s0;IPv4;nesfr7-01;_mytest._tcp;local
++;wlp5s0;IPv6;\236\157\180\236\158\172\236\152\129\236\157\152\032iPhone\032\0402\041;_rdlink._tcp;local
++;wlp5s0;IPv4;\236\157\180\236\158\172\236\152\129\236\157\152\032iPhone\032\0402\041;_rdlink._tcp;local
+=;wlp5s0;IPv4;nesfr7-01;_mytest._tcp;local;nesfr7-01.local;192.168.0.13;9876;
+=;wlp5s0;IPv6;nesfr7-01;_mytest._tcp;local;nesfr7-01.local;fe80::b3c0:b26b:42be:6452;9876;
+=;wlp5s0;IPv4;\236\157\180\236\158\172\236\152\129\236\157\152\032iPhone\032\0402\041;_rdlink._tcp;local;ijaeyeong-ui-iPhone-2.local;192.168.0.15;54813;"rpAD=233206b65e0d" "rpVr=440.10" "rpBA=D8:FA:2A:0D:AC:46"
+=;wlp5s0;IPv6;\236\157\180\236\158\172\236\152\129\236\157\152\032iPhone\032\0402\041;_rdlink._tcp;local;ijaeyeong-ui-iPhone-2.local;192.168.0.15;54813;"rpAD=233206b65e0d" "rpVr=440.10" "rpBA=D8:FA:2A:0D:AC:46"
 ```
 
 ## `ip`
@@ -58,8 +100,8 @@ wom@wom:~$ sudo lshw -class network
        capabilities: pm pciexpress msi msix bus_master cap_list ethernet physical tp 10bt 10bt-fd 100bt 100bt-fd 1000bt-fd autonegotiation
        configuration: autonegotiation=on broadcast=yes driver=alx driverversion=5.15.0-70-generic latency=0 link=no multicast=yes port=twisted pair
        resources: irq:19 memory:ec400000-ec43ffff ioport:d000(size=128)
-
 ```
+
 ## ~`iwlist`~
 * deprecated tool, use `iw`
 * https://en.wikipedia.org/wiki/Wireless_tools_for_Linux
