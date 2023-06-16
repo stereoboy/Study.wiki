@@ -6,6 +6,8 @@
   - [[Control and Planning]]
 - [[Math]]
 - [[Optics]]
+#### Software Engineering
+- [[DevOps]]
 #### Robot
 - [[ROS2]]
 - [[ROS2 - Network]] 
