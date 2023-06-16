@@ -9,6 +9,15 @@
   * https://fedingo.com/how-to-connect-to-wifi-using-nmcli/
 * Chapter 43. Introduction to NetworkManager Debugging
   * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/introduction-to-networkmanager-debugging_configuring-and-managing-networking
+## 'ip`
+```
+$ ip route 
+default via 192.168.0.1 dev wlp5s0 proto dhcp metric 600 
+169.254.0.0/16 dev virbr0 scope link metric 1000 linkdown 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+192.168.0.0/24 dev wlp5s0 proto kernel scope link src 192.168.0.2 metric 600 
+192.168.122.0/24 dev virbr0 proto kernel scope link src 192.168.122.1 linkdown 
+```
 ## `lshw`
 * https://askubuntu.com/questions/1131018/change-phy-index-of-wireless-devices
 ```
