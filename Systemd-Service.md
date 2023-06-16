@@ -22,6 +22,9 @@
   * https://www.golinuxcloud.com/run-script-with-systemd-at-shutdown-only-rhel/
 * [Specifier resolution: %i and %I difference?](https://unix.stackexchange.com/questions/396978/specifier-resolution-i-and-i-difference)
   * https://unix.stackexchange.com/questions/396978/specifier-resolution-i-and-i-difference
+### Network Configuration Synchronization Points
+* Network connectivity has been estabilished
+  * https://systemd.io/NETWORK_ONLINE/
 ### freedesktop systemd man
 * https://www.freedesktop.org/software/systemd/man/systemd.unit.html
 * https://www.freedesktop.org/software/systemd/man/systemd.service.html#
