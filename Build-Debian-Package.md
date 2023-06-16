@@ -7,6 +7,11 @@
   * https://www.debian.org/doc/manuals/maint-guide/build.en.html
 * `{pre,post}{inst,rm}`
   * https://ivanitlearning.wordpress.com/2019/10/27/writing-your-own-deb-package/
+
+## Version and Name Rule
+* https://www.debian.org/doc/manuals/maint-guide/first.en.html#namever
+* https://unix.stackexchange.com/questions/249043/decoding-a-debian-package-name-version-release
+
 ## with `debmake`
 ```
 debian/debhello/usr/bin/hello
@@ -27,4 +32,7 @@ fakeroot debian/rules binary
 or
 fakeroot debian/rules build
 ```
+
+
+
 
