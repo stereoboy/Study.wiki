@@ -9,7 +9,7 @@
   * https://fedingo.com/how-to-connect-to-wifi-using-nmcli/
 * Chapter 43. Introduction to NetworkManager Debugging
   * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/introduction-to-networkmanager-debugging_configuring-and-managing-networking
-## 'ip`
+## `ip`
 ```
 $ ip route 
 default via 192.168.0.1 dev wlp5s0 proto dhcp metric 600 
