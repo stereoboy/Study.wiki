@@ -158,7 +158,13 @@ network-online.target
 ○ ├─whoopsie.service
 ○ └─shutdown.target
 ```
-
+## `systemd-analyze`
+* https://forum.garudalinux.org/t/saving-2-min-by-disabling-systemd-networkd-wait-online-service/8978
+```
+$ systemd-analyze 
+Startup finished in 17.468s (firmware) + 491ms (loader) + 2.308s (kernel) + 22.769s (userspace) = 43.037s 
+graphical.target reached after 22.717s in userspace
+```
 ## `logger` as logging util for system log
 * https://manpages.ubuntu.com/manpages/focal/man1/logger.1.html
 ```
