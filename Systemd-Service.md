@@ -2,8 +2,6 @@
 * Official WebSite
   * https://systemd.io/
   * Old Version: https://www.freedesktop.org/wiki/Software/systemd/
-* `systemctl` manual
-  * https://man7.org/linux/man-pages/man1/systemctl.1.html
 * Systemd Essentials: Working with Services, Units, and the Journal
   * https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal
 * How To Use Systemctl to Manage Systemd Services and Units
@@ -73,7 +71,9 @@ sudo systemctl restart nesfr_vr.service
 ```
 journalctl -u nesfr_vr.service -f
 ```
-## Anaysis
+## Anaysis using `systemctl`
+* `systemctl` manual
+  * https://man7.org/linux/man-pages/man1/systemctl.1.html
 ```
 wom@nesfr4:~$  systemctl list-dependencies -a --system halt.target 
 halt.target
