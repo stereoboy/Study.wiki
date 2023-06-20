@@ -33,6 +33,8 @@
   * https://systemd.io/NETWORK_ONLINE/
 * Running Services After the Network is up
   * https://www.freedesktop.org/wiki/Software/systemd/NetworkTarget/
+* [Saving 2 min by disabling Systemd-networkd-wait-online.service](https://forum.garudalinux.org/t/saving-2-min-by-disabling-systemd-networkd-wait-online-service/8978)
+  * https://forum.garudalinux.org/t/saving-2-min-by-disabling-systemd-networkd-wait-online-service/8978
 ### freedesktop systemd man
 * https://www.freedesktop.org/software/systemd/man/systemd.unit.html
 * https://www.freedesktop.org/software/systemd/man/systemd.service.html#
