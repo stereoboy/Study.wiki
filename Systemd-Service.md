@@ -28,7 +28,7 @@
 ### RedHat Manual
 * Chapter 16. Working with systemd unit files
   * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_basic_system_settings/assembly_working-with-systemd-unit-files_configuring-basic-system-settings#ftn.idm140124231774944
-* Chapter 26. Systemd network targets and services
+* Chapter 26. Systemd network targets and services (/etc/systemd/system/service_name.service.d/*.conf to override)
   * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/systemd-network-targets-and-services_configuring-and-managing-networking#doc-wrapper
 ### Network Configuration Synchronization Points
 * Network connectivity has been estabilished
