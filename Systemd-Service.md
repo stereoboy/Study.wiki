@@ -2,12 +2,12 @@
 * Official WebSite
   * https://systemd.io/
   * Old Version: https://www.freedesktop.org/wiki/Software/systemd/
+* `systemctl` manual
+  * https://man7.org/linux/man-pages/man1/systemctl.1.html
 * Systemd Essentials: Working with Services, Units, and the Journal
   * https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal
 * How To Use Systemctl to Manage Systemd Services and Units
   * https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units
-* RedHat Manual: Chapter 26. Systemd network targets and services
-  * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/systemd-network-targets-and-services_configuring-and-managing-networking#doc-wrapper
 * systemd: RequiredBy versus WantedBy
   * https://debamax.com/blog/2020/06/14/systemd-requiredby-versus-wantedby/
 * Writing a service that depends on Xorg
@@ -25,6 +25,11 @@
   * https://www.golinuxcloud.com/run-script-with-systemd-at-shutdown-only-rhel/
 * [Specifier resolution: %i and %I difference?](https://unix.stackexchange.com/questions/396978/specifier-resolution-i-and-i-difference)
   * https://unix.stackexchange.com/questions/396978/specifier-resolution-i-and-i-difference
+### RedHat Manual
+* Chapter 16. Working with systemd unit files
+  * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_basic_system_settings/assembly_working-with-systemd-unit-files_configuring-basic-system-settings#ftn.idm140124231774944
+* Chapter 26. Systemd network targets and services
+  * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/systemd-network-targets-and-services_configuring-and-managing-networking#doc-wrapper
 ### Network Configuration Synchronization Points
 * Network connectivity has been estabilished
   * https://systemd.io/NETWORK_ONLINE/
@@ -105,6 +110,53 @@ halt.target
 ○   ├─shutdown.target
 ○   └─umount.target
 
+```
+```
+$ systemctl list-dependencies   --after  network-online.target # units network-online.target waiting for
+network-online.target
+● ├─NetworkManager-wait-online.service
+● └─network.target
+○   ├─netplan-ovs-cleanup.service
+●   ├─NetworkManager.service
+○   ├─systemd-networkd.service
+●   ├─systemd-resolved.service
+●   ├─wpa_supplicant.service
+●   └─network-pre.target
+●     └─ufw.service
+
+$ systemctl list-dependencies --all  --after  network-online.target  #recursively
+network-online.target
+● ├─NetworkManager-wait-online.service
+● │ ├─NetworkManager.service
+● │ │ ├─dbus.service
+● │ │ │ ├─dbus.socket
+● │ │ │ │ ├─-.mount
+● │ │ │ │ │ ├─-.slice
+○ │ │ │ │ │ └─blockdev@dev-disk-by\x2duuid-fbe559cc\x2dae0f\x2d4d4c\x2da2c4\x2d9b15529bcc8b.target
+● │ │ │ │ ├─system.slice
+● │ │ │ │ │ └─-.slice
+● │ │ │ │ └─sysinit.target
+...
+
+$ systemctl list-dependencies   --before  network-online.target
+network-online.target
+○ ├─apt-daily-upgrade.service
+○ ├─apt-daily.service
+● ├─cups-browsed.service
+● ├─docker.service
+● ├─kerneloops.service
+○ ├─motd-news.service
+● ├─nfs-mountd.service
+● ├─nfs-server.service
+○ ├─rc-local.service
+● ├─rpc-statd-notify.service
+● ├─rpc-statd.service
+○ ├─ua-timer.service
+○ ├─ubuntu-advantage.service
+● ├─update-notifier-download.timer
+● ├─update-notifier-motd.timer
+○ ├─whoopsie.service
+○ └─shutdown.target
 ```
 
 ## `logger` as logging util for system log
