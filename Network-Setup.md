@@ -342,3 +342,45 @@ Connection 'NESFRVR_5G' (777d912a-30c8-4738-8c69-70e33005643f) successfully dele
 nmcli> print 802-11-wireless-security.psk
 802-11-wireless-security.psk: XXXXXXXX
 ```
+
+```
+$ nmcli networking connectivity
+full // or limited or "none"
+
+$ nmcli connection show --active | grep "CONNECTION_NAME"
+
+
+$ nmcli connection show --active | grep -q  "rofox_5G"
+rofox_5G
+docker0
+rofox
+Wired
+
+```
+```
+/usr/local/bin/forced_wifi_NESFRVR_5G.sh
+
+#!/bin/bash
+
+echo "==========================================================="
+echo "   FORCED WIFI RECONNECT to NESFRVR_5G" 
+set -x
+function turn_on_wifi_NESFRVR_5G() {
+        nmcli connection delete NESFRVR_5G
+        nmcli connection add type wifi con-name NESFRVR_5G ssid NESFRVR_5G && \
+        nmcli connection modify NESFRVR_5G \
+          802-11-wireless.mac-address 58:86:94:f3:1c:48 \
+          802-11-wireless-security.key-mgmt wpa-psk \
+          802-11-wireless-security.psk i5jDBJ^x \
+          802-11-wireless.hidden yes && \
+        nmcli connection up NESFRVR_5G
+        return $?
+}
+while ! turn_on_wifi_NESFRVR_5G; do
+        echo "Failed to turn on NESFRVR_5G"
+        sleep 1
+done
+set +x
+echo "Succeeded to turn on NESFRVR_5G"
+echo "==========================================================="
+```
