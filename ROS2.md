@@ -138,6 +138,12 @@ ros2 action send_goal --feedback /navigate_to_pose nav2_msgs/action/NavigateToPo
 ## `ros2 doctor --report`
 * https://answers.ros.org/question/389469/only-loopback-works-for-cyclone-dds-no-multicast/
 
+## Utilities
+```
+ros2 run rqt_console rqt_console // logging only
+
+rqt // all rqt tools
+```
 ## Build Custom MSG
 * https://answers.ros.org/question/370126/what-happens-to-constants-in-a-msg/
 * https://docs.ros.org/en/foxy/Concepts/About-ROS-Interfaces.html#constants
