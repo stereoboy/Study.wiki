@@ -11,7 +11,16 @@
   * Remapping Names: https://design.ros2.org/articles/static_remapping.html
   * ROS2 middleware interface: https://design.ros2.org/articles/ros_middleware_interface.html  
 ### Offical Examples
-* https://github.com/ros2/examples/blob/master/rclpy/actions/minimal_action_server/examples_rclpy_minimal_action_server/server_defer.py
+* https://github.com/ros2/example_interfaces
+* https://github.com/ros2/examples
+  * https://github.com/ros2/examples/blob/master/rclpy/actions/minimal_action_server/examples_rclpy_minimal_action_server/server.py
+
+```
+ros2 action send_goal --feedback fibonacci example_interfaces/action/Fibonacci "{order: 10}"
+```
+```
+ros2 run examples_rclpy_minimal_action_server server
+```
 ### ROS Industrial
 * https://rosindustrial.org/
 * ROS Industrial Training WiKi
