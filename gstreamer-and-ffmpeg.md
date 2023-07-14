@@ -11,6 +11,8 @@
   * https://gstreamer.freedesktop.org/documentation/gstreamer/running.html?gi-language=c
 * Media Types and Properties
   * https://gstreamer.freedesktop.org/documentation/plugin-development/advanced/media-types.html?gi-language=c
+* GStreamer Pipeline Arena (Samples)
+  * https://github.com/nicolargo/gstpipelinearena/tree/master
 ## gstreamer and ffmpeg Overview
 ### gstreamer vs ffmpeg
 * https://www.quora.com/Multimedia-Which-is-better-FFmpeg-or-GStreamer-Why#:~:text=GStreamer%20is%20a%20broader%20library,operations%2C%20GStreamer%20is%20super%20powerful.
