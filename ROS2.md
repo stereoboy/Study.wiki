@@ -152,4 +152,7 @@ rqt // all rqt tools
 ## Troubleshooting
 * rqt button not show icon
   * https://answers.ros.org/question/372890/rqt-button-not-show-icon/
-  * `ln -s /usr/share/icons/Tango ~/.icons/hicolor`
+    ```
+    mkdir ~/.icons/
+    ln -s /usr/share/icons/Tango ~/.icons/hicolor
+    ```
