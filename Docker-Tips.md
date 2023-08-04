@@ -1,4 +1,24 @@
-## 
+## Docker Build with Dockerfile
+### DEBIAN_FRONTEND
+#### Reference
+```
+sudo apt-get install debconf-doc
+man 7 debconf
+```
+* https://stackoverflow.com/questions/49049949/how-to-accept-license-agreement-during-docker-build
+* https://askubuntu.com/questions/972516/debian-frontend-environment-variable
+* https://stackoverflow.com/questions/22466255/is-it-possible-to-answer-dialog-questions-when-installing-under-docker/35976127#35976127
+* How to use dialog frontend such as `whiptail` or `dialog` to display question
+  * https://github.com/ReproNim/neurodocker/issues/416
+* How to use DEBIAN_FRONTEND in `Dockerfile`
+  * https://hub.docker.com/r/oriaks/scenic/dockerfile/
+#### Practice
+```dockerfile
+# to set automatic answer for interactive install
+RUN echo "yes" | DEBIAN_FRONTEND="teletype" apt-get install -y /<debian_package>.deb 
+```
+
+## Docker Image Pruning
 * https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes
 * Remove all docker images
 ```
