@@ -12,6 +12,9 @@ man 7 debconf
   * https://github.com/ReproNim/neurodocker/issues/416
 * How to use DEBIAN_FRONTEND in `Dockerfile`
   * https://hub.docker.com/r/oriaks/scenic/dockerfile/
+* Hidden Option `DEBIAN_FRONTEND=teletype`
+  * Official `debconf` git repository
+    * https://salsa.debian.org/pkg-debconf/debconf/-/blob/master/Debconf/FrontEnd/Teletype.pm
 #### Practice
 ```dockerfile
 # to set automatic answer for interactive install
