@@ -33,6 +33,9 @@ docker system prune -f
 ```
 docker system prune
 ```
+```
+docker image prune -f
+```
 
 ## Open Another shell
 ```
