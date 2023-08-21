@@ -1,3 +1,28 @@
 ## References
 * WebRTC
   * https://www.linux-projects.org/uv4l/tutorials/turn-mjpeg-stream-into-camera/
+
+* MDN (Mozilla Developer Network
+  * https://developer.mozilla.org/ko/docs/Web/API/WebRTC_API
+### Developer Blogs
+* WebRTC - The technology that powers Google Meet/Hangout, Facebook Messenger and Discord
+  * https://dev.to/calvinqc/webrtc-the-technology-that-powers-google-meet-hangout-facebook-messenger-and-discord-4j67
+* How JavaScript works: WebRTC and the mechanics of peer to peer networking
+  * https://medium.com/sessionstack-blog/how-javascript-works-webrtc-and-the-mechanics-of-peer-to-peer-connectivity-87cc56c1d0ab
+* Introducing-WebRTC
+  * https://wormwlrm.github.io/2021/01/24/Introducing-WebRTC.html
+* WebRTC란?
+  * https://medium.com/@hyun.sang/webrtc-webrtc%EB%9E%80-43df68cbe511
+
+* 
+### Lectures
+* Practical WebRTC: A Complete WebRTC Bootcamp for Beginners [Video]
+  * https://www.packtpub.com/product/practical-webrtc-a-complete-webrtc-bootcamp-for-beginners-video/9781801810012
+* WebRTC Tutorial - How does WebRTC work?
+
+  [<img src="https://img.youtube.com/vi/2Z2PDsqgJP8/0.jpg" alt="drawing" width="480"/>](https://youtu.be/2Z2PDsqgJP8)
+
+
+* React Video Chat App | WebRTC Video Chat Zoom Clone | Tabnine
+  
+  [<img src="https://img.youtube.com/vi/oxFr7we3LC8/0.jpg" alt="drawing" width="480"/>](https://youtu.be/oxFr7we3LC8)
