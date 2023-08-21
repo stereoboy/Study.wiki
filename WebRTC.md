@@ -1,9 +1,9 @@
 ## References
-* WebRTC
+* Official Site
   * https://webrtc.org/
   * https://www.linux-projects.org/uv4l/tutorials/turn-mjpeg-stream-into-camera/
+* WebRTC Samples
   * https://webrtc.github.io/samples
-
 
 * MDN (Mozilla Developer Network
   * https://developer.mozilla.org/ko/docs/Web/API/WebRTC_API
