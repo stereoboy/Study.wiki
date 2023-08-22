@@ -16,6 +16,9 @@
   * https://github.com/nicolargo/gstpipelinearena/tree/master
 * 
   * https://github.com/matthew1000/gstreamer-cheat-sheet
+### Plugins Samples
+* https://github.com/3p3r/gst-timestamper/tree/master
+
 
 ## Tools
 * Web Audio Equalizer
