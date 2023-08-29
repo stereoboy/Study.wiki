@@ -59,6 +59,7 @@
 - [[WiFi]]
 #### Video Streaming
 - [[gstreamer and ffmpeg]]
+  - [[issues]]
   - [[Cameras]]
   - [gstreamer samples](https://github.com/stereoboy/gstreamer_samples/wiki)
   - [gst-tools-android](https://github.com/stereoboy/gst-tools-android/wiki)
