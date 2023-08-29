@@ -27,6 +27,7 @@ $ sudo apt-get install uv4l uv4l-uvc uv4l-mjpegstream uv4l-dummy uv4l-xscreen uv
 ## RUN
 ### RUN uvc Camera
 ```
-uv4l -f --auto-video_nr --driver uvc --device-id 046d:082d
+v4l2-ctl --set-fmt-video=width=1920,height=1080,pixelformat="H264" -d /dev/video0
+uv4l -f --driver uvc --device-id 046d:082d
 ```
 open browser with url `http://localhost:8080/stream`
