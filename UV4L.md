@@ -1,3 +1,24 @@
 # Reference
 
 * https://www.linux-projects.org/uv4l/
+
+* https://blog.naver.com/rhrkdfus/221405053557
+* https://webrtchacks.com/aiy-vision-kit-uv4l-web-server/
+# Manual
+## Install
+* https://www.linux-projects.org/uv4l/installation-ubuntu/
+* Prerequisite
+```
+apt-get install -y gnupg2 ed libfuse2 kmod # for UV4L
+```
+* Add the following line to the file /etc/apt/sources.list:
+```
+deb [arch=amd64] https://www.linux-projects.org/listing/uv4l_repo/xenial xenial main
+```
+```
+$ wget -q -O - https://www.linux-projects.org/listing/uv4l_repo/lpkey.asc | sudo apt-key add -
+
+$ sudo apt-get update
+
+$ sudo apt-get install uv4l uv4l-uvc uv4l-mjpegstream uv4l-dummy uv4l-xscreen uv4l-server uv4l-webrtc uv4l-x11-renderer uv4l-demos
+```
