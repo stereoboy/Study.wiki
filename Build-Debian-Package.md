@@ -8,6 +8,15 @@
 * `{pre,post}{inst,rm}`
   * https://ivanitlearning.wordpress.com/2019/10/27/writing-your-own-deb-package/
 
+## Debugging `preinst` `postinst` scripts and Rebuild by dpkg-deb 
+* https://unix.stackexchange.com/questions/138188/easily-unpack-deb-edit-postinst-and-repack-deb
+```
+mkdir tmp
+dpkg-deb -R original.deb tmp
+# edit DEBIAN/postinst
+dpkg-deb -b tmp fixed.deb
+```
+
 ## Version and Name Rule
 * https://www.debian.org/doc/manuals/maint-guide/first.en.html#namever
 * https://unix.stackexchange.com/questions/249043/decoding-a-debian-package-name-version-release
