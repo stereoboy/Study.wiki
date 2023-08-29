@@ -23,3 +23,10 @@ $ sudo apt-get update
 
 $ sudo apt-get install uv4l uv4l-uvc uv4l-mjpegstream uv4l-dummy uv4l-xscreen uv4l-server uv4l-webrtc uv4l-x11-renderer uv4l-demos
 ```
+
+## RUN
+### RUN uvc Camera
+```
+uv4l -f --auto-video_nr --driver uvc --device-id 046d:082d
+```
+open browser with url `http://localhost:8080/stream`
