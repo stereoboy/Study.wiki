@@ -7,7 +7,11 @@
 
 * MDN (Mozilla Developer Network
   * https://developer.mozilla.org/ko/docs/Web/API/WebRTC_API
+
 ### Developer Blogs
+* WebRTC Developer's Pages
+  * https://github.com/webrtcHacks
+  * https://webrtchacks.com/
 
 * WebRTC - The technology that powers Google Meet/Hangout, Facebook Messenger and Discord
   * https://dev.to/calvinqc/webrtc-the-technology-that-powers-google-meet-hangout-facebook-messenger-and-discord-4j67
