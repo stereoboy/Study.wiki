@@ -48,6 +48,7 @@
 
   https://www.youtube.com/watch?v=DvlyzDZDEq4&t=145s
 * WebRTC PeerJS
+  * https://jinhyukoo.github.io/js/2020/12/13/peerJS%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0.html
   * https://blog.naver.com/PostView.naver?blogId=sooni_&logNo=222221691997
   * https://rajbharathmail.medium.com/webrtc-video-conference-using-stun-turn-server-with-peer-js-53ec15ee3dc8
   * https://velog.io/@mgm-dev/PeerJS%EB%A1%9C-WebRTC-%EC%89%BD%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0
