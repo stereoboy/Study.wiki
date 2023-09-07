@@ -23,6 +23,10 @@
   * https://wormwlrm.github.io/2021/01/24/Introducing-WebRTC.html
 * WebRTC란?
   * https://medium.com/@hyun.sang/webrtc-webrtc%EB%9E%80-43df68cbe511
+* STUN TURN 서버의 이해
+  * https://andonekwon.tistory.com/59
+  * https://velog.io/@jupiter-j/WebRTC%EB%9E%80
+  * https://doublem.org/webrtc-story-02/#:~:text=WebRTC%EB%8A%94%20%EC%8B%A4%EC%8B%9C%EA%B0%84%20%EC%9D%8C%EC%84%B1%2C%20%EC%98%81%EC%83%81,%EB%A5%BC%20%EC%8B%9C%EA%B7%B8%EB%84%90%EB%A7%81%20Signalling%20%EC%9D%B4%EB%9D%BC%EA%B3%A0%20%EB%B6%80%EB%A5%B8%EB%8B%A4.
 
 ### Lectures
 * Practical WebRTC: A Complete WebRTC Bootcamp for Beginners [Video]
