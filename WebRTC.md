@@ -47,6 +47,10 @@
   [<img src="https://img.youtube.com/vi/DvlyzDZDEq4/0.jpg" alt="drawing" width="480"/>](https://youtu.be/DvlyzDZDEq4)
 
   https://www.youtube.com/watch?v=DvlyzDZDEq4&t=145s
+  * https://github.com/nodesource/distributions#installation-instructions
+  * https://peerjs.com/
+  * https://github.com/peers/peerjs-server
+  
 * WebRTC PeerJS
   * https://jinhyukoo.github.io/js/2020/12/13/peerJS%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0.html
   * https://blog.naver.com/PostView.naver?blogId=sooni_&logNo=222221691997
