@@ -73,3 +73,32 @@
     * https://github.com/jselbie/stunserver
 * TURN Server Test Page
   * https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice/
+
+```
+pip install pystun3
+```
+```
+import stun
+nat_type, external_ip, external_port = stun.get_ip_info(stun_host="stun.l.google.com", stun_port=19302, source_port=8080)
+
+
+print(nat_type)
+print(external_ip)
+print(external_port)
+```
+```
+Traceback (most recent call last):
+  File "/home/wom/jylee/gstreamer_samples/remote/./use_stun2.py", line 6, in <module>
+    nat_type, external_ip, external_port = stun.get_ip_info(stun_host="stun.l.google.com", stun_port=19302, source_port=443)
+  File "/home/wom/.local/lib/python3.10/site-packages/stun/__init__.py", line 249, in get_ip_info
+    s.bind((source_ip, source_port))
+PermissionError: [Errno 13] Permission denied
+wom@wom:~/jylee/gstreamer_samples/remote (main)$ fg
+vim ./use_stun2.py
+
+[1]+  Stopped                 vim ./use_stun2.py
+wom@wom:~/jylee/gstreamer_samples/remote (main)$ python3 ./use_stun2.py 
+Full Cone
+221.150.237.133
+
+```
