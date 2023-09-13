@@ -102,3 +102,10 @@ Full Cone
 221.150.237.133
 
 ```
+
+* STUN and netcat Demo
+  * https://stackoverflow.com/questions/40286563/send-udp-to-client-behind-a-nat-using-stun
+
+* stun-client on ubuntu
+  * https://manpages.ubuntu.com/manpages/jammy/man1/stun.1.html
+  * https://stackoverflow.com/questions/69501464/python3-getting-external-port-from-stun-server
