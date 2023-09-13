@@ -105,6 +105,25 @@ Full Cone
 
 * STUN and netcat Demo
   * https://stackoverflow.com/questions/40286563/send-udp-to-client-behind-a-nat-using-stun
+  * https://unix.stackexchange.com/questions/592086/netcat-nc-getnameinfo-temporary-failure-in-name-resolution
+```
+wom@wom:~$ nc -u -p 22948 54.193.231.0 5009
+XXXXXtest
+test
+test
+test
+test
+------------------------------------------------
+ubuntu@ip-172-31-13-19:~/gstreamer_samples/remote/relay$ nc -v -u  -p 5009 221.150.237.133 22948                                                                                                               
+Connection to 221.150.237.133 22948 port [udp/*] succeeded!
+test
+test
+test
+test
+test
+
+
+```
 
 * stun-client on ubuntu
   * https://manpages.ubuntu.com/manpages/jammy/man1/stun.1.html
