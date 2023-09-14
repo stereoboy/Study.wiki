@@ -147,3 +147,9 @@ test
   python3 ./udp_client.py 54.193.231.0 5008
   client received: ('54.193.231.0', 5008) b'221.150.237.133:49954' 
   ```
+
+* KLDP Hole Punching 관련글
+  * https://kldp.org/node/140106
+
+* https://stackoverflow.com/questions/75153152/stun-use-external-ip-and-port-to-ping-client
+
