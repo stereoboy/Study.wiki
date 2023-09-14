@@ -128,3 +128,22 @@ test
 * stun-client on ubuntu
   * https://manpages.ubuntu.com/manpages/jammy/man1/stun.1.html
   * https://stackoverflow.com/questions/69501464/python3-getting-external-port-from-stun-server
+
+
+## Hole Punching
+*
+* python-nat-hole-punching
+  * https://github.com/dwoz/python-nat-hole-punching/tree/master
+  ```
+  python3 ./udp_server.py 0.0.0.0 5008
+  2023-09-14 04:35:43,876 - connection from: ('221.150.237.133', 36956)
+  2023-09-14 04:35:45,430 - connection from: ('221.150.237.133', 49954)
+  2023-09-14 04:35:45,431 - server - send client info to: ('221.150.237.133', 36956)
+  2023-09-14 04:35:45,431 - server - send client info to: ('221.150.237.133', 49954)
+  ----------------------------------------------------
+  python3 ./udp_client.py 54.193.231.0 5008
+  client received: ('54.193.231.0', 5008) b'221.150.237.133:36956'
+  ----------------------------------------------------
+  python3 ./udp_client.py 54.193.231.0 5008
+  client received: ('54.193.231.0', 5008) b'221.150.237.133:49954' 
+  ```
