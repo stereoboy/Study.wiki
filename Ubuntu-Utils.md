@@ -63,6 +63,16 @@ root        2380  0.0  0.0   5480  2392 pts/3    R+   05:59   0:00 ps -aux
    2341    2378 pts/5    00:00:00 pulsesrc-audio-
    2341    2379 pts/5    00:00:00 pool-nesfr_vr_r
 ```
+```
+ ps -eLf | grep gst
+wom       185873  185872  185873  0    1  9월18 ?      00:00:11 cscope -dl -f /home/wom/jylee/gstreamer/cscope.out
+wom       284977  228559  284977  1    4 16:53 pts/3    00:00:00 /opt/gst/bin/gst-launch-1.0 -v tcpserversrc host=127.0.0.1 port=5001 ! tcpserversink host=127.0.0.1 port=5002
+wom       284977  228559  284978  0    4 16:53 pts/3    00:00:00 /opt/gst/bin/gst-launch-1.0 -v tcpserversrc host=127.0.0.1 port=5001 ! tcpserversink host=127.0.0.1 port=5002
+wom       284977  228559  284979  0    4 16:53 pts/3    00:00:00 /opt/gst/bin/gst-launch-1.0 -v tcpserversrc host=127.0.0.1 port=5001 ! tcpserversink host=127.0.0.1 port=5002
+wom       284977  228559  284980  0    4 16:53 pts/3    00:00:00 /opt/gst/bin/gst-launch-1.0 -v tcpserversrc host=127.0.0.1 port=5001 ! tcpserversink host=127.0.0.1 port=5002
+
+```
+
 ## `ldconfig` & `/etc/ld.so.conf`
 * https://unix.stackexchange.com/questions/425251/using-ldconfig-and-ld-so-conf-versus-ld-library-path
 * Tools for dynamic library loading
