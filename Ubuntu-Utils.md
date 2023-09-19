@@ -2,10 +2,13 @@
 # Basic Utils
 ## `lsof`
 ```
-lsof -i TCP:22
+sudo lsof -i TCP:22
+[sudo] password for wom: 
 COMMAND    PID USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
+sshd      1184 root    3u  IPv4   34248      0t0  TCP *:ssh (LISTEN)
+sshd      1184 root    4u  IPv6   34250      0t0  TCP *:ssh (LISTEN)
 ssh     282448  wom    3u  IPv4 2684259      0t0  TCP wom:34832->192.168.0.13:ssh (ESTABLISHED)
-
+ssh     285196  wom    3u  IPv4 2700037      0t0  TCP wom:47238->ec2-54-193-231-0.us-west-1.compute.amazonaws.com:ssh (ESTABLISHED)
 ```
 ## gdb
 
