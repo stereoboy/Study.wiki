@@ -1,5 +1,12 @@
 
 # Basic Utils
+## `lsof`
+```
+lsof -i TCP:22
+COMMAND    PID USER   FD   TYPE  DEVICE SIZE/OFF NODE NAME
+ssh     282448  wom    3u  IPv4 2684259      0t0  TCP wom:34832->192.168.0.13:ssh (ESTABLISHED)
+
+```
 ## gdb
 
 ### gdb tui
