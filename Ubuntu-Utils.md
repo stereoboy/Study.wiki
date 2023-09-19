@@ -1,5 +1,15 @@
 
 # Basic Utils
+## gdb
+
+### gdb tui
+```
+gdb -tui --args /opt/gst/bin/gst-launch-1.0 -v  tcpserversrc host=127.0.0.1 port=5001 ! tcpserversink host=127.0.0.1 port=5002
+```
+
+### `gdbgui`
+* https://reverseengineering.stackexchange.com/questions/1392/decent-gui-for-gdb
+### `ddd`
 ## Install Debug Symbol by apt-get
 * https://wiki.ubuntu.com/Debug%20Symbol%20Packages
 ## `locale`
