@@ -1,5 +1,7 @@
 
 # Basic Utils
+## Install Debug Symbol by apt-get
+* https://wiki.ubuntu.com/Debug%20Symbol%20Packages
 ## `locale`
 * https://velog.io/@markyang92/Ubuntu-locale
 
