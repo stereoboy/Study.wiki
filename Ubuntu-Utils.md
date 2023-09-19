@@ -11,7 +11,9 @@ ssh     282448  wom    3u  IPv4 2684259      0t0  TCP wom:34832->192.168.0.13:ss
 ssh     285196  wom    3u  IPv4 2700037      0t0  TCP wom:47238->ec2-54-193-231-0.us-west-1.compute.amazonaws.com:ssh (ESTABLISHED)
 ```
 ## gdb
-
+* up/down on backtrace stack
+  * https://sonseungha.tistory.com/454
+* list
 ### gdb tui
 ```
 gdb -tui --args /opt/gst/bin/gst-launch-1.0 -v  tcpserversrc host=127.0.0.1 port=5001 ! tcpserversink host=127.0.0.1 port=5002
