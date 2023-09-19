@@ -11,8 +11,8 @@
   * https://gstreamer.freedesktop.org/documentation/gstreamer/running.html?gi-language=c
 * Media Types and Properties
   * https://gstreamer.freedesktop.org/documentation/plugin-development/advanced/media-types.html?gi-language=c
-
 * [How many total threads in a given GStreamer pipeline?](https://stackoverflow.com/questions/69521161/how-many-total-threads-in-a-given-gstreamer-pipeline)
+  * https://stackoverflow.com/questions/69521161/how-many-total-threads-in-a-given-gstreamer-pipeline
 ### Open Sourced Sample Codes
 * GStreamer Pipeline Arena (Samples)
   * https://github.com/nicolargo/gstpipelinearena/tree/master
