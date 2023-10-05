@@ -35,6 +35,14 @@ truncate -s 0 /var/log/syslog
 ```
 
 ## Thread Analysis using `ps`
+* https://stackoverflow.com/questions/44622008/use-grep-command-the-way-column-names-would-be-preserved
+```
+$ ps -eTf |  awk 'NR==1{print} /main.py/{print}'
+UID          PID    SPID    PPID  C STIME TTY          TIME CMD
+wom        63003   63003   17808  1 12:57 pts/1    00:00:00 python3 ./main.py
+wom        63004   63004   63003  0 12:57 pts/1    00:00:00 python3 ./main.py
+wom        63107   63107   57979  0 12:58 pts/8    00:00:00 awk NR==1{print} /main.py/{print}
+```
 * https://unixhealthcheck.com/blog?id=465
 ```
 # ps -aux                                                                                                                          
