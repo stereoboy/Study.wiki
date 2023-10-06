@@ -33,3 +33,8 @@ temp = set() temp.add((1, 2))
 ### `Threading`
 
 ### `multiprocessing`
+
+
+## Python Socket with Multiprocessing and Multiplexing
+* https://gist.github.com/micktwomey/606178
+* https://itholic.github.io/python-select/
