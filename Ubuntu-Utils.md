@@ -1,5 +1,30 @@
 
 # Basic Utils
+## `iperf`
+
+```
+$ iperf -s 
+------------------------------------------------------------
+Server listening on TCP port 5001
+TCP window size:  128 KByte (default)
+------------------------------------------------------------
+[  1] local 192.168.0.2 port 5001 connected with 192.168.0.13 port 55978
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-10.0718 sec   272 MBytes   227 Mbits/sec
+```
+```
+$ iperf -c 192.168.0.2
+------------------------------------------------------------
+Client connecting to 192.168.0.2, TCP port 5001
+TCP window size:  162 KByte (default)
+------------------------------------------------------------
+[  3] local 192.168.0.13 port 55978 connected with 192.168.0.2 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  3]  0.0-10.0 sec   272 MBytes   228 Mbits/sec
+
+```
+
+
 ## `lsof`
 ```
 sudo lsof -i TCP:22
