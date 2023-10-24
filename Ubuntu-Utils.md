@@ -1,7 +1,10 @@
 
 # Basic Utils
+## `netcat` `nc`
+* https://stackoverflow.com/questions/40286563/send-udp-to-client-behind-a-nat-using-stun
+* https://unix.stackexchange.com/questions/592086/netcat-nc-getnameinfo-temporary-failure-in-name-resolution
 ## `iperf`
-
+* https://superuser.com/questions/101783/test-the-speed-of-a-local-area-network
 ```
 $ iperf -s 
 ------------------------------------------------------------
