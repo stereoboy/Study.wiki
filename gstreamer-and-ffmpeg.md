@@ -22,6 +22,8 @@
 * https://github.com/3p3r/gst-timestamper/tree/master
 
 ## Gst-Python
+* PyGObject
+  * https://lazka.github.io/pgi-docs/
 * Gst
   * https://lazka.github.io/pgi-docs/Gst-1.0/index.html
 * GLib
