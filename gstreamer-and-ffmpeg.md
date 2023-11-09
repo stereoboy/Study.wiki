@@ -21,7 +21,15 @@
 ### Plugins Samples
 * https://github.com/3p3r/gst-timestamper/tree/master
 
-
+## Gst-Python
+* Gst
+  * https://lazka.github.io/pgi-docs/Gst-1.0/index.html
+* GLib
+  * https://lazka.github.io/pgi-docs/GLib-2.0/index.html#glib-2-0
+* GModule
+  * https://lazka.github.io/pgi-docs/GModule-2.0/index.html#gmodule-2-0
+* GObject
+  * https://lazka.github.io/pgi-docs/GObject-2.0/index.html#gobject-2-0
 ## Tools
 * Web Audio Equalizer
   * https://mp3cut.net/ko/equalizer
