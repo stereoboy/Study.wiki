@@ -16,7 +16,7 @@
 ### Open Sourced Sample Codes
 * GStreamer Pipeline Arena (Samples)
   * https://github.com/nicolargo/gstpipelinearena/tree/master
-* 
+* gstreamer-cheat-sheet
   * https://github.com/matthew1000/gstreamer-cheat-sheet
 ### Plugins Samples
 * https://github.com/3p3r/gst-timestamper/tree/master
@@ -32,6 +32,18 @@
   * https://lazka.github.io/pgi-docs/#GModule-2.0
 * GObject
   * https://lazka.github.io/pgi-docs/#GObject-2.0
+### PyGObject
+* https://pygobject.readthedocs.io/en/latest/
+* GTK
+  * https://docs.gtk.org/
+  * GLib-2.0
+    * https://docs.gtk.org/glib/
+  * GModule-2.0
+    * https://docs.gtk.org/gmodule/
+  * GObject-2.0
+    * https://docs.gtk.org/gobject/
+  * Gio-2.0
+    * https://docs.gtk.org/gio/
 ## Tools
 * Web Audio Equalizer
   * https://mp3cut.net/ko/equalizer
