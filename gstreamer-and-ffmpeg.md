@@ -25,6 +25,7 @@
 * PyGObject
   * https://lazka.github.io/pgi-docs/
 * Gst
+  * https://lazka.github.io/pgi-docs/#Gst-1.0
   * https://lazka.github.io/pgi-docs/Gst-1.0/index.html
 * GLib
   * https://lazka.github.io/pgi-docs/GLib-2.0/index.html#glib-2-0
