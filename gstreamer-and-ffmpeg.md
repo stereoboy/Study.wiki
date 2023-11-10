@@ -18,6 +18,8 @@
   * https://github.com/nicolargo/gstpipelinearena/tree/master
 * gstreamer-cheat-sheet
   * https://github.com/matthew1000/gstreamer-cheat-sheet
+* [Gstreamer Pipeline Samples](https://gist.github.com/liviaerxin/bb34725037fd04afa76ef9252c2ee875#gstreamer-pipeline-samples)
+  * https://gist.github.com/liviaerxin/bb34725037fd04afa76ef9252c2ee875#file-gstreamer_pipeline_samples-md
 ### Plugins Samples
 * https://github.com/3p3r/gst-timestamper/tree/master
 
