@@ -9,7 +9,9 @@
   * ROS2 DDS QOS
     * https://velog.io/@katinon/ROS2-ROS-2%EC%9D%98-DDS%EC%99%80-QoS
   * Remapping Names: https://design.ros2.org/articles/static_remapping.html
-  * ROS2 middleware interface: https://design.ros2.org/articles/ros_middleware_interface.html  
+  * ROS2 middleware interface: https://design.ros2.org/articles/ros_middleware_interface.html
+* ROS2 Launch
+  * https://github.com/ros2/launch/blob/galactic/launch/doc/source/architecture.rst
 ### Offical Examples
 * https://github.com/ros2/example_interfaces
 * https://github.com/ros2/examples
