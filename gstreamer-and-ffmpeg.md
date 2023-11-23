@@ -22,6 +22,8 @@
   * https://gist.github.com/liviaerxin/bb34725037fd04afa76ef9252c2ee875#file-gstreamer_pipeline_samples-md
 * Python Example
   * https://github.com/TheImagingSource/tiscamera/tree/master/examples/python
+  * https://github.com/google-coral/examples-camera/blob/master/gstreamer/gstreamer.py
+  * https://github.com/makepluscode/gstreamer-examples-python
 
 ### Plugins Samples
 * https://github.com/3p3r/gst-timestamper/tree/master
@@ -29,9 +31,6 @@
 * https://mathieuduponchelle.github.io/2018-02-01-Python-Elements.html
 * https://mathieuduponchelle.github.io/2018-02-15-Python-Elements-2.html
 
-## Python Samples
-* https://github.com/google-coral/examples-camera/blob/master/gstreamer/gstreamer.py
-* https://github.com/makepluscode/gstreamer-examples-python
 ## Gst-Python
 * PyGObject
   * https://lazka.github.io/pgi-docs/
