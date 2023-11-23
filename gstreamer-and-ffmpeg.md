@@ -28,6 +28,10 @@
 ### Element Samples
 * https://mathieuduponchelle.github.io/2018-02-01-Python-Elements.html
 * https://mathieuduponchelle.github.io/2018-02-15-Python-Elements-2.html
+
+## Python Samples
+* https://github.com/google-coral/examples-camera/blob/master/gstreamer/gstreamer.py
+* https://github.com/makepluscode/gstreamer-examples-python
 ## Gst-Python
 * PyGObject
   * https://lazka.github.io/pgi-docs/
