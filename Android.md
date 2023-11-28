@@ -1,4 +1,4 @@
-### My Examples
+### Samples
 * gst-tools-android
   * https://github.com/stereoboy/gst-tools-android/wiki
 * gst-docs
