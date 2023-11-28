@@ -29,10 +29,47 @@ export JAVA_HOME=/usr/lib/jvm/java-17-oracle/
 ```
 
 ### BUild on command line
-* 
+####
+
+Android
 ```
-gradlew -q projects
+gstreamer_samples/android (main)$ ./gradlew :stereo-video-udp:tasks --all
+
+
+
+```
+
+```
+gstreamer_samples/android (main)$ ./gradlew :stereo-video-udp:clean
+
+
+
+```
+
+```
+gstreamer_samples/android (main)$ ./gradlew :stereo-video-udp:build
+
 ```
 ```
+gstreamer_samples/android (main)$ ./gradlew :stereo-video-udp:externalNativeBuildDebug
+
+```
+```
+gstreamer_samples/android (main)$ ./gradlew :stereo-video-udp:generateJsonModelDebug --rerun-tasks
+
+> Task :stereo-video-udp:generateJsonModelDebug
+External native generate JSON debug: starting JSON generation
+External native generate JSON debug: using platform version 21 for ABI X86_64 and min SDK version 21
+External native generate JSON debug: JSON '/home/rofox/work/gstreamer_samples/android/stereo-video-udp/.externalNativeBuild/ndkBuild/debug/x86_64/android_gradle_build.json' was up-to-date
+External native generate JSON debug: using platform version 21 for ABI X86 and min SDK version 21
+External native generate JSON debug: JSON '/home/rofox/work/gstreamer_samples/android/stereo-video-udp/.externalNativeBuild/ndkBuild/debug/x86/android_gradle_build.json' was up-to-date
+External native generate JSON debug: using platform version 21 for ABI ARMEABI_V7A and min SDK version 21
+External native generate JSON debug: JSON '/home/rofox/work/gstreamer_samples/android/stereo-video-udp/.externalNativeBuild/ndkBuild/debug/armeabi-v7a/android_gradle_build.json' was up-to-date
+External native generate JSON debug: using platform version 21 for ABI ARM64_V8A and min SDK version 21
+External native generate JSON debug: JSON '/home/rofox/work/gstreamer_samples/android/stereo-video-udp/.externalNativeBuild/ndkBuild/debug/arm64-v8a/android_gradle_build.json' was up-to-date
+External native generate JSON debug: JSON generation completed without problems
+
+BUILD SUCCESSFUL in 0s
+2 actionable tasks: 2 executed
 
 ```
