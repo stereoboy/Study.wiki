@@ -1,3 +1,11 @@
+### My Examples
+* gst-tools-android
+  * https://github.com/stereoboy/gst-tools-android/wiki
+* gst-docs
+  * https://github.com/stereoboy/gst-docs/wiki/
+* gstreamer_samples/android
+  * https://github.com/stereoboy/gstreamer_samples/wiki/Android
+
 ### Java Setup
 * Oracle Java install
   * https://www.cherryservers.com/blog/how-to-install-java-on-ubuntu
