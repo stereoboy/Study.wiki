@@ -19,3 +19,12 @@ There are 3 choices for the alternative java (providing /usr/bin/java).
 ```
 export JAVA_HOME=/usr/lib/jvm/java-17-oracle/
 ```
+
+### BUild on command line
+* 
+```
+gradlew -q projects
+```
+```
+
+```
