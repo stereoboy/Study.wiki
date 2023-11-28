@@ -72,3 +72,13 @@ BUILD SUCCESSFUL in 0s
 2 actionable tasks: 2 executed
 
 ```
+### Edit `build.gradle`
+
+*https://stackoverflow.com/questions/40878923/in-gradle-how-to-print-out-a-message-in-the-console-event-log
+
+```
+gradlew --debug
+```
+```
+gradlew --info
+```
