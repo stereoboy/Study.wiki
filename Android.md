@@ -7,6 +7,7 @@
   * https://github.com/stereoboy/gstreamer_samples/wiki/Android
 
 ### Java Setup
+* reference: https://developer.android.com/build/jdks
 * Oracle Java install
   * https://www.cherryservers.com/blog/how-to-install-java-on-ubuntu
 * OpenJDK Install
