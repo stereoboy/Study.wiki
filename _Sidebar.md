@@ -10,7 +10,9 @@
 - [[DevOps]]
 #### Robot
 - [[ROS2]]
-- [[ROS2 - Network]] 
+- [[ROS2 - Network]]
+#### Mobile
+- [[Android]] 
 #### HW - Dev Kit
 - [[Jetson Nano]]
 - [[Arduino]]
