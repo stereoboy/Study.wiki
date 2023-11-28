@@ -30,9 +30,7 @@ export JAVA_HOME=/usr/lib/jvm/java-17-oracle/
 ```
 
 ### BUild on command line
-####
-
-Android
+* https://developer.android.com/build/building-cmdline
 ```
 gstreamer_samples/android (main)$ ./gradlew :stereo-video-udp:tasks --all
 
