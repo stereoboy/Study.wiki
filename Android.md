@@ -82,3 +82,8 @@ gradlew --debug
 ```
 gradlew --info
 ```
+## Utils
+
+### taskTree visualizer
+- https://stackoverflow.com/questions/10422054/is-there-a-way-to-list-task-dependencies-in-gradle
+- https://plugins.gradle.org/plugin/com.dorongold.task-tree/1.5
