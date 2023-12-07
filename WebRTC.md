@@ -33,6 +33,11 @@
 ### Lectures
 * Practical WebRTC: A Complete WebRTC Bootcamp for Beginners [Video]
   * https://www.packtpub.com/product/practical-webrtc-a-complete-webrtc-bootcamp-for-beginners-video/9781801810012
+
+* WebRTC Crash Course
+
+  [<img src="https://img.youtube.com/vi/FExZvpVvYxA/0.jpg" alt="drawing" width="480"/>](https://youtu.be/FExZvpVvYxA)
+
 * WebRTC Tutorial - How does WebRTC work?
 
   [<img src="https://img.youtube.com/vi/2Z2PDsqgJP8/0.jpg" alt="drawing" width="480"/>](https://youtu.be/2Z2PDsqgJP8)
