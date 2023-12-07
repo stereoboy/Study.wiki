@@ -42,11 +42,11 @@
   
   [<img src="https://img.youtube.com/vi/oxFr7we3LC8/0.jpg" alt="drawing" width="480"/>](https://youtu.be/oxFr7we3LC8)
 
-* WebRTC PeerJS
+* WebRTC PeerJS: How To Create A Video Chat App With WebRTC
 
-  [<img src="https://img.youtube.com/vi/DvlyzDZDEq4/0.jpg" alt="drawing" width="480"/>](https://youtu.be/DvlyzDZDEq4)
+  [<img src="https://img.youtube.com/vi/DvlyzDZDEq4/1.jpg" alt="drawing" width="480"/>](https://youtu.be/DvlyzDZDEq4)
 
-  https://www.youtube.com/watch?v=DvlyzDZDEq4&t=145s
+  * https://www.youtube.com/watch?v=DvlyzDZDEq4&t=145s
   * https://github.com/nodesource/distributions#installation-instructions
   * https://peerjs.com/
   * https://github.com/peers/peerjs-server
