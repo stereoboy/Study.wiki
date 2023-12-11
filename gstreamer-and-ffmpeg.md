@@ -22,7 +22,8 @@
   * https://gist.github.com/liviaerxin/bb34725037fd04afa76ef9252c2ee875#file-gstreamer_pipeline_samples-md
 * Python Example
   * https://github.com/TheImagingSource/tiscamera/tree/master/examples/python
-  * https://github.com/google-coral/examples-camera/blob/master/gstreamer/gstreamer.py
+  * Google Coral
+    * https://github.com/google-coral/examples-camera/blob/master/gstreamer/gstreamer.py
   * https://github.com/makepluscode/gstreamer-examples-python
 
 ### Plugins Samples
