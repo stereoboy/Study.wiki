@@ -56,11 +56,11 @@
 - [[Tmux]]
 - [[GLib GTK]]
 #### Web & Network
-- [Web](https://github.com/stereoboy/webserver_samples/wiki)
+- [WebServer](https://github.com/stereoboy/webserver_samples/wiki)
+- [Frontend](https://github.com/stereoboy/frontend_samples/wiki)
 - [Socket, Network Performance](https://github.com/stereoboy/network_samples/wiki) 
 - [Android Socket Cpp](https://github.com/stereoboy/network-android/wiki)
 - [[WiFi]]
-- [[Frontend]]
 #### Video Streaming
 - [[gstreamer and ffmpeg]]
   - [[issues]]
