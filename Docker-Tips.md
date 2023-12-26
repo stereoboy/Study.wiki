@@ -1,3 +1,9 @@
+## check my container network ip
+* https://stackoverflow.com/questions/43904562/docker-how-to-find-the-network-my-container-is-in
+```
+docker inspect <container_name> -f "{{json .NetworkSettings.Networks }}"
+```
+
 ## Docker Build with Dockerfile
 ### DEBIAN_FRONTEND
 #### Reference
