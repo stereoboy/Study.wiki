@@ -32,6 +32,11 @@
 * https://mathieuduponchelle.github.io/2018-02-01-Python-Elements.html
 * https://mathieuduponchelle.github.io/2018-02-15-Python-Elements-2.html
 
+## NVIDIA DeepStream
+* NVIDIA Metropolis Documentation Archive
+  * https://docs.nvidia.com/metropolis/deepstream-archive.html
+* Install for Jetson/Ubuntu
+  * https://docs.nvidia.com/metropolis/deepstream/5.0/dev-guide/index.html#page/DeepStream_Development_Guide/deepstream_quick_start.html
 ## Gst-Python
 * PyGObject
   * https://lazka.github.io/pgi-docs/
