@@ -33,6 +33,8 @@
 * https://mathieuduponchelle.github.io/2018-02-15-Python-Elements-2.html
 
 ## NVIDIA DeepStream
+* Getting Started with NVIDIA DeepStream-5.0
+  * [Getting Started with NVIDIA DeepStream-5.0](https://medium.com/analytics-vidhya/getting-started-with-nvidia-deepstream-5-0-8a05d061c4ee)
 * NVIDIA Metropolis Documentation Archive
   * https://docs.nvidia.com/metropolis/deepstream-archive.html
 * Install for Jetson/Ubuntu
