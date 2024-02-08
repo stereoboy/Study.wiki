@@ -38,6 +38,7 @@
 - [[Ubuntu Utils]]
   - [[Shared Memory]]
   - [[Network Setup]]
+  - [[Networkk WiFi-Direct]]
   - [[rsyslog]]
   - [[ssh forwarding]]
   - [[Systemd Service]]
