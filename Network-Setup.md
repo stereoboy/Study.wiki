@@ -66,6 +66,36 @@ default via 192.168.0.1 dev wlp5s0 proto dhcp metric 600
 192.168.0.0/24 dev wlp5s0 proto kernel scope link src 192.168.0.2 metric 600 
 192.168.122.0/24 dev virbr0 proto kernel scope link src 192.168.122.1 linkdown 
 ```
+```
+$ sudo ip link
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: dummy0: <BROADCAST,NOARP> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
+    link/ether ae:76:00:05:ee:22 brd ff:ff:ff:ff:ff:ff
+3: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1466 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 48:b0:2d:a4:f7:f0 brd ff:ff:ff:ff:ff:ff
+4: wlan0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DORMANT group default qlen 1000
+    link/ether 90:e8:68:bc:70:91 brd ff:ff:ff:ff:ff:ff
+    altname wlP1p1s0
+5: l4tbr0: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
+    link/ether 1e:67:38:9a:63:79 brd ff:ff:ff:ff:ff:ff
+6: rndis0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc pfifo_fast master l4tbr0 state DOWN mode DEFAULT group default qlen 1000
+    link/ether 1e:67:38:9a:63:79 brd ff:ff:ff:ff:ff:ff
+7: usb0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc pfifo_fast master l4tbr0 state DOWN mode DEFAULT group default qlen 1000
+    link/ether 1e:67:38:9a:63:7b brd ff:ff:ff:ff:ff:ff
+8: wlan1: <BROADCAST,MULTICAST> mtu 1500 qdisc mq state DOWN mode DORMANT group default qlen 1000
+    link/ether 58:86:94:f3:1c:0c brd ff:ff:ff:ff:ff:ff
+9: can0: <NOARP,UP,LOWER_UP,ECHO> mtu 72 qdisc pfifo_fast state UP mode DEFAULT group default qlen 10
+    link/can 
+10: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN mode DEFAULT group default 
+    link/ether 02:42:94:84:57:56 brd ff:ff:ff:ff:ff:ff
+11: can1: <NOARP,UP,LOWER_UP,ECHO> mtu 16 qdisc pfifo_fast state UP mode DEFAULT group default qlen 10
+    link/can 
+```
+```
+ sudo ip link set wlan1 down
+```
+
 ## `lshw`
 * https://askubuntu.com/questions/1131018/change-phy-index-of-wireless-devices
 ```
