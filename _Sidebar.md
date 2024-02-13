@@ -57,6 +57,7 @@
   - [[AWS Cli]]
 - [[Tmux]]
 - [[GLib GTK]]
+- [[Doxygen]]
 #### Web & Network
 - [WebServer](https://github.com/stereoboy/webserver_samples/wiki)
 - [Frontend](https://github.com/stereoboy/frontend_samples/wiki)
