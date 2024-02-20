@@ -5,7 +5,13 @@
   ```
   amixer -D pulse sset Master 70%
   ```
-
+* How To Change Default Audio Device on Ubuntu via Command Line
+  * https://devicetests.com/change-audio-device-ubuntu-command-line
+## GUI Tool `pavucontrol` for control Pulse Audio Sound Server
+* https://devicetests.com/change-audio-device-ubuntu-command-line
+```
+sudo apt-get install pavucontrol
+```
 ## Alsamixer
 [<img src="https://img.youtube.com/vi/5432YL29twA/0.jpg" alt="drawing" width="320"/>](https://youtu.be/5432YL29twA)
 ```
