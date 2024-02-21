@@ -75,7 +75,7 @@
     - [[gstreamer android tutorials 1.19.2]]
 - [[gstreamer with RTSP]]
 - [[WebRTC]]
-  - * [WebRTC GStreamer](https://github.com/stereoboy/gstreamer_samples/wiki/WebRTC-Examples)
+  - [WebRTC GStreamer](https://github.com/stereoboy/gstreamer_samples/wiki/WebRTC-Examples)
 - [[UV4L]]
 #### 3Ds
 - [[UE4 Tips]]
