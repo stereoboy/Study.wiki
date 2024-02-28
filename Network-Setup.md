@@ -401,7 +401,7 @@ function turn_on_wifi_NESFRVR_5G() {
         nmcli connection modify NESFRVR_5G \
           802-11-wireless.mac-address 58:86:94:f3:1c:48 \
           802-11-wireless-security.key-mgmt wpa-psk \
-          802-11-wireless-security.psk i5jDBJ^x \
+          802-11-wireless-security.psk XXXXXXXX \
           802-11-wireless.hidden yes && \
         nmcli connection up NESFRVR_5G
         return $?
