@@ -229,7 +229,12 @@ BSS 70:5d:cc:d4:38:9b(on wlan1) -- associated
 
 ## `nmcli` Manual
 * https://people.freedesktop.org/~lkundrak/nm-docs/nmcli-examples.html
-
+* https://askubuntu.com/questions/597116/how-to-disable-wireless-from-command-line
+```
+nmcli ratio wifi     //show current status
+nmcli radio wifi off //disable
+nmcli radio wifi on  //enable
+```
 ```
 wom@nesfr4:~$ nmcli device wifi 
 IN-USE  BSSID              SSID                         MODE   CHAN  RATE        SIGNAL  BARS  SECURITY  
