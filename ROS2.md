@@ -20,8 +20,6 @@
   * https://github.com/ros2/examples
     * https://github.com/ros2/examples/blob/master/rclpy/actions/minimal_action_server/examples_rclpy_minimal_action_server/server.py
   * https://github.com/ros2/rcl_interfaces/tree/galactic
-* ROS2 Action Demos
-  * https://github.com/ros2/demos/blob/humble/action_tutorials/action_tutorials_cpp/src/fibonacci_action_client.cpp
 ```
 ros2 action send_goal --feedback fibonacci example_interfaces/action/Fibonacci "{order: 10}"
 ```
@@ -45,7 +43,8 @@ ros2 run examples_rclpy_minimal_action_server server
   * https://docs.ros2.org/galactic/api/rclpy/api/actions.html
 * `send_goal` Command Tool Source
   * https://github.com/ros2/ros2cli/blob/galactic/ros2action/ros2action/verb/send_goal.py
-
+* ROS2 Action Demos
+  * https://github.com/ros2/demos/blob/humble/action_tutorials/action_tutorials_cpp/src/fibonacci_action_client.cpp
 ### Tutorials
 * Official basic tutorials: https://docs.ros.org/en/humble/Tutorials.html
   * https://github.com/ros/ros_tutorials/tree/humble
