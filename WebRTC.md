@@ -136,7 +136,89 @@ test
 * stun-client on ubuntu
   * https://manpages.ubuntu.com/manpages/jammy/man1/stun.1.html
   * https://stackoverflow.com/questions/69501464/python3-getting-external-port-from-stun-server
+```
+sudo apt-get install stun-client
+...
+stun stun.l.google.com:19302  0 -v
+STUN client version 0.97
+running test number 0
+Opened port 28039 with fd 3
+Opened port 28040 with fd 4
+Encoding stun message: 
+Encoding ChangeRequest: 0
 
+About to send msg of len 28 to 172.217.213.127:19302
+Encoding stun message: 
+Encoding ChangeRequest: 4
+
+About to send msg of len 28 to 172.217.213.127:19302
+Encoding stun message: 
+Encoding ChangeRequest: 2
+
+About to send msg of len 28 to 172.217.213.127:19302
+Received stun message: 32 bytes
+MappedAddress = 211.210.70.216:28039
+Received message of type 257  id=1
+Encoding stun message: 
+Encoding ChangeRequest: 4
+
+About to send msg of len 28 to 172.217.213.127:19302
+Encoding stun message: 
+Encoding ChangeRequest: 2
+
+About to send msg of len 28 to 172.217.213.127:19302
+Encoding stun message: 
+Encoding ChangeRequest: 0
+
+About to send msg of len 28 to 211.210.70.216:28039
+Received stun message: 32 bytes
+MappedAddress = 211.210.70.216:28040
+Received message of type 257  id=2
+Received stun message: 32 bytes
+MappedAddress = 211.210.70.216:28040
+Received message of type 257  id=3
+Received stun message: 32 bytes
+MappedAddress = 211.210.70.216:28040
+Received message of type 257  id=2
+Received stun message: 32 bytes
+MappedAddress = 211.210.70.216:28040
+Received message of type 257  id=3
+Encoding stun message: 
+Encoding ChangeRequest: 0
+
+About to send msg of len 28 to 211.210.70.216:28039
+Encoding stun message: 
+Encoding ChangeRequest: 0
+
+About to send msg of len 28 to 211.210.70.216:28039
+Encoding stun message: 
+Encoding ChangeRequest: 0
+
+About to send msg of len 28 to 211.210.70.216:28039
+Encoding stun message: 
+Encoding ChangeRequest: 0
+
+About to send msg of len 28 to 211.210.70.216:28039
+Encoding stun message: 
+Encoding ChangeRequest: 0
+
+About to send msg of len 28 to 211.210.70.216:28039
+Encoding stun message: 
+Encoding ChangeRequest: 0
+
+About to send msg of len 28 to 211.210.70.216:28039
+test I = 1
+test II = 1
+test III = 1
+test I(2) = 0
+is nat  = 1
+mapped IP same = 1
+hairpin = 0
+preserver port = 1
+Primary: Independent Mapping, Independent Filter, preserves ports, no hairpin	
+Return value is 0x000013
+
+```
 
 ## Hole Punching
 *
