@@ -1,3 +1,17 @@
+## Docker Compose
+* DB Docker
+  * https://hub.docker.com/_/mongo
+* Docker Compose References
+  * https://docs.docker.com/compose/  
+  * https://seosh817.tistory.com/387#google_vignette
+  * Docker Network Setup
+    * https://www.daleseo.com/docker-networks/
+  *  [How to connect to mongodb as a docker image from another container app](https://stackoverflow.com/questions/48058658/how-to-connect-to-mongodb-as-a-docker-image-from-another-container-app)
+
+#### Defining your multi-container application with docker-compose.yml
+  * https://learn.microsoft.com/ko-kr/dotnet/architecture/microservices/multi-container-microservice-net-applications/multi-container-applications-docker-compose
+
+
 ## Find my container's network ip
 * https://stackoverflow.com/questions/43904562/docker-how-to-find-the-network-my-container-is-in
 ```
