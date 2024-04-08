@@ -18,6 +18,7 @@
 ### Developer Blogs
 * Get started with WebRTC
   * https://web.dev/articles/webrtc-basics
+  * https://web.dev/articles/webrtc-infrastructure
 
 * WebRTC Fundamentals
   * https://developer.ridgerun.com/wiki/index.php/GstWebRTC_-_WebRTC_Fundamentals
