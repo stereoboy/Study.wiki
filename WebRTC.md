@@ -12,7 +12,13 @@
   * https://developer.mozilla.org/ko/docs/Web/API/WebRTC_API
 * WOWZA
   * https://www.wowza.com/blog/webrtc-signaling-servers
+* Kurento
+  * https://doc-kurento.readthedocs.io/en/latest/
+
 ### Developer Blogs
+* WebRTC Fundamentals
+  * https://developer.ridgerun.com/wiki/index.php/GstWebRTC_-_WebRTC_Fundamentals
+
 * WebRTC Developer's Pages
   * https://github.com/webrtcHacks
   * https://webrtchacks.com/
