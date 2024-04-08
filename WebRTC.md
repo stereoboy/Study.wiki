@@ -16,6 +16,9 @@
   * https://doc-kurento.readthedocs.io/en/latest/
 
 ### Developer Blogs
+* Get started with WebRTC
+  * https://web.dev/articles/webrtc-basics
+
 * WebRTC Fundamentals
   * https://developer.ridgerun.com/wiki/index.php/GstWebRTC_-_WebRTC_Fundamentals
 
