@@ -43,6 +43,12 @@
 * Practical WebRTC: A Complete WebRTC Bootcamp for Beginners [Video]
   * https://www.packtpub.com/product/practical-webrtc-a-complete-webrtc-bootcamp-for-beginners-video/9781801810012
 
+* WebRTC and VoIP WebRTC.Ventures course
+
+  [<img src="https://img.youtube.com/vi/QJMM758oCYk/0.jpg" alt="drawing" width="480"/>](https://youtu.be/QJMM758oCYk)
+
+    * https://www.youtube.com/playlist?list=PLayYqdnyegt0qX8EfEGExxZF3DxkyA1Dj
+
 * WebRTC Crash Course
 
   [<img src="https://img.youtube.com/vi/FExZvpVvYxA/0.jpg" alt="drawing" width="480"/>](https://youtu.be/FExZvpVvYxA)
