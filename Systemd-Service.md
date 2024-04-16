@@ -30,7 +30,7 @@
   * https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/systemd-network-targets-and-services_configuring-and-managing-networking#doc-wrapper
 ### Network Configuration Synchronization Points
 * Network connectivity has been estabilished
-  * https://systemd.io/NETWORK_ONLINE/
+  * https://systemd.io/NETWORK_ONLINE
 * Running Services After the Network is up
   * https://www.freedesktop.org/wiki/Software/systemd/NetworkTarget/
 * [Saving 2 min by disabling Systemd-networkd-wait-online.service](https://forum.garudalinux.org/t/saving-2-min-by-disabling-systemd-networkd-wait-online-service/8978)
