@@ -2,6 +2,8 @@
 * Official WebSite: System and Service Manager
   * https://systemd.io/
   * Old Version: https://www.freedesktop.org/wiki/Software/systemd/
+* SUSE Linux Systemd Document
+  * https://documentation.suse.com/smart/systems-management/html/systemd-basics/index.html
 * Systemd Essentials: Working with Services, Units, and the Journal
   * https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal
 * How To Use Systemctl to Manage Systemd Services and Units
