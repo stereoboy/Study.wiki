@@ -91,7 +91,7 @@ sudo vi /etc/sudoers
 username ALL = (ALL) ALL 
 ```
 
-* access as user_name: `docker exec -it --user $(id -u):$(id -g)`
+* access as user_name: `docker exec -it --user $(id -u):$(id -g)` <container_name> /bin/bash`
 
 ## Use GUI
 
