@@ -1,4 +1,15 @@
-## Tips
+# Tips
+## Splitting a subfolder out into a new repository 
+* https://docs.github.com/en/get-started/using-git/splitting-a-subfolder-out-into-a-new-repository
+* [git-filter-repo](https://github.com/newren/git-filter-repo)
+```
+sudo apt-get install git-filter-repo
+
+git filter-repo --subdirectory-filter FOLDER-NAME
+# Filter the specific branch by using a single sub-directory as the root for the new repository
+```
+
+## Follow history of renamed files
 ```
 git log --follow -p // follow history of renamed files
 ```
