@@ -5,6 +5,9 @@
 * Official Site
   * https://webrtc.org/
   * https://www.linux-projects.org/uv4l/tutorials/turn-mjpeg-stream-into-camera/
+* World Wide Web Consortium
+  * WebRTC: Real-Time Communication in Browsers [W3C Recommendation](https://www.w3.org/standards/types#REC)
+    * https://www.w3.org/TR/webrtc/
 * WebRTC Samples
   * https://webrtc.github.io/samples
 
