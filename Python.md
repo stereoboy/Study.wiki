@@ -23,6 +23,8 @@
 * python websocket recv timeout
   - https://iqcode.com/code/python/python-websocket-recv-timeout
 
+### `paramiko`
+* https://wikidocs.net/188625
 
 ## Regular Expressions
 ```sh
