@@ -30,11 +30,12 @@
 - Embedded Linux
   - [[NVIDIA Jetson]]
 - [[Network Devices]]
-#### Tips
+#### Programming Language
 - [[Build Debian Package]]
 - [[Git Tips]]
 - [[Python]]
 - [[CPP]]
+#### Tips
 - [[Ubuntu Utils]]
   - [[Shared Memory]]
   - [[Network Setup]]
