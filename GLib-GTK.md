@@ -4,6 +4,8 @@
 * https://docs.gtk.org/glib/compiling.html
 
 * https://cpp.hotexamples.com/examples/-/-/g_socket_create_source/cpp-g_socket_create_source-function-examples.html
+### GTK3 C++
+* https://docs.gtk.org/gtk3/getting_started.html
 
 ### Python
 #### Tutorial
