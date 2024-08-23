@@ -5,7 +5,11 @@
 ## Boot Repair
 * https://help.ubuntu.com/community/Boot-Repair
 
-
+## coredump
+* https://blog.meinside.dev/Where-are-my-Core-Dump-Files/
+```
+sudo apt-get install systemd-coredump
+```
 ## `netcat` `nc`
 * https://stackoverflow.com/questions/40286563/send-udp-to-client-behind-a-nat-using-stun
 * https://unix.stackexchange.com/questions/592086/netcat-nc-getnameinfo-temporary-failure-in-name-resolution
