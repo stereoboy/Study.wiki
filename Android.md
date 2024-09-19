@@ -5,6 +5,20 @@
   * https://developer.android.com/build/releases/past-releases
 * MVN Repository Version History
   * https://mvnrepository.com/artifact/com.android.tools.build/gradle
+```bash
+$ adb shell getprop ro.build.version.release
+13
+$ adb shell getprop ro.build.version.sdk
+33
+$ adb shell getprop
+[aaudio.hw_burst_min_usec]: [2000]
+[aaudio.mmap_exclusive_policy]: [1]
+...
+
+```
+
+* Android ADB commands to get the device properties
+  * https://stackoverflow.com/questions/21099301/android-adb-commands-to-get-the-device-properties
 
 ## Samples
 * gst-tools-android
