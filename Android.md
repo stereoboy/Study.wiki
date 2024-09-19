@@ -1,10 +1,14 @@
-## Android Setup
+## Android Revision History
 * [Android API Levels](https://apilevels.com/)
   * https://apilevels.com/
 * Android Gradle Plugin History for Compatibility
   * https://developer.android.com/build/releases/past-releases
 * MVN Repository Version History
   * https://mvnrepository.com/artifact/com.android.tools.build/gradle
+* NDK
+  * https://github.com/android/ndk/wiki/Changelog-r21
+  * https://github.com/android/ndk
+  * https://github.com/android/ndk/wiki/Unsupported-Downloads
 ```bash
 $ adb shell getprop ro.build.version.release
 13
