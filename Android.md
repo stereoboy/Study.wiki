@@ -1,7 +1,10 @@
 ## Android Setup
-### [Android API Levels](https://apilevels.com/)
-* https://apilevels.com/
-
+* [Android API Levels](https://apilevels.com/)
+  * https://apilevels.com/
+* Android Gradle Plugin History for Compatibility
+  * https://developer.android.com/build/releases/past-releases
+* MVN Repository Version History
+  * https://mvnrepository.com/artifact/com.android.tools.build/gradle
 
 ## Samples
 * gst-tools-android
