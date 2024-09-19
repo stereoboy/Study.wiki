@@ -1,3 +1,7 @@
+
+## NDK Official Samples
+* https://github.com/android/ndk-samples
+
 ## Android Revision History
 * [Android API Levels](https://apilevels.com/)
   * https://apilevels.com/
@@ -7,7 +11,8 @@
   * https://mvnrepository.com/artifact/com.android.tools.build/gradle
 * NDK
   * NDK Github
-    * * https://github.com/android/ndk
+    * https://github.com/android/ndk
+
   * NDK Changelog Archive
     * https://github.com/android/ndk/wiki/Changelog-r21
   * Revision History
