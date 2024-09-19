@@ -6,9 +6,14 @@
 * MVN Repository Version History
   * https://mvnrepository.com/artifact/com.android.tools.build/gradle
 * NDK
-  * https://github.com/android/ndk/wiki/Changelog-r21
-  * https://github.com/android/ndk
-  * https://github.com/android/ndk/wiki/Unsupported-Downloads
+  * NDK Github
+    * * https://github.com/android/ndk
+  * NDK Changelog Archive
+    * https://github.com/android/ndk/wiki/Changelog-r21
+  * Revision History
+    * https://github.com/android/ndk/wiki/Unsupported-Downloads
+  * Check Compatibility with Gradle, AGP, SDK Build Tools
+   * https://developer.android.com/build/releases/past-releases/agp-4-2-0-release-notes
 ```bash
 $ adb shell getprop ro.build.version.release
 13
