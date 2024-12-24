@@ -37,6 +37,7 @@
 - [[Python]]
 - [[CPP]]
 #### Tips
+- [[Ubuntu Setup]]
 - [[Ubuntu Utils]]
   - [[Shared Memory]]
   - [[Network Setup]]
