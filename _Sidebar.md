@@ -81,6 +81,9 @@
   - [WebRTC GStreamer](https://github.com/stereoboy/gstreamer_samples/wiki/WebRTC-Examples)
 - [[UV4L]]
 #### 3Ds
+- [[OpenXR]]
+  - [OpenXR SDK](https://github.com/stereoboy/OpenXR-SDK-Source/wiki)
+  - [Meta OpenXR SDK](https://github.com/stereoboy/Meta-OpenXR-SDK/wiki)
 - [[UE4 Tips]]
 - [[Blender]]
 - [[Build UE4 Vehicle]]
