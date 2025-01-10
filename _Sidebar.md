@@ -82,7 +82,8 @@
 - [[UV4L]]
 #### 3Ds
 - [[OpenXR]]
-  - [OpenXR SDK](https://github.com/stereoboy/OpenXR-SDK-Source/wiki)
+  - [OpenXR SDK](https://github.com/KhronosGroup/OpenXR-SDK)
+  - [OpenXR SDK Source](https://github.com/stereoboy/OpenXR-SDK-Source/wiki)
   - [Meta OpenXR SDK](https://github.com/stereoboy/Meta-OpenXR-SDK/wiki)
 - [[UE4 Tips]]
 - [[Blender]]
