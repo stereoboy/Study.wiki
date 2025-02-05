@@ -1,6 +1,9 @@
 
 # Basic Utils
 
+## NFS
+* https://dongle94.github.io/ubuntu/ubuntu-nfs-setting/
+
 
 ## Boot Repair
 * https://help.ubuntu.com/community/Boot-Repair
