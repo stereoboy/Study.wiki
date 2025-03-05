@@ -1,3 +1,33 @@
+### FastDDS
+* https://robotics.stackexchange.com/questions/102329/limit-ros-traffic-to-specific-network-interface
+
+```
+export FASTRTPS_DEFAULT_PROFILES_FILE=/work/fastdds.xml
+```
+* `fastdds.xml`
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<profiles xmlns="http://www.eprosima.com/">
+        <transport_descriptors>
+                <transport_descriptor>
+                        <transport_id>CustomTcpTransportWhitelistAddress</transport_id>
+                        <type>UDPv4</type>
+                        <interfaceWhiteList>
+                                <address>192.168.2.2</address>
+                        </interfaceWhiteList>
+                </transport_descriptor>
+        </transport_descriptors>
+        <participant profile_name="CustomTcpTransportWhitelistAddressParticipant" is_default_profile="true">
+                <rtps>
+                        <useBuiltinTransports>false</useBuiltinTransports>
+                        <userTransports>
+                                <transport_id>CustomTcpTransportWhitelistAddress</transport_id>
+                        </userTransports>
+                </rtps>
+        </participant>
+</profiles>
+```
+
 ### `export CYCLONEDDS_URI=` for CycloneDDS
 * https://iroboteducation.github.io/create3_docs/setup/xml-config/
 * https://answers.ros.org/question/375360/multiple-network-interfaces-with-rmw_cyclonedds_cpp/
