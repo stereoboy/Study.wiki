@@ -1,5 +1,6 @@
 ### FastDDS
 * https://robotics.stackexchange.com/questions/102329/limit-ros-traffic-to-specific-network-interface
+* https://fast-dds.docs.eprosima.com/en/latest/fastdds/transport/whitelist.html
 
 ```
 export FASTRTPS_DEFAULT_PROFILES_FILE=/work/fastdds.xml
