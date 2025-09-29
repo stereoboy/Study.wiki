@@ -6,6 +6,9 @@
   - [[Control and Planning]]
 - [[Math]]
 - [[Optics]]
+
+#### [[AI]]
+
 #### [[Software Engineering]]
 - [[DevOps]]
 #### Robot
